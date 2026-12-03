@@ -44,6 +44,7 @@ import com.material.music.presentation.screens.ArtistDetailScreen
 import com.material.music.presentation.screens.ArtistSettingsScreen
 import com.material.music.presentation.screens.DailyMixScreen
 import com.material.music.presentation.screens.EditTransitionScreen
+import com.material.music.presentation.screens.MixEditorScreen
 import com.material.music.presentation.screens.EasterEggScreen
 import com.material.music.presentation.screens.ExperimentalSettingsScreen
 import com.material.music.presentation.screens.LyricsSettingsScreen
@@ -518,6 +519,23 @@ fun AppNavigation(
             ) {
                 ScreenWrapper(navController = navController, playerViewModel = playerViewModel) {
                     EditTransitionScreen(navController = navController)
+                }
+            }
+            composable(
+                route = Screen.MixEditor.route,
+                arguments = listOf("playlistId", "fromId", "toId").map { name ->
+                    navArgument(name) {
+                        type = NavType.StringType
+                        nullable = true
+                    }
+                },
+                enterTransition = { enterTransition() },
+                exitTransition = { exitTransition() },
+                popEnterTransition = { popEnterTransition() },
+                popExitTransition = { popExitTransition() },
+            ) {
+                ScreenWrapper(navController = navController, playerViewModel = playerViewModel) {
+                    MixEditorScreen(navController = navController, playerViewModel = playerViewModel)
                 }
             }
             composable(
