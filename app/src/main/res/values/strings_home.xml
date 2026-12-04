@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="tab_songs">SONGS</string>
+    <string name="tab_albums">ALBUMS</string>
+    <string name="tab_artists">ARTISTS</string>
+    <string name="tab_library">Library</string>
+    <string name="home_your_mix_title">Your\nMix</string>
+    <string name="home_empty_placeholder_title">No data to show yet</string>
+    <string name="home_empty_placeholder_subtitle">Your mix will appear here when MaterialMusic finds songs or syncs a source.</string>
+    <string name="home_empty_placeholder_refresh">Refresh</string>
+    <string name="home_recently_added_title">Recently added</string>
+    <string name="home_recently_added_play_cd">Play recently added songs</string>
+    <string name="genre_quick_fill">Quick Fill Genre</string>
+    <string name="cloud_only">cloud_only</string>
+    <string name="cloud_sources_heading">cloud_sources_heading</string>
+    <string name="daily_mix_based_on_history">daily_mix_based_on_history</string>
+    <string name="daily_mix_heading">daily_mix_heading</string>
+    <string name="daily_mix_queue_name">daily_mix_queue_name</string>
+    <string name="daily_mix_see_all">daily_mix_see_all</string>
+    <string name="daily_mix_title">daily_mix_title</string>
+    <string name="date_today">date_today</string>
+    <string name="date_yesterday">date_yesterday</string>
+    <string name="home_option_dj_mashup">home_option_dj_mashup</string>
+</resources>
