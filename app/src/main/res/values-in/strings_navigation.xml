@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="nav_error_genre_id_missing">Error: Genre ID missing</string>
+    <string name="tab_home">Home</string>
+</resources>

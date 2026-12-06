@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="eq_band_bass">eq_band_bass</string>
+    <string name="eq_band_bass_low">eq_band_bass_low</string>
+    <string name="eq_band_high_mids">eq_band_high_mids</string>
+    <string name="eq_band_low_mids">eq_band_low_mids</string>
+    <string name="eq_band_mid_high">eq_band_mid_high</string>
+    <string name="eq_band_treble">eq_band_treble</string>
+    <string name="eq_bass_boost">eq_bass_boost</string>
+    <string name="eq_change_view_mode_cd">eq_change_view_mode_cd</string>
+    <string name="eq_custom_preset_cd">eq_custom_preset_cd</string>
+    <string name="eq_disable_cd">eq_disable_cd</string>
+    <string name="eq_edit_presets_cd">eq_edit_presets_cd</string>
+    <string name="eq_edit_tab_title">eq_edit_tab_title</string>
+    <string name="eq_effect_not_supported">eq_effect_not_supported</string>
+    <string name="eq_effect_not_supported_device">eq_effect_not_supported_device</string>
+    <string name="eq_enable_cd">eq_enable_cd</string>
+    <string name="eq_frequency_response">eq_frequency_response</string>
+    <string name="eq_loudness">eq_loudness</string>
+    <string name="eq_page_n">eq_page_n</string>
+    <string name="eq_presets_cd">eq_presets_cd</string>
+    <string name="eq_unit_hz">eq_unit_hz</string>
+    <string name="eq_virtualizer">eq_virtualizer</string>
+    <string name="eq_volume">eq_volume</string>
+    <string name="equalizer_action_save_new">equalizer_action_save_new</string>
+    <string name="equalizer_preset_name_label">equalizer_preset_name_label</string>
+    <string name="equalizer_rename_preset_title">equalizer_rename_preset_title</string>
+    <string name="equalizer_save_custom_preset_body">equalizer_save_custom_preset_body</string>
+    <string name="equalizer_save_custom_preset_title">equalizer_save_custom_preset_title</string>
+    <string name="error_name_empty">error_name_empty</string>
+</resources>
