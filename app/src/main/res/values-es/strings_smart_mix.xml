@@ -1,62 +1,66 @@
-<resources>
-    <string name="mix_title">Smart Mix</string>
-    <string name="mix_tune_today">Ajustar el mix de hoy</string>
-    <string name="mix_daily_subtitle">Revisa los cambios antes de aplicarlos hoy</string>
-    <string name="mix_library_subtitle">Crea un mix con tu biblioteca musical</string>
-    <string name="mix_close">Cerrar mix</string>
-    <string name="mix_request_label">¿Qué quieres escuchar?</string>
-    <string name="mix_request_placeholder">Un artista, género, estado de ánimo o actividad</string>
-    <!-- Sugerencias de momento: cada una nombra un estado de ánimo que el motor sin conexión reconoce. -->
-    <string name="mix_moment_morning">Mañana alegre</string>
-    <string name="mix_moment_study">Para estudiar</string>
-    <string name="mix_moment_workout">Entrenamiento</string>
-    <string name="mix_moment_feel_good">Buen humor</string>
-    <string name="mix_moment_chill_evening">Relax de noche</string>
-    <string name="mix_moment_late_night">Noche para desconectar</string>
-    <string name="mix_moment_party">Fiesta</string>
-    <!-- %1$s década de mix_decades, %2$s género, p. ej. "Rock de los noventa". Las décadas del
-         siglo XX van en palabras: el motor no reconoce "los 90" sin la "s". -->
-    <string name="mix_suggest_decade_genre">%2$s de los %1$s</string>
-    <string-array name="mix_decades">
-        <item>cincuenta</item>
-        <item>sesenta</item>
-        <item>setenta</item>
-        <item>ochenta</item>
-        <item>noventa</item>
-        <item>2000</item>
-        <item>2010</item>
-        <item>2020</item>
-    </string-array>
-    <string name="mix_suggest_recent">Pedido reciente: %1$s</string>
-    <string name="mix_suggest_rediscover">Redescubre %1$s</string>
-    <string name="mix_back">Volver a tu solicitud</string>
-    <string name="mix_done">Listo</string>
-    <string name="mix_thinking">Pensando…</string>
-    <string name="mix_refine">Ajustar tu mix</string>
-    <string name="mix_length">Cantidad de canciones</string>
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:ns0="http://schemas.android.com/tools">
+    <string name="cd_options">Options</string>
+    <string name="cd_generic_artist">Generic artist</string>
+    <string name="cd_play_album">Play album</string>
+    <string name="cd_shuffle_play_album">Shuffle play album</string>
+    <string name="cd_shuffle_play">Shuffle Play</string>
+    <string name="cd_album_art_for_title">Album art for %1$s</string>
     <string name="mix_auto">Auto</string>
-    <string name="mix_up_to">Hasta %1$d</string>
-    <string name="mix_energy">Energía</string>
-    <string name="mix_energy_calm">Tranquila</string>
-    <string name="mix_energy_steady">Moderada</string>
-    <string name="mix_energy_energetic">Intensa</string>
-    <string name="mix_refine_hint">Auto sigue tu solicitud. Elegir una energía añade un requisito; pueden coincidir menos canciones.</string>
-    <string name="mix_selection_summary">Cantidad: %1$s · Energía: %2$s</string>
-    <string name="mix_edit_request">Editar solicitud</string>
-    <string name="mix_playlist_name">Nombre de la playlist</string>
-    <string name="mix_short_result">Tu biblioteca tiene menos canciones que coinciden. Mantuvimos tus requisitos.</string>
-    <string name="mix_preview_action">Ver mix</string>
-    <string name="mix_play">Reproducir</string>
-    <string name="mix_use_today">Usar para hoy</string>
-    <string name="mix_save">Guardar playlist</string>
-    <string name="mix_saved_action">Guardada</string>
-    <string name="mix_saved">Guardada como %1$s</string>
-    <string name="mix_save_failed">No se pudo guardar. Puedes revisar el mix e intentar guardarlo de nuevo.</string>
-    <string name="mix_no_matches">No se encontraron canciones. Edita tu solicitud o cambia la energía a Auto.</string>
-    <string name="mix_daily_updated">Daily Mix actualizado</string>
-    <string name="mix_undo">Deshacer</string>
+    <string name="mix_back">Back to your request</string>
+    <string name="mix_close">Close mix</string>
+    <string name="mix_daily_subtitle">Preview a change before using it today</string>
+    <string name="mix_daily_updated">Daily Mix updated</string>
+    <string-array name="mix_decades" ns0:ignore="MissingTranslation">
+        <item>50s</item>
+        <item>60s</item>
+        <item>70s</item>
+        <item>80s</item>
+        <item>90s</item>
+        <item>2000s</item>
+        <item>2010s</item>
+        <item>2020s</item>
+    </string-array>
+    <string name="mix_done">Done</string>
+    <string name="mix_edit_request">Edit request</string>
+    <string name="mix_energy">Energy</string>
+    <string name="mix_energy_calm">Calm</string>
+    <string name="mix_energy_energetic">Energetic</string>
+    <string name="mix_energy_steady">Steady</string>
+    <string name="mix_length">Playlist length</string>
+    <string name="mix_library_subtitle">Make a mix from your music library</string>
     <plurals name="mix_matching_songs">
-        <item quantity="one">%1$d canción encontrada · %2$d min</item>
-        <item quantity="other">%1$d canciones encontradas · %2$d min</item>
+        <item quantity="one">%1$d matching song · %2$d min</item>
+        <item quantity="other">%1$d matching songs · %2$d min</item>
     </plurals>
+    <string name="mix_moment_chill_evening" ns0:ignore="MissingTranslation">Chill evening</string>
+    <string name="mix_moment_feel_good" ns0:ignore="MissingTranslation">Feel good</string>
+    <string name="mix_moment_late_night" ns0:ignore="MissingTranslation">Mellow late night</string>
+    <string name="mix_moment_morning" ns0:ignore="MissingTranslation">Upbeat morning</string>
+    <string name="mix_moment_party" ns0:ignore="MissingTranslation">Party</string>
+    <string name="mix_moment_study" ns0:ignore="MissingTranslation">Music to study</string>
+    <string name="mix_moment_workout" ns0:ignore="MissingTranslation">Workout</string>
+    <string name="mix_no_matches">No matching songs found. Edit your request or set energy to Auto.</string>
+    <string name="mix_play">Play</string>
+    <string name="mix_playlist_name">Playlist name</string>
+    <string name="mix_preview_action">Preview mix</string>
+    <string name="mix_refine">Refine your mix</string>
+    <string name="mix_refine_hint">Auto follows your request. Selecting energy adds a requirement; fewer songs may match.</string>
+    <string name="mix_request_label">What do you want to hear?</string>
+    <string name="mix_request_placeholder">An artist, genre, mood or activity</string>
+    <string name="mix_save">Save playlist</string>
+    <string name="mix_save_failed">Could not save this playlist. Your preview is still here; try saving again.</string>
+    <string name="mix_saved">Saved as %1$s</string>
+    <string name="mix_saved_action">Saved</string>
+    <string name="mix_selection_summary">Length: %1$s · Energy: %2$s</string>
+    <string name="mix_short_result">Your library has fewer matching songs than requested. We kept your requirements.</string>
+    <string name="mix_suggest_decade_genre" ns0:ignore="MissingTranslation">%1$s %2$s</string>
+    <string name="mix_suggest_recent">Recent request: %1$s</string>
+    <string name="mix_suggest_rediscover">Rediscover %1$s</string>
+    <string name="mix_thinking">Thinking…</string>
+    <string name="mix_title">Smart Mix</string>
+    <string name="mix_tune_today">Tune today’s mix</string>
+    <string name="mix_undo">Undo</string>
+    <string name="mix_up_to">Up to %1$d</string>
+    <string name="mix_use_today">Use for today</string>
 </resources>
