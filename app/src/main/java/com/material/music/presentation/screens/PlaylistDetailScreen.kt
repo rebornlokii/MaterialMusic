@@ -54,7 +54,6 @@ import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.DragIndicator
-import androidx.compose.material.icons.rounded.GraphicEq
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Shuffle
 import androidx.compose.material3.AlertDialog
@@ -199,31 +198,29 @@ fun PlaylistDetailScreen(
     )
     val context = LocalContext.current
     val fallbackPlaylistName = stringResource(R.string.shortcut_playlist_short)
-    val sortSongsLabel = stringResource(R.string.presentation_batch_b_sort_songs)
-    val moreOptionsLabel = stringResource(R.string.presentation_batch_b_more_options)
-    val playItLabel = stringResource(R.string.presentation_batch_b_play_it)
+    val sortSongsLabel = stringResource(R.string.sort_songs)
+    val moreOptionsLabel = stringResource(R.string.more_options)
+    val playItLabel = stringResource(R.string.play_it)
     val shuffleLabel = stringResource(R.string.shortcut_shuffle_short)
-    val addSongsCd = stringResource(R.string.presentation_batch_b_add_songs)
-    val addLabel = stringResource(R.string.presentation_batch_b_add)
+    val addSongsCd = stringResource(R.string.add_songs)
+    val addLabel = stringResource(R.string.add)
     val removeLabel = stringResource(R.string.cd_remove)
-    val removeSongsCd = stringResource(R.string.presentation_batch_b_remove_songs)
-    val reorderLabel = stringResource(R.string.presentation_batch_b_reorder)
-    val reorderSongsCd = stringResource(R.string.presentation_batch_b_reorder_songs)
-    val reorderSongCd = stringResource(R.string.presentation_batch_b_reorder_song)
-    val playlistEmptyTitle = stringResource(R.string.presentation_batch_b_playlist_empty_title)
-    val playlistEmptyFolder = stringResource(R.string.presentation_batch_b_playlist_empty_folder_body)
-    val playlistEmptyAddHint = stringResource(R.string.presentation_batch_b_playlist_empty_add_hint)
-    val playlistOptionsTitle = stringResource(R.string.presentation_batch_b_playlist_options_title)
-    val editPlaylistLabel = stringResource(R.string.presentation_batch_b_edit_playlist)
-    val deletePlaylistLabel = stringResource(R.string.presentation_batch_b_delete_playlist)
-    val setDefaultTransitionLabel = stringResource(R.string.presentation_batch_b_set_default_transition)
-    val mixToggleOnLabel = stringResource(R.string.dj_mix_playlist_turn_on)
-    val mixToggleOffLabel = stringResource(R.string.dj_mix_playlist_turn_off)
-    val exportPlaylistLabel = stringResource(R.string.presentation_batch_b_export_playlist)
+    val removeSongsCd = stringResource(R.string.remove_songs)
+    val reorderLabel = stringResource(R.string.reorder)
+    val reorderSongsCd = stringResource(R.string.reorder_songs)
+    val reorderSongCd = stringResource(R.string.reorder_song)
+    val playlistEmptyTitle = stringResource(R.string.playlist_empty_title)
+    val playlistEmptyFolder = stringResource(R.string.playlist_empty_folder_body)
+    val playlistEmptyAddHint = stringResource(R.string.playlist_empty_add_hint)
+    val playlistOptionsTitle = stringResource(R.string.playlist_options_title)
+    val editPlaylistLabel = stringResource(R.string.edit_playlist)
+    val deletePlaylistLabel = stringResource(R.string.delete_playlist)
+    val setDefaultTransitionLabel = stringResource(R.string.set_default_transition)
+    val exportPlaylistLabel = stringResource(R.string.export_playlist)
     val downloadPlaylistLabel = stringResource(R.string.cloud_playlist_download)
-    val deletePlaylistConfirmTitle = stringResource(R.string.presentation_batch_b_delete_playlist_confirm_title)
-    val deletePlaylistConfirmBody = stringResource(R.string.presentation_batch_b_delete_playlist_confirm_body)
-    val sortSheetTitle = stringResource(R.string.presentation_batch_b_sort_songs)
+    val deletePlaylistConfirmTitle = stringResource(R.string.delete_playlist_confirm_title)
+    val deletePlaylistConfirmBody = stringResource(R.string.delete_playlist_confirm_body)
+    val sortSheetTitle = stringResource(R.string.sort_songs)
     val toastAddedToQueue = stringResource(R.string.toast_added_to_queue)
     val toastPlayingNext = stringResource(R.string.toast_playing_next)
     val currentPlaylist = uiState.currentPlaylistDetails
@@ -238,11 +235,6 @@ fun PlaylistDetailScreen(
     LaunchedEffect(playlistId) {
         playlistViewModel.loadPlaylistDetails(playlistId)
     }
-
-    val isMixEnabled by remember(playlistId) { playlistViewModel.isMixEnabled(playlistId) }
-        .collectAsStateWithLifecycle(initialValue = false)
-    val customMixPairs by remember(playlistId) { playlistViewModel.customMixPairs(playlistId) }
-        .collectAsStateWithLifecycle(initialValue = emptySet())
 
     var showAddSongsSheet by remember { mutableStateOf(false) }
 
@@ -393,7 +385,7 @@ fun PlaylistDetailScreen(
                             Modifier.padding(start = 8.dp)
                         },
                         text = stringResource(
-                            R.string.presentation_batch_f_status_bullet_step,
+                            R.string.status_bullet_step,
                             formatSongCount(songsInPlaylist.size),
                             formatTotalDuration(songsInPlaylist)
                         ),
@@ -786,7 +778,7 @@ fun PlaylistDetailScreen(
                             Text(playlistEmptyTitle, style = MaterialTheme.typography.titleMedium)
                             val emptyMessage = when {
                                 isFolderPlaylist -> playlistEmptyFolder
-                                isSmartPlaylist -> stringResource(R.string.presentation_batch_b_playlist_empty_smart_body)
+                                isSmartPlaylist -> stringResource(R.string.playlist_empty_smart_body)
                                 else -> playlistEmptyAddHint
                             }
                             Text(emptyMessage, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -852,15 +844,6 @@ fun PlaylistDetailScreen(
                                         label = "scale"
                                     )
 
-                                    // In a mix, the transition into the next song sits under each row.
-                                    val position = if (isMixEnabled) {
-                                        localReorderableEntries.indexOfFirst { it.index == entry.index }
-                                    } else {
-                                        -1
-                                    }
-                                    val nextSong = localReorderableEntries.getOrNull(position + 1)?.value
-                                        ?.takeIf { position >= 0 }
-                                    Column {
                                     SwipeToQueueBox(
                                         // Swipes would fight reordering and removal.
                                         onSwipe = swipeToQueue
@@ -938,19 +921,6 @@ fun PlaylistDetailScreen(
                                                 }
                                             }
                                         )
-                                    }
-                                    if (nextSong != null && !isSelectionMode &&
-                                        !isReorderModeEnabled && !isRemoveModeEnabled
-                                    ) {
-                                        MixTransitionChip(
-                                            isCustom = (song.id to nextSong.id) in customMixPairs,
-                                            onClick = {
-                                                navController.navigateSafely(
-                                                    Screen.MixEditor.createRoute(playlistId, song.id, nextSong.id)
-                                                )
-                                            },
-                                        )
-                                    }
                                     }
                                 }
                             }
@@ -1033,7 +1003,7 @@ fun PlaylistDetailScreen(
                     }
                 }
                 // One segmented group: 4dp apart, only the group's outer corners round.
-                val optionCount = if (cloudSongsInPlaylist.isNotEmpty()) 6 else 5
+                val optionCount = if (cloudSongsInPlaylist.isNotEmpty()) 5 else 4
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -1067,20 +1037,11 @@ fun PlaylistDetailScreen(
                             navController.navigateSafely(Screen.EditTransition.createRoute(playlistId))
                         }
                     )
-                    PlaylistActionItem(
-                        icon = rememberVectorPainter(Icons.Rounded.GraphicEq),
-                        label = if (isMixEnabled) mixToggleOffLabel else mixToggleOnLabel,
-                        shape = getSegmentedItemShape(3, optionCount),
-                        onClick = {
-                            showPlaylistOptionsSheet = false
-                            playlistViewModel.setMixEnabled(playlistId, !isMixEnabled)
-                        }
-                    )
                     if (cloudSongsInPlaylist.isNotEmpty()) {
                         PlaylistActionItem(
                             icon = rememberVectorPainter(Icons.Rounded.CloudDownload),
                             label = downloadPlaylistLabel,
-                            shape = getSegmentedItemShape(4, optionCount),
+                            shape = getSegmentedItemShape(3, optionCount),
                             onClick = {
                                 showPlaylistOptionsSheet = false
                                 cloudDownloadsViewModel.downloadSelected(cloudSongsInPlaylist)
@@ -1340,44 +1301,6 @@ fun PlaylistDetailScreen(
 }
 
 
-/** The "Auto mix" / "Custom mix" pill between two songs of a mix playlist; opens the editor. */
-@Composable
-private fun MixTransitionChip(isCustom: Boolean, onClick: () -> Unit) {
-    Box(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 4.dp),
-        contentAlignment = Alignment.Center
-    ) {
-        Row(
-            modifier = Modifier
-                .clip(CircleShape)
-                .background(
-                    if (isCustom) MaterialTheme.colorScheme.tertiaryContainer
-                    else MaterialTheme.colorScheme.secondaryContainer
-                )
-                .clickable(onClick = onClick)
-                .padding(horizontal = 14.dp, vertical = 6.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            Icon(
-                imageVector = Icons.Rounded.GraphicEq,
-                contentDescription = null,
-                modifier = Modifier.size(18.dp),
-                tint = if (isCustom) MaterialTheme.colorScheme.onTertiaryContainer
-                else MaterialTheme.colorScheme.onSecondaryContainer
-            )
-            Text(
-                text = stringResource(if (isCustom) R.string.dj_mix_chip_custom else R.string.dj_mix_chip_auto),
-                style = MaterialTheme.typography.labelLarge,
-                color = if (isCustom) MaterialTheme.colorScheme.onTertiaryContainer
-                else MaterialTheme.colorScheme.onSecondaryContainer
-            )
-        }
-    }
-}
-
 @Composable
 private fun PlaylistActionItem(
     icon: Painter,
@@ -1420,8 +1343,8 @@ private fun PlaylistActionItem(
 @Composable
 fun RenamePlaylistDialog(currentName: String, onDismiss: () -> Unit, onRename: (String) -> Unit) {
     var newName by remember { mutableStateOf(TextFieldValue(currentName)) }
-    val renameTitle = stringResource(R.string.presentation_batch_b_rename_playlist_dialog_title)
-    val newNameLabel = stringResource(R.string.presentation_batch_b_new_name)
+    val renameTitle = stringResource(R.string.rename_playlist_dialog_title)
+    val newNameLabel = stringResource(R.string.playlist_new_name)
     val renameAction = stringResource(R.string.action_rename)
     AlertDialog(
         onDismissRequest = onDismiss,
