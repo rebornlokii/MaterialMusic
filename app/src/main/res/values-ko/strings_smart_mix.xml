@@ -1,41 +1,66 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="mix_title">Smart Mix</string>
-    <string name="mix_tune_today">오늘의 믹스 조정</string>
-    <string name="mix_daily_subtitle">오늘 사용하기 전에 변경 사항을 미리 들어보세요</string>
-    <string name="mix_library_subtitle">음악 라이브러리로 믹스 만들기</string>
-    <string name="mix_close">믹스 닫기</string>
-    <string name="mix_request_label">어떤 음악을 듣고 싶으세요?</string>
-    <string name="mix_request_placeholder">아티스트, 장르, 분위기 또는 활동</string>
-    <string name="mix_suggest_recent">최근 요청: %1$s</string>
-    <string name="mix_suggest_rediscover">%1$s 다시 발견하기</string>
-    <string name="mix_back">요청으로 돌아가기</string>
-    <string name="mix_done">완료</string>
-    <string name="mix_thinking">생각하는 중…</string>
-    <string name="mix_refine">믹스 세부 조정</string>
-    <string name="mix_length">플레이리스트 길이</string>
-    <string name="mix_auto">자동</string>
-    <string name="mix_up_to">최대 %1$d곡</string>
-    <string name="mix_energy">에너지</string>
-    <string name="mix_energy_calm">차분하게</string>
-    <string name="mix_energy_steady">적당하게</string>
-    <string name="mix_energy_energetic">활기차게</string>
-    <string name="mix_refine_hint">자동은 요청 내용을 따릅니다. 에너지를 선택하면 조건이 추가되어 일치하는 곡이 줄어들 수 있습니다.</string>
-    <string name="mix_selection_summary">길이: %1$s · 에너지: %2$s</string>
-    <string name="mix_edit_request">요청 편집</string>
-    <string name="mix_playlist_name">플레이리스트 이름</string>
-    <string name="mix_short_result">라이브러리에 요청한 수보다 일치하는 곡이 적습니다. 요청한 조건은 그대로 유지했습니다.</string>
-    <string name="mix_preview_action">믹스 미리보기</string>
-    <string name="mix_play">재생</string>
-    <string name="mix_use_today">오늘 사용</string>
-    <string name="mix_save">플레이리스트 저장</string>
-    <string name="mix_saved_action">저장됨</string>
-    <string name="mix_saved">%1$s(으)로 저장됨</string>
-    <string name="mix_save_failed">이 플레이리스트를 저장할 수 없습니다. 미리보기는 그대로 남아 있으니 다시 저장해 보세요.</string>
-    <string name="mix_no_matches">일치하는 곡이 없습니다. 요청을 편집하거나 에너지를 자동으로 설정하세요.</string>
-    <string name="mix_daily_updated">데일리 믹스가 업데이트되었습니다</string>
-    <string name="mix_undo">실행 취소</string>
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:ns0="http://schemas.android.com/tools">
+    <string name="cd_options">Options</string>
+    <string name="cd_generic_artist">Generic artist</string>
+    <string name="cd_play_album">Play album</string>
+    <string name="cd_shuffle_play_album">Shuffle play album</string>
+    <string name="cd_shuffle_play">Shuffle Play</string>
+    <string name="cd_album_art_for_title">Album art for %1$s</string>
+    <string name="mix_auto">Auto</string>
+    <string name="mix_back">Back to your request</string>
+    <string name="mix_close">Close mix</string>
+    <string name="mix_daily_subtitle">Preview a change before using it today</string>
+    <string name="mix_daily_updated">Daily Mix updated</string>
+    <string-array name="mix_decades" ns0:ignore="MissingTranslation">
+        <item>50s</item>
+        <item>60s</item>
+        <item>70s</item>
+        <item>80s</item>
+        <item>90s</item>
+        <item>2000s</item>
+        <item>2010s</item>
+        <item>2020s</item>
+    </string-array>
+    <string name="mix_done">Done</string>
+    <string name="mix_edit_request">Edit request</string>
+    <string name="mix_energy">Energy</string>
+    <string name="mix_energy_calm">Calm</string>
+    <string name="mix_energy_energetic">Energetic</string>
+    <string name="mix_energy_steady">Steady</string>
+    <string name="mix_length">Playlist length</string>
+    <string name="mix_library_subtitle">Make a mix from your music library</string>
     <plurals name="mix_matching_songs">
-        <item quantity="other">일치하는 곡 %1$d개 · %2$d분</item>
+        <item quantity="one">%1$d matching song · %2$d min</item>
+        <item quantity="other">%1$d matching songs · %2$d min</item>
     </plurals>
+    <string name="mix_moment_chill_evening" ns0:ignore="MissingTranslation">Chill evening</string>
+    <string name="mix_moment_feel_good" ns0:ignore="MissingTranslation">Feel good</string>
+    <string name="mix_moment_late_night" ns0:ignore="MissingTranslation">Mellow late night</string>
+    <string name="mix_moment_morning" ns0:ignore="MissingTranslation">Upbeat morning</string>
+    <string name="mix_moment_party" ns0:ignore="MissingTranslation">Party</string>
+    <string name="mix_moment_study" ns0:ignore="MissingTranslation">Music to study</string>
+    <string name="mix_moment_workout" ns0:ignore="MissingTranslation">Workout</string>
+    <string name="mix_no_matches">No matching songs found. Edit your request or set energy to Auto.</string>
+    <string name="mix_play">Play</string>
+    <string name="mix_playlist_name">Playlist name</string>
+    <string name="mix_preview_action">Preview mix</string>
+    <string name="mix_refine">Refine your mix</string>
+    <string name="mix_refine_hint">Auto follows your request. Selecting energy adds a requirement; fewer songs may match.</string>
+    <string name="mix_request_label">What do you want to hear?</string>
+    <string name="mix_request_placeholder">An artist, genre, mood or activity</string>
+    <string name="mix_save">Save playlist</string>
+    <string name="mix_save_failed">Could not save this playlist. Your preview is still here; try saving again.</string>
+    <string name="mix_saved">Saved as %1$s</string>
+    <string name="mix_saved_action">Saved</string>
+    <string name="mix_selection_summary">Length: %1$s · Energy: %2$s</string>
+    <string name="mix_short_result">Your library has fewer matching songs than requested. We kept your requirements.</string>
+    <string name="mix_suggest_decade_genre" ns0:ignore="MissingTranslation">%1$s %2$s</string>
+    <string name="mix_suggest_recent">Recent request: %1$s</string>
+    <string name="mix_suggest_rediscover">Rediscover %1$s</string>
+    <string name="mix_thinking">Thinking…</string>
+    <string name="mix_title">Smart Mix</string>
+    <string name="mix_tune_today">Tune today’s mix</string>
+    <string name="mix_undo">Undo</string>
+    <string name="mix_up_to">Up to %1$d</string>
+    <string name="mix_use_today">Use for today</string>
 </resources>
