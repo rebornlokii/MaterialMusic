@@ -1,28 +1,54 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="audio_quality_dolby_atmos" translatable="false">Dolby Atmos</string>
-    <string name="audio_quality_dolby_ac4" translatable="false">Dolby AC-4</string>
-    <string name="audio_quality_dolby_truehd" translatable="false">Dolby TrueHD</string>
-    <string name="audio_quality_dolby_digital_plus" translatable="false">Dolby Digital Plus</string>
-    <string name="audio_quality_dolby_digital" translatable="false">Dolby Digital</string>
-    <string name="audio_quality_dts" translatable="false">DTS</string>
-    <string name="audio_quality_hi_res_lossless">Hi-Res Lossless</string>
-    <string name="audio_quality_lossless">Lossless</string>
-    <string name="audio_quality_unknown">Audio</string>
-
-    <string name="audio_quality_desc_dolby_atmos">Object-based spatial audio. Your device and output must support Atmos to hear the full effect.</string>
-    <string name="audio_quality_desc_dolby">Dolby encoded surround audio.</string>
-    <string name="audio_quality_desc_dts">DTS encoded surround audio.</string>
-    <string name="audio_quality_desc_hi_res_lossless">Bit-perfect audio above CD quality, with no data discarded.</string>
-    <string name="audio_quality_desc_lossless">Original quality preserved with no data discarded.</string>
-    <string name="audio_quality_desc_lossy">Compressed audio that trades some detail for a smaller file size.</string>
-
-    <string name="audio_quality_row_format">Format</string>
-    <string name="audio_quality_row_sample_rate">Sample rate</string>
-    <string name="audio_quality_row_bit_depth">Bit depth</string>
-    <string name="audio_quality_row_bitrate">Bitrate</string>
-    <string name="audio_quality_row_channels">Channels</string>
-    <string name="audio_quality_channels_mono">Mono</string>
-    <string name="audio_quality_channels_stereo">Stereo</string>
-    <string name="audio_quality_channels_count">%d channels</string>
+    <string name="sort_advanced_sorting">Advanced sorting</string>
+    <string name="sort_method_album">Album</string>
+    <string name="sort_method_album_artist">Album Artist</string>
+    <string name="sort_method_artist">Artist</string>
+    <string name="sort_method_date_added">Date Added</string>
+    <string name="sort_method_date_created">Date Created</string>
+    <string name="sort_method_date_liked">Date Liked</string>
+    <string name="sort_method_date_modified">Date Modified</string>
+    <string name="sort_method_default_order">Default Order</string>
+    <string name="sort_method_duration">Duration</string>
+    <string name="sort_method_filename">Filename</string>
+    <string name="sort_method_name">Name</string>
+    <string name="sort_method_num_songs">Number of Songs</string>
+    <string name="sort_method_release_year">Release Year</string>
+    <string name="sort_method_song_count">Song Count</string>
+    <string name="sort_method_subfolder_count">Subfolder Count</string>
+    <string name="sort_method_title">Title</string>
+    <string name="sort_primary">Primary</string>
+    <string name="sort_secondary">Secondary</string>
+    <string name="audio_quality_channels_count">audio_quality_channels_count</string>
+    <string name="audio_quality_channels_mono">audio_quality_channels_mono</string>
+    <string name="audio_quality_channels_stereo">audio_quality_channels_stereo</string>
+    <string name="audio_quality_desc_dolby">audio_quality_desc_dolby</string>
+    <string name="audio_quality_desc_dolby_atmos">audio_quality_desc_dolby_atmos</string>
+    <string name="audio_quality_desc_dts">audio_quality_desc_dts</string>
+    <string name="audio_quality_desc_hi_res_lossless">audio_quality_desc_hi_res_lossless</string>
+    <string name="audio_quality_desc_lossless">audio_quality_desc_lossless</string>
+    <string name="audio_quality_desc_lossy">audio_quality_desc_lossy</string>
+    <string name="audio_quality_dolby_ac4">audio_quality_dolby_ac4</string>
+    <string name="audio_quality_dolby_atmos">audio_quality_dolby_atmos</string>
+    <string name="audio_quality_dolby_digital">audio_quality_dolby_digital</string>
+    <string name="audio_quality_dolby_digital_plus">audio_quality_dolby_digital_plus</string>
+    <string name="audio_quality_dolby_truehd">audio_quality_dolby_truehd</string>
+    <string name="audio_quality_dts">audio_quality_dts</string>
+    <string name="audio_quality_hi_res_lossless">audio_quality_hi_res_lossless</string>
+    <string name="audio_quality_lossless">audio_quality_lossless</string>
+    <string name="audio_quality_row_bit_depth">audio_quality_row_bit_depth</string>
+    <string name="audio_quality_row_bitrate">audio_quality_row_bitrate</string>
+    <string name="audio_quality_row_channels">audio_quality_row_channels</string>
+    <string name="audio_quality_row_format">audio_quality_row_format</string>
+    <string name="audio_quality_row_sample_rate">audio_quality_row_sample_rate</string>
+    <string name="audio_quality_unknown">audio_quality_unknown</string>
+    <string name="genre_label_format">genre_label_format</string>
+    <string name="genre_name_label">genre_name_label</string>
+    <string name="genre_shuffle_label">genre_shuffle_label</string>
+    <string name="genre_sort_album">genre_sort_album</string>
+    <string name="genre_sort_artist">genre_sort_artist</string>
+    <string name="genre_sort_by">genre_sort_by</string>
+    <string name="genre_sort_shuffle">genre_sort_shuffle</string>
+    <string name="genre_sort_title">genre_sort_title</string>
+    <string name="genre_sort_title_opt">genre_sort_title_opt</string>
 </resources>
