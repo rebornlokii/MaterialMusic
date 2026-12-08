@@ -128,6 +128,7 @@ import com.material.music.presentation.components.SongShareCardBottomSheet
 import com.material.music.presentation.components.scoped.rememberSmoothProgress
 import com.material.music.presentation.components.subcomps.FetchLyricsDialog
 import com.material.music.presentation.viewmodel.LyricsSearchUiState
+import com.material.music.presentation.viewmodel.MixPlaybackViewModel
 import com.material.music.presentation.viewmodel.PlayerSheetState
 import com.material.music.presentation.viewmodel.PlayerViewModel
 import com.material.music.ui.theme.RoundedSans
@@ -1697,12 +1698,20 @@ private fun PlayerProgressBarSection(
             onDismiss = { showAudioQualitySheet = false }
         )
     }
-    val durationForCalc = displayDurationValue.coerceAtLeast(1L)
-    
+    // In a mix playlist the part of the song used for mixing isn't part of the bar: the bar is
+    // the song up to the mix point, and the next song's cover and bar take over from there.
+    val mixPlaybackViewModel: MixPlaybackViewModel = hiltViewModel()
+    val scheduledMixes by mixPlaybackViewModel.mixes.collectAsStateWithLifecycle()
+    val mixStartMs = scheduledMixes
+        .firstOrNull { it.songId == songId }
+        ?.takeIf { it.outPointMs in 1 until displayDurationValue }
+        ?.outPointMs
+    val barDurationValue = mixStartMs ?: displayDurationValue
+    val durationForCalc = barDurationValue.coerceAtLeast(1L)
     val (smoothProgressState, _) = rememberSmoothProgress(
         isPlayingProvider = isPlayingProvider,
         currentPositionProvider = currentPositionProvider,
-        totalDuration = displayDurationValue,
+        totalDuration = barDurationValue,
         sampleWhilePlayingMs = if (shouldRunRealtimeUpdates && isExpanded) 180L else 500L,
         sampleWhilePausedMs = 800L,
         isVisible = shouldSampleProgress
@@ -1746,10 +1755,10 @@ private fun PlayerProgressBarSection(
         }
     }
 
-    val effectivePositionState = remember(durationForCalc, animatedProgressState, isVisible, displayDurationValue) {
+    val effectivePositionState = remember(durationForCalc, animatedProgressState, isVisible, barDurationValue) {
         derivedStateOf {
              val progress = animatedProgressState.value
-             (progress * durationForCalc).roundToLong().coerceIn(0L, displayDurationValue)
+             (progress * durationForCalc).roundToLong().coerceIn(0L, barDurationValue)
         }
     }
 
@@ -1816,7 +1825,7 @@ private fun PlayerProgressBarSection(
 
             EfficientTimeLabels(
                 positionState = effectivePositionState,
-                duration = displayDurationValue,
+                duration = barDurationValue,
                 isVisible = isVisible,
                 textColor = timeTextColor,
                 audioQualityInfo = displayAudioQualityInfo,
