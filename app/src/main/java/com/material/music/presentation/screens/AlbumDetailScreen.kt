@@ -362,7 +362,13 @@ fun AlbumDetailScreen(
                     val artistName = album.albumArtist?.takeIf { it.isNotBlank() } ?: album.artist
                     DetailHeroArtistChip(
                         name = artistName,
-                        imageUrl = albumArtist?.effectiveImageUrl,
+                        // Real artist photo (custom or fetched) first; most local artists
+                        // have neither, so fall back to this album's artwork rather than
+                        // the chip's initial-letter placeholder.
+                        imageUrl = albumArtist?.effectiveImageUrl?.takeIf { it.isNotBlank() }
+                            ?: album.albumArtUriString?.takeIf { it.isNotBlank() }
+                            ?: songs.firstOrNull { !it.albumArtUriString.isNullOrBlank() }
+                                ?.albumArtUriString,
                         onClick = albumArtist?.let { artist ->
                             {
                                 navController.navigateSafelyReplacing(

@@ -82,6 +82,7 @@ import com.material.music.ui.theme.LocalMaterialMusicDarkTheme
 import com.material.music.ui.theme.RoundedSans
 import com.material.music.ui.theme.LocalShowScrollbar
 import com.material.music.ui.theme.MaterialMusicStatusBarStyle
+import com.material.music.ui.theme.withInterfaceFont
 import androidx.compose.ui.unit.lerp
 import androidx.compose.ui.util.lerp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
@@ -98,6 +99,7 @@ import com.material.music.presentation.components.PlaylistBottomSheet
 import com.material.music.presentation.components.PlayerSheetAwareBackHandler
 import com.material.music.presentation.components.SmartImageCompactListTargetSize
 import com.material.music.presentation.components.SmartImage
+import com.material.music.presentation.screens.search.components.GenreTypography
 import com.material.music.presentation.components.SongInfoBottomSheet
 import com.material.music.presentation.components.resolveNavBarOccupiedHeight
 import androidx.compose.material3.adaptive.currentWindowAdaptiveInfo
@@ -169,6 +171,7 @@ fun ArtistDetailScreen(
 
     val lazyListState = rememberLazyListState()
     val favoriteIds by playerViewModel.favoriteSongIds.collectAsStateWithLifecycle()
+    val immersiveDetailHeaders by playerViewModel.immersiveDetailHeadersEnabled.collectAsStateWithLifecycle()
     val navBarCompactMode by playerViewModel.navBarCompactMode.collectAsStateWithLifecycle()
     val swipeToQueue = rememberSwipeToQueue(playerViewModel)
     var showSongInfoBottomSheet by remember { mutableStateOf(false) }
@@ -196,6 +199,15 @@ fun ArtistDetailScreen(
         artistColorSchemePair?.let { pair -> if (isDarkTheme) pair.dark else pair.light }
             ?: baseColorScheme
     }
+    // Prototype immersive headers, same as the album screen: blend the page background
+    // (and the artwork gradient's end colour) into the artist's primary container.
+    val immersiveBackground = remember(artistColorScheme, immersiveDetailHeaders) {
+        if (immersiveDetailHeaders) {
+            lerpColor(artistColorScheme.surface, artistColorScheme.primaryContainer, 0.55f)
+        } else {
+            artistColorScheme.surface
+        }
+    }
 
     val imagePickerLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.GetContent()
@@ -209,7 +221,7 @@ fun ArtistDetailScreen(
 
     val statusBarHeight = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
     val minTopBarHeight = 64.dp + statusBarHeight
-    val maxTopBarHeight = 300.dp
+    val maxTopBarHeight = if (immersiveDetailHeaders) 440.dp else 300.dp
 
     val minTopBarHeightPx = with(density) { minTopBarHeight.toPx() }
     val maxTopBarHeightPx = with(density) { maxTopBarHeight.toPx() }
@@ -300,7 +312,7 @@ fun ArtistDetailScreen(
     ) {
     Surface(
         modifier = Modifier.fillMaxSize(),
-        color = MaterialTheme.colorScheme.surface
+        color = immersiveBackground
     ) {
         Box(modifier = Modifier.nestedScroll(nestedScrollConnection)) {
             when {
@@ -336,7 +348,8 @@ fun ArtistDetailScreen(
                     val currentTopBarHeightDp = with(density) { topBarHeight.value.toDp() }
 
                     val albumSections = uiState.albumSections
-                    val heroOverlapPx = with(density) { ArtistHeroHeaderOverlap.toPx() }
+                    val heroOverlap = if (immersiveDetailHeaders) 180.dp else ArtistHeroHeaderOverlap
+                    val heroOverlapPx = with(density) { heroOverlap.toPx() }
                     val listTopPadding = minTopBarHeight + 8.dp
                     val listTopPaddingPx = with(density) { listTopPadding.toPx() }
                     // The list rides down with the header, overlapping its artwork by the hero overlap.
@@ -344,6 +357,30 @@ fun ArtistDetailScreen(
                         (topBarHeight.value - minTopBarHeightPx - heroOverlapPx * (1f - collapseFraction))
                             .roundToInt()
                             .coerceAtLeast(0)
+                    }
+                    // Same per-artist variable-font title as the album screen; immersive
+                    // scales it to a display size, shrinking back for long names.
+                    val baseHeroTitleStyle = remember(artist.id, artist.name) {
+                        GenreTypography.getGenreStyle(artist.id.toString(), artist.name)
+                    }.withInterfaceFont()
+                    val heroTitleStyle = if (!immersiveDetailHeaders) {
+                        // The stock hero title, so toggling immersive off restores the
+                        // original artist header exactly.
+                        MaterialTheme.typography.headlineMedium.copy(
+                            fontFamily = RoundedSans,
+                            fontWeight = FontWeight.Bold
+                        )
+                    } else {
+                        val targetSize = when {
+                            artist.name.length <= 8 -> 54f
+                            artist.name.length <= 16 -> 46f
+                            artist.name.length <= 28 -> 40f
+                            else -> 34f
+                        }
+                        baseHeroTitleStyle.copy(
+                            fontSize = targetSize.sp,
+                            lineHeight = (targetSize * 0.92f).sp
+                        )
                     }
                     val heroDock = rememberDetailHeroDock(
                         heroTopPx = {
@@ -360,7 +397,8 @@ fun ArtistDetailScreen(
                         collapsedBarBottom = minTopBarHeight,
                         hasBarSubtitle = true,
                         // The bar keeps the image menu on the right.
-                        collapsedTitleEndPadding = 88.dp
+                        collapsedTitleEndPadding = 88.dp,
+                        titleStyle = heroTitleStyle
                     )
                     val artistMenuActions = rememberSongCollectionMenuActions(
                         onAddToPlaylist = { showArtistPlaylistSheet = true },
@@ -466,7 +504,8 @@ fun ArtistDetailScreen(
                             effectiveImageUrl = uiState.effectiveImageUrl,
                             collapseFraction = collapseFraction,
                             headerHeight = currentTopBarHeightDp,
-                            headerImageRequestSize = headerImageRequestSize
+                            headerImageRequestSize = headerImageRequestSize,
+                            bottomColor = immersiveBackground
                         )
                     }
 
@@ -496,7 +535,13 @@ fun ArtistDetailScreen(
                                 menuActions = artistMenuActions,
                                 enabled = songs.isNotEmpty(),
                                 modifier = Modifier.padding(bottom = 8.dp),
-                                dock = heroDock
+                                dock = heroDock,
+                                titleStyle = heroTitleStyle,
+                                playContainerColor = if (immersiveDetailHeaders) {
+                                    artistColorScheme.primaryContainer
+                                } else {
+                                    null
+                                }
                             )
                         }
                         if (songs.isNotEmpty()) {
@@ -649,7 +694,8 @@ fun ArtistDetailScreen(
                             hasCustomImage = !artist.customImageUri.isNullOrBlank(),
                             onBackPressed = onBack,
                             onChangeImage = { imagePickerLauncher.launch("image/*") },
-                            onClearCustomImage = { viewModel.clearCustomImage() }
+                            onClearCustomImage = { viewModel.clearCustomImage() },
+                            barColor = immersiveBackground
                         )
                     } else {
                         CustomCollapsingTopBar(
@@ -684,7 +730,13 @@ fun ArtistDetailScreen(
                         menuActions = artistMenuActions,
                         playState = heroPlayState,
                         enabled = songs.isNotEmpty(),
-                        metaLine = albumCountLabel.takeIf { albumCount > 0 }
+                        metaLine = albumCountLabel.takeIf { albumCount > 0 },
+                        titleStyle = heroTitleStyle,
+                        playContainerColor = if (immersiveDetailHeaders) {
+                            artistColorScheme.primaryContainer
+                        } else {
+                            null
+                        }
                     )
                     DetailSongSelectionControls(
                         selection = selection,
@@ -1050,17 +1102,18 @@ private fun ArtistHeaderBackdrop(
     collapseFraction: Float,
     headerHeight: Dp,
     headerImageRequestSize: Size,
+    bottomColor: Color? = null,
 ) {
-    val surfaceColor = MaterialTheme.colorScheme.surface
+    val fadeColor = bottomColor ?: MaterialTheme.colorScheme.surface
     val expandedContentAlpha = 1f - (collapseFraction * 2f).coerceIn(0f, 1f)
     val displayUrl = effectiveImageUrl?.takeIf { it.isNotBlank() }
-    val headerOverlayBrush = remember(surfaceColor, expandedContentAlpha) {
+    val headerOverlayBrush = remember(fadeColor, expandedContentAlpha) {
         Brush.verticalGradient(
             colors = listOf(
                 Color.Transparent,
-                surfaceColor.copy(alpha = 0.24f * expandedContentAlpha),
-                surfaceColor.copy(alpha = 0.84f * expandedContentAlpha),
-                surfaceColor
+                fadeColor.copy(alpha = 0.24f * expandedContentAlpha),
+                fadeColor.copy(alpha = 0.84f * expandedContentAlpha),
+                fadeColor
             )
         )
     }
@@ -1112,10 +1165,11 @@ private fun SharedArtistTopBarProbe(
     hasCustomImage: Boolean,
     onBackPressed: () -> Unit,
     onChangeImage: () -> Unit,
-    onClearCustomImage: () -> Unit
+    onClearCustomImage: () -> Unit,
+    barColor: Color? = null
 ) {
     var showImageMenu by remember { mutableStateOf(false) }
-    val surfaceColor = MaterialTheme.colorScheme.surface
+    val surfaceColor = barColor ?: MaterialTheme.colorScheme.surface
     val statusBarColor =
         if (LocalMaterialMusicDarkTheme.current) Color.Black.copy(alpha = 0.6f)
         else Color.White.copy(alpha = 0.4f)
