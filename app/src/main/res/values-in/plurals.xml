@@ -72,4 +72,16 @@
     <plurals name="time_ago_days">
         <item quantity="other">%d hari yang lalu</item>
     </plurals>
+    <plurals name="presentation_batch_b_songs_dot_duration">
+            <item quantity="one">%1$d lagu • %2$s</item>
+            <item quantity="other">%1$d lagu • %2$s</item>
+        </plurals>
+    <plurals name="presentation_batch_e_n_songs_selected">
+            <item quantity="one">%d lagu terpilih</item>
+            <item quantity="other">%d lagu terpilih</item>
+        </plurals>
+    <plurals name="presentation_batch_e_queue_tracks_lined_up">
+            <item quantity="one">1 trek telah siap.</item>
+            <item quantity="other">%d trek telah siap.</item>
+        </plurals>
 </resources>

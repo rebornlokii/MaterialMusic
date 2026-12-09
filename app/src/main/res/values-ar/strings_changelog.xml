@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>تحسين تصميم Material 3 Expressive: مخطط حركة جديد ومؤشرات تقدم متموجة وحركات تحويل الأشكال في أرجاء التطبيق.</item>
+            <item>أصبحت خوادم Jellyfin عبر HTTP العادي مسموحة الآن لمضيفي VPN والشبكة المحلية.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>تطبيق أصغر: قواعد تقليص الكود الأخف تقلل حجم التثبيت بنحو 1.5 MB.</item>
+            <item>بدء تشغيل أسرع وأكثر سلاسة: أُعيد توليد Baseline Profiles من الصفر لتتوافق مع الواجهة الجديدة ومسارات الكود الجديدة.</item>
+            <item>قوائم وصفحات سفلية وموازن صوت أكثر استجابة بفضل تحسين شامل لأداء Compose.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>تشغيل سحابي أكثر موثوقية: لم يعد يتم الإبلاغ خطأً عن طلبات Navidrome/Jellyfin الملغاة كأخطاء شبكة عند تخطي المسارات بسرعة.</item>
+            <item>لم يعد من الممكن فقدان أحداث النسخ الاحتياطي والاستعادة والإعداد أثناء تدوير الشاشة.</item>
+            <item>تنظيف شامل: إزالة الكود الميت، وترحيل الواجهات البرمجية المهجورة، وتحديث التبعيات.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>أول إصدار عام مفتوح المصدر (FOSS) من MaterialMusic.</item>
+            <item>يتضمن التشغيل المحلي وقوائم التشغيل والمفضلة وكلمات الأغاني وإحصاءات الاستماع وتنسيق Material 3 الديناميكي والأدوات والنسخ الاحتياطي والاستعادة.</item>
+            <item>يحافظ على دعم Navidrome/Subsonic وJellyfin المستضافة ذاتياً، مع كلمات LRCLIB الاختيارية والبحث عن صور الفنانين من Deezer.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>إزالة تبعيات وقت التشغيل الخاصة بـ Telegram وNetEase وQQ Music وGoogle Drive وGemini وCast وWear OS وفوترة Play Store وFirebase وCrashlytics وGoogle Play Services.</item>
+            <item>إزالة تسجيل الاستماع العام عبر Last.fm وListenBrainz؛ ويبقى الإبلاغ عبر Navidrome/Subsonic المستضاف ذاتياً مقتصراً على خادم المستخدم نفسه.</item>
+            <item>إزالة الترجمات المضمنة ومحدد اللغة داخل التطبيق في هذا الإصدار الأول مفتوح المصدر؛ وتصدر الموارد الإنجليزية أولاً.</item>
+            <item>إزالة مسارات الإصدار التي تعتمد على ملفات توقيع محلية أو خاصة، أو قيم توقيع وهمية، أو افتراضات خاصة بمتاجر التطبيقات فقط.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>إضافة بيانات github الوصفية وبيانات متجر Fastlane وملاحظات الخصوصية والأمان وتوثيق التبعيات والتراخيص وإرشادات المساهمين.</item>
+            <item>تبقى نسخ الإصدار غير موقّعة عند غياب مفاتيح التوقيع المحلية.</item>
+            <item>إضافة pixelplayer.disableReleaseSigning=true لنسخ تحقق غير موقّعة قابلة لإعادة الإنتاج.</item>
+            <item>توثيق مسارات تراخيص الأصول والتبعيات، بما في ذلك مكونات Maven الأصلية/الثنائية وتبعيات JitPack.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>يتطلب بث السحابة عبر Loopback الآن رمزاً مميزاً لكل جلسة.</item>
+            <item>تتجاهل استعادة النسخة الاحتياطية مفاتيح التفضيلات التي تملكها معالجات الوحدات المخصصة.</item>
+            <item>تم تشديد تسجيل سجلات الإصدار بحيث لا تتجاوز ترويسات طلبات HTTP وسجلات أندرويد الخام مرشّح Timber الخاص بالإصدار.</item>
+            <item>يتضمن أيضاً حفظ قوائم التشغيل الذكية، وفحص المسارات المكررة، والتحكم في سرعة التشغيل، ورسائل فشل أوضح للتشغيل والمزامنة، وإمكانية وصول محسّنة.</item>
+        </string-array>
+</resources>

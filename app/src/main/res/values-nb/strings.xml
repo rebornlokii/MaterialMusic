@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">Hovedartist</string>
     <string name="artist_picker_shortcut_label">Artistside</string>
     <string name="artist_picker_title">Velg en artist</string>
-    <string name="close_notification_player">Lukk spiller</string>
-    <string name="external_playback_error">Kunne ikke åpne lydfilen.</string>
+        <string name="external_playback_error">Kunne ikke åpne lydfilen.</string>
     <string name="external_queue_label">Hurtigspilling</string>
-    <string name="glance_widget_description">Responsiv widget som tilpasser seg størrelsen</string>
-    <string name="next_track">Neste spor</string>
-    <string name="open_full_player">Åpne full spiller</string>
-    <string name="play_playback">Spill av</string>
-    <string name="player_no_playable_songs_in_genres">Ingen spillbare sanger funnet i valgte sjangere</string>
-    <string name="previous_track">Forrige spor</string>
-    <string name="setcat_playback_speed">Avspillingshastighet</string>
-    <string name="widget_bar_4x1_desc">Kompakt spillerlinje</string>
-    <string name="widget_control_4x2_desc">Full kontroll med blanding og repetisjon</string>
-    <string name="widget_grid_2x2_desc">Minimalistisk kvadratisk spiller</string>
-</resources>
+        <string name="next_track">Neste spor</string>
+        <string name="play_playback">Spill av</string>
+        <string name="previous_track">Forrige spor</string>
+                </resources>

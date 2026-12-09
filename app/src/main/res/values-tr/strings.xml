@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">Ana sanatçı</string>
     <string name="artist_picker_shortcut_label">Sanatçı sayfası</string>
     <string name="artist_picker_title">Bir Sanatçı Seçin</string>
-    <string name="close_notification_player">Oynatıcıyı kapat</string>
-    <string name="external_playback_error">Bu ses dosyası açılamadı.</string>
+        <string name="external_playback_error">Bu ses dosyası açılamadı.</string>
     <string name="external_queue_label">Hızlı oynat</string>
-    <string name="glance_widget_description">Boyutuna göre uyum sağlayan duyarlı araç takımı (widget)</string>
-    <string name="next_track">Sonraki parça</string>
-    <string name="open_full_player">Tam oynatıcıyı aç</string>
-    <string name="play_playback">Oynat</string>
-    <string name="player_no_playable_songs_in_genres">Seçilen türlerde oynatılabilir şarkı bulunamadı</string>
-    <string name="previous_track">Önceki parça</string>
-    <string name="setcat_playback_speed">Oynatma hızı</string>
-    <string name="widget_bar_4x1_desc">Kompakt oynatıcı çubuğu</string>
-    <string name="widget_control_4x2_desc">Karıştırma ve tekrarlama özellikli tam kontroller</string>
-    <string name="widget_grid_2x2_desc">Minimalist kare oynatıcı</string>
-</resources>
+        <string name="next_track">Sonraki parça</string>
+        <string name="play_playback">Oynat</string>
+        <string name="previous_track">Önceki parça</string>
+                </resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Designoppgradering med Material 3 Expressive: et nytt bevegelsesskjema, bølgete fremdriftsindikatorer og formtransformerende animasjoner i hele appen.</item>
+            <item>Jellyfin-servere over vanlig HTTP er nå tillatt for VPN- og lokalnettverksverter.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>Mindre app: slankere regler for kodekomprimering sparer rundt 1,5 MB installasjonsstørrelse.</item>
+            <item>Raskere og jevnere oppstart: Baseline Profiles ble generert på nytt fra bunnen av for å passe til det nye brukergrensesnittet og de nye kodeveiene.</item>
+            <item>Kjappere lister, paneler og equalizer takket være en omfattende ytelsesgjennomgang av Compose.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Mer pålitelig skyavspilling: avbrutte Navidrome/Jellyfin-forespørsler rapporteres ikke lenger feilaktig som nettverksfeil når du hopper raskt mellom spor.</item>
+            <item>Hendelser for sikkerhetskopiering, gjenoppretting og oppsett kan ikke lenger gå tapt ved skjermrotasjon.</item>
+            <item>Vårrengjøring: ubrukt kode fjernet, utdaterte API-er migrert og avhengigheter oppdatert.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>Første offentlige FOSS-utgivelse av MaterialMusic.</item>
+            <item>Inkluderer lokal avspilling, spillelister, favoritter, sangtekster, lyttestatistikk, dynamisk Material 3-tema, widgeter og sikkerhetskopiering/gjenoppretting.</item>
+            <item>Beholder støtte for selvhostet Navidrome/Subsonic og Jellyfin, pluss valgfritt oppslag av sangtekster via LRCLIB og av artistbilder fra Deezer.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Fjernet kjøretidsavhengighetene til Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, Play Store-fakturering, Firebase, Crashlytics og Google Play Services.</item>
+            <item>Fjernet offentlig scrobbling til Last.fm og ListenBrainz; rapportering til selvhostet Navidrome/Subsonic er fortsatt begrenset til brukerens egen server.</item>
+            <item>Fjernet medfølgende oversettelser og språkvelgeren i appen for denne første FOSS-utgivelsen; engelske ressurser leveres først.</item>
+            <item>Fjernet utgivelsesløp som var avhengige av lokale/private signeringsartefakter, dummy-signeringsverdier eller antakelser som bare gjaldt app-butikker.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>La til github-metadata, Fastlane-butikkmetadata, personvernnotater, sikkerhetsnotater, dokumentasjon av avhengigheter/lisenser og veiledning for bidragsytere.</item>
+            <item>Utgivelsesbygg forblir usignerte når lokale signeringsnøkler mangler.</item>
+            <item>La til pixelplayer.disableReleaseSigning=true for deterministiske, usignerte verifiseringsbygg.</item>
+            <item>Dokumenterte lisensspor for ressurser og avhengigheter, inkludert native/binære Maven-artefakter og JitPack-avhengigheter.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Loopback-skystrømming krever nå et token per økt.</item>
+            <item>Gjenoppretting av sikkerhetskopi ignorerer innstillingsnøkler som eies av dedikerte modulbehandlere.</item>
+            <item>Logging i utgivelsesbygg er strammet inn, slik at HTTP-forespørselshoder og rå Android-logger ikke omgår Timber-utgivelsesfilteret.</item>
+            <item>Inkluderer også vedvarende smarte spillelister, skanning etter duplikate spor, kontroll av avspillingshastighet, tydeligere feilmeldinger ved avspilling og synkronisering, og bedre tilgjengelighet.</item>
+        </string-array>
+</resources>

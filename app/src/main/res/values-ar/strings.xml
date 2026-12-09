@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">الفنان الرئيسي</string>
     <string name="artist_picker_shortcut_label">صفحة الفنان</string>
     <string name="artist_picker_title">اختر فناناً</string>
-    <string name="close_notification_player">إغلاق المشغل</string>
-    <string name="external_playback_error">تعذر فتح ملف الصوت هذا.</string>
+        <string name="external_playback_error">تعذر فتح ملف الصوت هذا.</string>
     <string name="external_queue_label">تشغيل سريع</string>
-    <string name="glance_widget_description">أداة ذكية مستجيبة تتكيف مع حجمها</string>
-    <string name="next_track">المسار التالي</string>
-    <string name="open_full_player">فتح المشغل الكامل</string>
-    <string name="play_playback">تشغيل</string>
-    <string name="player_no_playable_songs_in_genres">لم يتم العثور على أغانٍ قابلة للتشغيل في الأنواع المحددة</string>
-    <string name="previous_track">المسار السابق</string>
-    <string name="setcat_playback_speed">سرعة التشغيل</string>
-    <string name="widget_bar_4x1_desc">شريط مشغل مضغوط</string>
-    <string name="widget_control_4x2_desc">عناصر تحكم كاملة مع التشغيل العشوائي والتكرار</string>
-    <string name="widget_grid_2x2_desc">مشغل مربع بسيط</string>
-</resources>
+        <string name="next_track">المسار التالي</string>
+        <string name="play_playback">تشغيل</string>
+        <string name="previous_track">المسار السابق</string>
+                </resources>

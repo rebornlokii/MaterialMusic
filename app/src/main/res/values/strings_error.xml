@@ -54,7 +54,7 @@
     <string name="player_batch_delete_partial_format">%1$d of %2$d files deleted</string>
     <string name="player_delete_files_failed">Failed to delete files</string>
     <string name="player_file_deleted">File deleted</string>
-    <string name="player_delete_file_not_found">Can't delete the file or file not found</string>
+    <string name="player_delete_file_not_found">Can\'t delete the file or file not found</string>
     <string name="player_deletion_cancelled">Deletion cancelled</string>
     <string name="player_permission_denied_edit_files">Permission denied – cannot edit files</string>
     <string name="player_permission_denied_save_lyrics">Permission denied – cannot save lyrics</string>
@@ -72,8 +72,8 @@
     <string name="playlist_restored_toast">Playlist restored</string>
     <string name="delete_songs_permanent_message">These songs will be permanently deleted from your device and cannot be recovered.</string>
     <string name="delete_action">Delete</string>
-    <string name="player_error_skipping">Couldn't play this track — skipping</string>
-    <string name="player_unsupported_format">Can't play %1$s: this device has no decoder for %2$s</string>
+    <string name="player_error_skipping">Couldn\'t play this track — skipping</string>
+    <string name="player_unsupported_format">Can\'t play %1$s: this device has no decoder for %2$s</string>
     <string name="player_unsupported_format_unknown">this format</string>
     <string name="sync_failed_toast">Library sync failed. Pull down to refresh and try again.</string>
     <string name="sync_scanning">Scanning music files…</string>
@@ -88,9 +88,7 @@
     <string name="setcat_find_duplicates_subtitle">Scan your library for tracks that appear more than once.</string>
     <string name="dialog_delete_song_title">Delete song?</string>
     <string name="dialog_delete_song_message">\"%1$s\" by %2$s\n\nThis song will be permanently deleted from your device and cannot be recovered.</string>
-    <string name="album_cover_for">Cover of %1$s</string>
-    <string name="album_detail_meta_line">%1$s · %2$s</string>
-    <string name="album_id_not_found">Album ID not found</string>
+            <string name="album_id_not_found">Album ID not found</string>
     <string name="album_not_found">Album not found</string>
     <string name="artist_id_not_found">Artist ID not found</string>
     <string name="artist_page_albums_collapsed_by_default">Start with Albums Collapsed</string>
@@ -98,12 +96,7 @@
     <string name="artist_page_collapse_all_albums">Collapse all</string>
     <string name="artist_page_expand_all_albums">Expand all</string>
     <string name="artist_page_settings_section">Artist Page</string>
-    <string name="artist_picker_count_multiple">%1$d artists</string>
-    <string name="artist_picker_count_single">1 artist</string>
-    <string name="artist_picker_primary_label">Primary artist</string>
-    <string name="artist_picker_shortcut_label">Artist page</string>
-    <string name="artist_picker_title">Pick an Artist</string>
-    <string name="audio_bookmarks_actions">Bookmark actions</string>
+                        <string name="audio_bookmarks_actions">Bookmark actions</string>
     <string name="audio_bookmarks_back_to_top">Back to top</string>
     <string name="audio_bookmarks_cd_add">Save bookmark</string>
     <string name="audio_bookmarks_cd_delete_selected">Delete selected</string>
@@ -232,19 +225,7 @@
     <string name="dash_title_playlists">Playlists</string>
     <string name="data_exported_successfully">Data exported successfully</string>
     <string name="data_restored_successfully">Data restored successfully</string>
-    <plurals name="delete_playlists_confirmation_body">
-        <item quantity="one">Are you sure you want to delete %d playlist?</item>
-        <item quantity="other">Are you sure you want to delete %d playlists?</item>
-    </plurals>
-    <plurals name="delete_playlists_confirmation_title">
-        <item quantity="one">Delete %d playlist?</item>
-        <item quantity="other">Delete %d playlists?</item>
-    </plurals>
-    <plurals name="delete_songs_confirmation_title">
-        <item quantity="one">Delete %d song?</item>
-        <item quantity="other">Delete %d songs?</item>
-    </plurals>
-    <string name="delimiter_add_title">Add New Delimiter</string>
+                <string name="delimiter_add_title">Add New Delimiter</string>
     <string name="delimiter_defaults_title">Default Delimiters</string>
     <string name="delimiter_hint">e.g., / or ;</string>
     <string name="delimiter_label_space">Space</string>
@@ -256,19 +237,7 @@
     <string name="delimiter_toast_at_least_one">At least one delimiter is required</string>
     <string name="delimiter_toast_invalid">Delimiter already exists or is invalid</string>
     <string name="delimiter_toast_reset">Delimiters reset to defaults</string>
-    <string name="detail_hero_add_to_playlist">Add to playlist</string>
-    <string name="detail_hero_add_to_queue">Add to queue</string>
-    <string name="detail_hero_album_count_many">%1$d Albums</string>
-    <string name="detail_hero_album_count_one">1 Album</string>
-    <string name="detail_hero_duration_hours">%1$d h %2$d min</string>
-    <string name="detail_hero_duration_minutes">%1$d min</string>
-    <string name="detail_hero_more_actions">More actions</string>
-    <string name="detail_hero_pause">Pause</string>
-    <string name="detail_hero_play">Play</string>
-    <string name="detail_hero_play_next">Play next</string>
-    <string name="detail_hero_resume">Resume</string>
-    <string name="detail_hero_shuffle">Shuffle</string>
-    <string name="dev_test_crash_message">Test crash triggered from Developer Options - This is intentional for testing the crash reporting system</string>
+                                                    <string name="dev_test_crash_message">Test crash triggered from Developer Options - This is intentional for testing the crash reporting system</string>
     <string name="dialog_cannot_undo">This action cannot be undone.</string>
     <string name="dialog_rebuild_database_message">This will rebuild local files from MediaStore and remove local imported lyrics, favorites, and custom metadata for those songs. Navidrome and Jellyfin songs are preserved. This action cannot be undone.</string>
     <string name="dialog_rebuild_database_title">Rebuild database?</string>
@@ -278,13 +247,7 @@
     <string name="error_share_song_format">Could not share song: %1$s</string>
     <string name="error_unknown">Unknown error</string>
     <string name="export_failed_format">Export failed: %1$s</string>
-    <plurals name="exported_playlists_message">
-        <item quantity="one">Exported %1$d playlist to %2$s</item>
-        <item quantity="other">Exported %1$d playlists to %2$s</item>
-    </plurals>
-    <string name="external_playback_error">Unable to open that audio file.</string>
-    <string name="external_queue_label">Quick play</string>
-    <string name="home_your_mix_queue_name">Your Mix</string>
+                <string name="home_your_mix_queue_name">Your Mix</string>
     <string name="home_your_mix_subtitle">Today\'s Mix for you</string>
     <string name="import_backup_hint">Select a .pxpl backup file to inspect. You\'ll choose which sections to restore in the next step.</string>
     <string name="import_backup_toolbar_title">Import Backup</string>
@@ -311,27 +274,7 @@
     <string name="musicbrainz_save_failed_fallback">MusicBrainz metadata could not be saved</string>
     <string name="musicbrainz_search_failed_fallback">MusicBrainz search failed</string>
     <string name="musicbrainz_searching">Searching for recording matches…</string>
-    <plurals name="n_files_deleted">
-        <item quantity="one">%d file deleted</item>
-        <item quantity="other">%d files deleted</item>
-    </plurals>
-    <plurals name="n_songs_added_to_favorites">
-        <item quantity="one">%d song added to favorites</item>
-        <item quantity="other">%d songs added to favorites</item>
-    </plurals>
-    <plurals name="n_songs_added_to_queue">
-        <item quantity="one">%d song added to queue</item>
-        <item quantity="other">%d songs added to queue</item>
-    </plurals>
-    <plurals name="n_songs_removed_from_favorites">
-        <item quantity="one">%d song removed from favorites</item>
-        <item quantity="other">%d songs removed from favorites</item>
-    </plurals>
-    <plurals name="n_songs_will_play_next">
-        <item quantity="one">%d song will play next</item>
-        <item quantity="other">%d songs will play next</item>
-    </plurals>
-    <string name="no_valid_songs">No valid songs found to play</string>
+                        <string name="no_valid_songs">No valid songs found to play</string>
     <string name="path_delimiters_toolbar_title">Delimiters</string>
     <string name="rebuild">Rebuild</string>
     <string name="restore_completed_partial_issues">Restore completed with some unresolved issues.</string>
@@ -342,11 +285,7 @@
     <string name="restore_selected">Restore selected</string>
     <string name="restoring">Restoring</string>
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
-    <plurals name="sharing_playlists_message">
-        <item quantity="one">Sharing %d playlist</item>
-        <item quantity="other">Sharing %d playlists</item>
-    </plurals>
-    <string name="shortcut_playlist_short">Playlist</string>
+        <string name="shortcut_playlist_short">Playlist</string>
     <string name="shortcut_shuffle_long">Shuffle all songs</string>
     <string name="shortcut_shuffle_short">Shuffle</string>
     <string name="skip_for_now">Skip for now</string>
@@ -359,11 +298,7 @@
     <string name="sleep_timer_label_current_track">Current track</string>
     <string name="sleep_timer_label_previous_track">Previous track</string>
     <string name="sleep_timer_n_minutes_format">%1$d minutes</string>
-    <plurals name="sleep_timer_play_count_times">
-        <item quantity="one">%d time</item>
-        <item quantity="other">%d times</item>
-    </plurals>
-    <string name="sleep_timer_set_for_minutes_toast">Timer set for %1$d minutes.</string>
+        <string name="sleep_timer_set_for_minutes_toast">Timer set for %1$d minutes.</string>
     <string name="sleep_timer_ui_cancel_timer">Cancel timer</string>
     <string name="sleep_timer_ui_custom_time">Custom time</string>
     <string name="sleep_timer_ui_end_of_current_track">End of current track</string>
@@ -372,11 +307,7 @@
     <string name="sleep_timer_ui_set_custom_duration">Set custom duration</string>
     <string name="sleep_timer_ui_slider_label_timer">Timer</string>
     <string name="sleep_timer_ui_title">Sleep timer</string>
-    <plurals name="song_count">
-        <item quantity="one">%d Song</item>
-        <item quantity="other">%d Songs</item>
-    </plurals>
-    <string name="sync_complete">Sync complete</string>
+        <string name="sync_complete">Sync complete</string>
     <string name="sync_files_progress">%1$d of %2$d files</string>
     <string name="sync_in_progress">Syncing library…</string>
     <string name="sync_indicator_rebuilding">Rebuilding database</string>

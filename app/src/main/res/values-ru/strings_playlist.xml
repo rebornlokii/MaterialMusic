@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="playlist_empty_title">This playlist is empty.</string>
-    <string name="playlist_empty_folder_body">This folder doesn't contain songs.</string>
-    <string name="playlist_empty_add_hint">Tap on 'Add Songs' to begin.</string>
+    <string name="playlist_empty_folder_body">This folder doesn\'t contain songs.</string>
+    <string name="playlist_empty_add_hint">Tap on \'Add Songs\' to begin.</string>
     <string name="playlist_empty_smart_body">No songs match this smart rule yet.</string>
     <string name="playlist_options_title">Playlist options</string>
     <string name="edit_playlist">Edit playlist</string>
@@ -46,7 +46,7 @@
     <string name="palette_label_expressive">Expressive</string>
     <string name="palette_label_fruit_salad">Fruit Salad</string>
     <string name="color_accuracy_title">Color accuracy</string>
-    <string name="color_accuracy_subtitle">0 keeps the current tuning. Higher values stay closer to the album art's dominant hue.</string>
+    <string name="color_accuracy_subtitle">0 keeps the current tuning. Higher values stay closer to the album art\'s dominant hue.</string>
     <string name="accuracy_current">Current</string>
     <string name="accuracy_more_accurate">More accurate</string>
     <string name="accuracy_summary_current">0 • Current</string>
@@ -58,7 +58,7 @@
     <string name="smart_rule_recently_played_title">Recently Played</string>
     <string name="smart_rule_recently_played_subtitle">Songs you listened to most recently.</string>
     <string name="smart_rule_forgotten_favorites_title">Forgotten Favorites</string>
-    <string name="smart_rule_forgotten_favorites_subtitle">Favorite tracks you haven't played in a while.</string>
+    <string name="smart_rule_forgotten_favorites_subtitle">Favorite tracks you haven\'t played in a while.</string>
     <string name="smart_rule_new_gems_title">New Gems</string>
     <string name="smart_rule_new_gems_subtitle">Recently added tracks with low play counts.</string>
     <string name="auto_generated_collage">Auto-generated collage</string>
@@ -79,7 +79,7 @@
     <string name="enter_playlist_name">Enter a playlist name</string>
     <string name="no_songs_match_query">No songs match "%1$s"</string>
     <string name="no_playlist_created">No playlist has been created.</string>
-    <string name="new_playlist_hint">Touch the 'New Playlist' button to start.</string>
+    <string name="new_playlist_hint">Touch the \'New Playlist\' button to start.</string>
     <string name="reset_presets_title">Reset presets</string>
     <string name="reset_presets_message">This will restore the default preset order and visibility. Continue?</string>
     <string name="manage_presets_title">Manage presets</string>
@@ -116,19 +116,7 @@
     <string name="playlist_not_found">Playlist not found.</string>
     <string name="playlist_share_chooser_title">Share playlists</string>
     <string name="playlist_share_failed">Share failed: %1$s</string>
-    <string name="playlist_created_songs_added_toast">playlist_created_songs_added_toast</string>
-    <string name="playlist_dismissed_message">playlist_dismissed_message</string>
-    <string name="playlist_picker_add_songs_title">playlist_picker_add_songs_title</string>
-    <string name="playlist_picker_select_playlists">playlist_picker_select_playlists</string>
-    <string name="playlist_saved_toast">playlist_saved_toast</string>
-    <string name="playlist_songs_added_toast">playlist_songs_added_toast</string>
-    <string name="playlist_view">playlist_view</string>
-    <string name="presets_cd_delete">presets_cd_delete</string>
-    <string name="presets_cd_rename">presets_cd_rename</string>
-    <string name="presets_cd_unpin">presets_cd_unpin</string>
-    <string name="presets_empty">presets_empty</string>
-    <string name="presets_saved_title">presets_saved_title</string>
-    <string name="create_playlist_dialog_title">create_playlist_dialog_title</string>
+                                                    <string name="create_playlist_dialog_title">create_playlist_dialog_title</string>
     <string name="create_playlist_name_label">create_playlist_name_label</string>
     <string name="create_playlist_name_placeholder">create_playlist_name_placeholder</string>
 

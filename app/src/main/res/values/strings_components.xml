@@ -180,10 +180,7 @@
     <string name="edit_song_toolbar_title">edit_song_toolbar_title</string>
     <string name="edit_song_unable_to_load_image">edit_song_unable_to_load_image</string>
     <string name="folder_state_excluded">folder_state_excluded</string>
-    <string name="previous_track">previous_track</string>
-    <string name="next_track">next_track</string>
-    <string name="play_playback">play_playback</string>
-    <string name="song_field_album">song_field_album</string>
+                <string name="song_field_album">song_field_album</string>
     <string name="song_field_album_artist">song_field_album_artist</string>
     <string name="song_field_artist">song_field_artist</string>
     <string name="song_field_artist_optional">song_field_artist_optional</string>
@@ -239,4 +236,9 @@
     <string name="percent">percent</string>
     <string name="dot_space_suffix">dot_space_suffix</string>
     <string name="loading">loading</string>
+    <string name="widget_tap_to_play">Tap to play</string>
+    <string name="cd_add_to_favorites">Add to favorites</string>
+    <string name="cd_like_all">Like all</string>
+    <string name="folder_state_included">Included</string>
+    <string name="song_info_choose_tone">Set as sound</string>
 </resources>

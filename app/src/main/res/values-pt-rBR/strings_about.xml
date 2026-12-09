@@ -53,7 +53,7 @@
     <string name="lrclib_uri" translatable="false">https://lrclib.net/</string>
     <string name="lyrics_not_found">Lyrics not found</string>
     <string name="search_lyrics_online_prompt">Would you like to search for lyrics online?</string>
-    <string name="lyrics_custom_search_hint">We couldn't find lyrics automatically. You can edit the title or artist and try searching manually.</string>
+    <string name="lyrics_custom_search_hint">We couldn\'t find lyrics automatically. You can edit the title or artist and try searching manually.</string>
     <string name="failed_to_search_for_lyrics">Failed to search for lyrics</string>
     <string name="failed_to_fetch_lyrics_from_remote">Failed to fetch lyrics from remote</string>
     <string name="lyrics_fetch_timeout">Connection timed out. Please check your internet connection.</string>
@@ -167,7 +167,7 @@
     <string name="setcat_filtering">Filtering</string>
     <string name="setcat_folder_album_art_permission_required">Full photo access is required to read album and artist images from your music folders.</string>
     <string name="setcat_folder_album_art_refreshing">Refreshing artwork…</string>
-    <string name="setcat_folder_album_art_subtitle">Use cover.jpg, folder.jpg or a similar image from a song's own folder as its album art, in preference to embedded artwork. Shared folders such as Music, Downloads, DCIM and Pictures are ignored. Artist folders are also checked for artist.jpg, band.jpg and PNG variants. Manually chosen artist photos take priority.</string>
+    <string name="setcat_folder_album_art_subtitle">Use cover.jpg, folder.jpg or a similar image from a song\'s own folder as its album art, in preference to embedded artwork. Shared folders such as Music, Downloads, DCIM and Pictures are ignored. Artist folders are also checked for artist.jpg, band.jpg and PNG variants. Manually chosen artist photos take priority.</string>
     <string name="setcat_folder_album_art_title">Use folder cover images</string>
     <string name="setcat_folder_back_gesture_subtitle">In Folders tab, system back navigates folder stack before leaving Library.</string>
     <string name="setcat_folder_back_gesture_title">Back gesture controls folders</string>
@@ -183,7 +183,7 @@
     <string name="setcat_gain_mode_label">Gain Mode</string>
     <string name="setcat_gain_mode_track">Track</string>
     <string name="setcat_gain_mode_album">Album</string>
-    <string name="setcat_global_now_playing_theme_subtitle">Colors the whole app from the current song's album art. Light and dark mode are still respected.</string>
+    <string name="setcat_global_now_playing_theme_subtitle">Colors the whole app from the current song\'s album art. Light and dark mode are still respected.</string>
     <string name="setcat_global_now_playing_theme_title">Use now playing colors across the app</string>
     <string name="setcat_global_theme">Global Theme</string>
     <string name="setcat_group_local_albums_by_title">Group local albums by title</string>
@@ -200,7 +200,7 @@
     <string name="setcat_import_backup_subtitle">Browse or pick from recent backups. Selected data will replace current data.</string>
     <string name="setcat_import_backup_title">Import Backup</string>
     <string name="setcat_interface_scale_percent">%1$d%%</string>
-    <string name="setcat_interface_scale_subtitle">Resize the app's interface without changing Android's display settings.</string>
+    <string name="setcat_interface_scale_subtitle">Resize the app\'s interface without changing Android\'s display settings.</string>
     <string name="setcat_interface_scale_title">Interface size</string>
     <string name="setcat_keep_playing_desc">If off, removing the app from recents will stop playback.</string>
     <string name="setcat_keep_playing_label">Keep playing after closing</string>
@@ -296,7 +296,7 @@
     <string name="setcat_show_queue_history_title">Show queue history</string>
     <string name="setcat_show_scrollbar_subtitle">Display lateral scrollbar on music lists for quick scrolling</string>
     <string name="setcat_show_scrollbar_title">Show Scrollbar</string>
-    <string name="setcat_smart_crossfade_subtitle">Match the crossfade length to the songs' tempo when their BPM tags are compatible.</string>
+    <string name="setcat_smart_crossfade_subtitle">Match the crossfade length to the songs\' tempo when their BPM tags are compatible.</string>
     <string name="setcat_smart_crossfade_title">Smart crossfade</string>
     <string name="setcat_smart_mix_history_action">Clear history</string>
     <string name="setcat_smart_mix_history_cleared">Smart Mix history cleared</string>
@@ -306,7 +306,7 @@
     <string name="setcat_smooth_corners_title">Use Smooth Corners</string>
     <string name="setcat_sync_full_rescan_label">Running full rescan</string>
     <string name="setcat_sync_scanning">Sync and Scanning</string>
-    <string name="setcat_system_font_subtitle">Use Android's default typeface instead of PixelPlayer's rounded font.</string>
+    <string name="setcat_system_font_subtitle">Use Android\'s default typeface instead of PixelPlayer\'s rounded font.</string>
     <string name="setcat_system_font_title">Use system font</string>
     <string name="setcat_tap_bg_closes_subtitle">Tap the blurred background to close the player sheet.</string>
     <string name="setcat_tap_bg_closes_title">Tap background closes player</string>

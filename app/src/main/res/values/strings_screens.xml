@@ -1,12 +1,3 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="tab_songs">SONGS</string>
-    <string name="tab_albums">ALBUMS</string>
-    <string name="tab_artists">ARTISTS</string>
-    <string name="cd_shuffle_play">Shuffle Play</string>
-    <string name="cd_album_art_for_title">Album art for %1$s</string>
-    <string name="cd_options">Options</string>
-    <string name="cd_generic_artist">Generic artist</string>
-    <string name="cd_play_album">Play album</string>
-    <string name="cd_shuffle_play_album">Shuffle play album</string>
-</resources>
+                                    </resources>

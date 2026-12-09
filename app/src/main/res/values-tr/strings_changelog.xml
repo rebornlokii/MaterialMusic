@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Material 3 Expressive tasarım turu: uygulama genelinde yeni bir hareket şeması, dalgalı ilerleme göstergeleri ve şekil dönüştüren animasyonlar.</item>
+            <item>VPN ve yerel ağ ana makineleri için düz HTTP üzerinden Jellyfin sunucularına artık izin veriliyor.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>Daha küçük uygulama: daha yalın kod küçültme kuralları kurulum boyutundan yaklaşık 1,5 MB azaltıyor.</item>
+            <item>Daha hızlı, akıcı açılış: Baseline Profiles, yeni arayüz ve kod yollarına uyması için baştan oluşturuldu.</item>
+            <item>Kapsamlı bir Compose performans çalışması sayesinde listeler, sayfalar ve ekolayzer daha seri.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Daha güvenilir bulut oynatma: şarkılar hızlıca atlanırken iptal edilen Navidrome/Jellyfin istekleri artık yanlışlıkla ağ hatası olarak bildirilmiyor.</item>
+            <item>Yedekleme, geri yükleme ve kurulum olayları artık ekran döndürme sırasında kaybolamıyor.</item>
+            <item>Bahar temizliği: ölü kod kaldırıldı, kullanımdan kaldırılmış API\'ler taşındı ve bağımlılıklar güncellendi.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>MaterialMusic\'in ilk herkese açık FOSS sürümü.</item>
+            <item>Yerel oynatma, çalma listeleri, favoriler, şarkı sözleri, dinleme istatistikleri, dinamik Material 3 temalandırma, widget\'lar ve yedekleme/geri yükleme içerir.</item>
+            <item>Kendi barındırdığınız Navidrome/Subsonic ve Jellyfin desteğini korur; ayrıca isteğe bağlı LRCLIB şarkı sözleri ve Deezer sanatçı görseli aramasını sunar.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, Play Store faturalandırması, Firebase, Crashlytics ve Google Play Services çalışma zamanı bağımlılıkları kaldırıldı.</item>
+            <item>Herkese açık Last.fm ve ListenBrainz dinleme bildirimi (scrobbling) kaldırıldı; kendi barındırdığınız Navidrome/Subsonic raporlaması kullanıcının kendi sunucusuyla sınırlı kalır.</item>
+            <item>Bu ilk FOSS sürümü için paketlenmiş çeviriler ve uygulama içi dil seçici kaldırıldı; önce İngilizce kaynaklar sunuluyor.</item>
+            <item>Yerel/özel imzalama dosyalarına, sahte imzalama değerlerine veya yalnızca uygulama mağazalarına özgü varsayımlara dayanan yayın yolları kaldırıldı.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>github meta verileri, Fastlane mağaza meta verileri, gizlilik notları, güvenlik notları, bağımlılık/lisans belgeleri ve katkıda bulunanlar için rehber eklendi.</item>
+            <item>Yerel imzalama anahtarları yoksa sürüm derlemeleri imzasız kalır.</item>
+            <item>Tekrarlanabilir imzasız doğrulama derlemeleri için pixelplayer.disableReleaseSigning=true eklendi.</item>
+            <item>Yerel/ikili Maven yapıtları ve JitPack bağımlılıkları dahil olmak üzere varlık ve bağımlılık lisans izleri belgelendi.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Loopback bulut akışı artık oturum başına bir jeton gerektiriyor.</item>
+            <item>Yedek geri yükleme, özel modül işleyicilerine ait tercih anahtarlarını yok sayar.</item>
+            <item>HTTP istek başlıkları ve ham Android günlükleri Timber sürüm filtresini atlamasın diye sürüm günlüğü sıkılaştırıldı.</item>
+            <item>Ayrıca akıllı çalma listesi kalıcılığı, yinelenen parça taraması, oynatma hızı kontrolü, daha net oynatma/senkronizasyon hata mesajları ve geliştirilmiş erişilebilirlik de içerir.</item>
+        </string-array>
+</resources>

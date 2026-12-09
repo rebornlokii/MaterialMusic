@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Passe de design Material 3 Expressive : nouveau schéma de mouvement, indicateurs de progression ondulés et animations de transformation de formes dans toute l\'application.</item>
+            <item>Les serveurs Jellyfin en HTTP simple sont désormais autorisés pour les hôtes VPN et du réseau local.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>Application plus légère : des règles de réduction du code plus strictes retirent environ 1,5 Mo de la taille d\'installation.</item>
+            <item>Démarrage plus rapide et plus fluide : les Baseline Profiles ont été régénérés de zéro pour correspondre à la nouvelle interface et aux nouveaux chemins de code.</item>
+            <item>Listes, feuilles et égaliseur plus réactifs grâce à une vaste passe de performance Compose.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Lecture cloud plus fiable : les requêtes Navidrome/Jellyfin annulées ne sont plus signalées à tort comme des erreurs réseau lorsque vous passez rapidement d\'une piste à l\'autre.</item>
+            <item>Les événements de sauvegarde, de restauration et de configuration ne peuvent plus être perdus lors de la rotation de l\'écran.</item>
+            <item>Grand ménage de printemps : code mort supprimé, API obsolètes migrées et dépendances mises à jour.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>Première version FOSS publique de MaterialMusic.</item>
+            <item>Comprend la lecture locale, les playlists, les favoris, les paroles, les statistiques d\'écoute, le thème dynamique Material 3, les widgets et la sauvegarde/restauration.</item>
+            <item>Conserve la prise en charge de Navidrome/Subsonic et Jellyfin auto-hébergés, ainsi que les paroles LRCLIB et la recherche de visuels d\'artistes Deezer, en option.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Suppression des dépendances d\'exécution Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, facturation Play Store, Firebase, Crashlytics et Google Play Services.</item>
+            <item>Suppression du scrobbling public Last.fm et ListenBrainz ; le suivi Navidrome/Subsonic auto-hébergé reste limité au serveur de l\'utilisateur.</item>
+            <item>Suppression des traductions intégrées et du sélecteur de langue dans l\'application pour cette première version FOSS ; les ressources en anglais sont livrées en premier.</item>
+            <item>Suppression des chemins de publication qui dépendaient d\'artefacts de signature locaux/privés, de valeurs de signature factices ou d\'hypothèses propres aux magasins d\'applications.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>Ajout des métadonnées github, des métadonnées de boutique Fastlane, des notes de confidentialité, des notes de sécurité, de la documentation des dépendances/licences et d\'un guide pour les contributeurs.</item>
+            <item>Les versions de production restent non signées en l\'absence de clés de signature locales.</item>
+            <item>Ajout de pixelplayer.disableReleaseSigning=true pour des compilations de vérification non signées et déterministes.</item>
+            <item>Documentation de la traçabilité des licences des ressources et des dépendances, y compris les artefacts Maven natifs/binaires et les dépendances JitPack.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Le streaming cloud en boucle locale exige désormais un jeton par session.</item>
+            <item>La restauration de sauvegarde ignore les clés de préférences gérées par des modules dédiés.</item>
+            <item>Journalisation de production renforcée : les en-têtes de requêtes HTTP et les journaux Android bruts ne contournent plus le filtre de production de Timber.</item>
+            <item>Comprend aussi la persistance des playlists intelligentes, la recherche de pistes en double, le contrôle de la vitesse de lecture, des messages d\'échec de lecture/synchronisation plus clairs et une meilleure accessibilité.</item>
+        </string-array>
+</resources>

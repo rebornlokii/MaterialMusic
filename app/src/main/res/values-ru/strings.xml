@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">Основной исполнитель</string>
     <string name="artist_picker_shortcut_label">Страница исполнителя</string>
     <string name="artist_picker_title">Выберите исполнителя</string>
-    <string name="close_notification_player">Закрыть плеер</string>
-    <string name="external_playback_error">Не удалось открыть аудиофайл.</string>
+        <string name="external_playback_error">Не удалось открыть аудиофайл.</string>
     <string name="external_queue_label">Быстрое воспроизведение</string>
-    <string name="glance_widget_description">Адаптивный виджет, подстраивающийся под размер</string>
-    <string name="next_track">Следующий трек</string>
-    <string name="open_full_player">Открыть полный плеер</string>
-    <string name="play_playback">Воспроизвести</string>
-    <string name="player_no_playable_songs_in_genres">В выбранных жанрах не найдено воспроизводимых треков</string>
-    <string name="previous_track">Предыдущий трек</string>
-    <string name="setcat_playback_speed">Скорость воспроизведения</string>
-    <string name="widget_bar_4x1_desc">Компактная панель плеера</string>
-    <string name="widget_control_4x2_desc">Полное управление с перемешиванием и повтором</string>
-    <string name="widget_grid_2x2_desc">Минималистичный квадратный плеер</string>
-</resources>
+        <string name="next_track">Следующий трек</string>
+        <string name="play_playback">Воспроизвести</string>
+        <string name="previous_track">Предыдущий трек</string>
+                </resources>

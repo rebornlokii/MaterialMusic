@@ -7,15 +7,7 @@
     <string name="artist_picker_shortcut_label">Artist page</string>
     <string name="external_queue_label">Quick play</string>
     <string name="external_playback_error">Unable to open that audio file.</string>
-    <string name="open_full_player">Open full player</string>
-    <string name="close_notification_player">Close player</string>
-    <string name="previous_track">Previous track</string>
+            <string name="previous_track">Previous track</string>
     <string name="next_track">Next track</string>
     <string name="play_playback">Play</string>
-    <string name="glance_widget_description">Responsive widget that adapts to its size</string>
-    <string name="widget_bar_4x1_desc">Compact player bar</string>
-    <string name="widget_control_4x2_desc">Full controls with shuffle and repeat</string>
-    <string name="widget_grid_2x2_desc">Minimalist square player</string>
-    <string name="player_no_playable_songs_in_genres">No playable songs found in selected genres</string>
-    <string name="setcat_playback_speed">Playback speed</string>
-</resources>
+                        </resources>

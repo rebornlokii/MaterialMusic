@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Mejora del diseño Material 3 Expressive: un nuevo esquema de movimiento, indicadores de progreso ondulados y animaciones de transformación de formas en toda la app.</item>
+            <item>Ahora se permiten servidores Jellyfin sobre HTTP sin cifrar para hosts de VPN y de red local.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>App más ligera: unas reglas de reducción de código más ajustadas recortan unos 1,5 MB del tamaño de instalación.</item>
+            <item>Inicio más rápido y fluido: los Baseline Profiles se regeneraron desde cero para ajustarse a la nueva interfaz y a las nuevas rutas de código.</item>
+            <item>Listas, hojas y ecualizador más ágiles gracias a una amplia mejora de rendimiento de Compose.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Reproducción en la nube más fiable: las solicitudes canceladas de Navidrome/Jellyfin ya no se notifican por error como errores de red al saltar pistas rápidamente.</item>
+            <item>Los eventos de copia de seguridad, restauración y configuración ya no se pueden perder al girar la pantalla.</item>
+            <item>Limpieza general: se eliminó el código muerto, se migraron las API obsoletas y se actualizaron las dependencias.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>Primera versión FOSS pública de MaterialMusic.</item>
+            <item>Incluye reproducción local, listas de reproducción, favoritos, letras, estadísticas de escucha, temas dinámicos Material 3, widgets y copia de seguridad/restauración.</item>
+            <item>Mantiene la compatibilidad con Navidrome/Subsonic y Jellyfin autoalojados, además de la búsqueda opcional de letras en LRCLIB y de imágenes de artista en Deezer.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Se eliminaron las dependencias de ejecución de Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, la facturación de Play Store, Firebase, Crashlytics y Google Play Services.</item>
+            <item>Se eliminó el scrobbling público de Last.fm y ListenBrainz; el envío de datos a Navidrome/Subsonic autoalojado sigue limitado al servidor propio del usuario.</item>
+            <item>Se eliminaron las traducciones incluidas y el selector de idioma de la app en esta primera versión FOSS; primero se publican los recursos en inglés.</item>
+            <item>Se eliminaron las rutas de publicación que dependían de artefactos de firma locales o privados, valores de firma ficticios o supuestos exclusivos de tiendas de aplicaciones.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>Se añadieron metadatos de github, metadatos de tienda de Fastlane, notas de privacidad, notas de seguridad, documentación de dependencias y licencias, y guías para colaboradores.</item>
+            <item>Las compilaciones de lanzamiento permanecen sin firmar cuando faltan las claves de firma locales.</item>
+            <item>Se añadió pixelplayer.disableReleaseSigning=true para compilaciones de verificación sin firmar y deterministas.</item>
+            <item>Se documentó el rastro de licencias de recursos y dependencias, incluidos los artefactos Maven nativos o binarios y las dependencias de JitPack.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>El streaming en la nube por loopback ahora requiere un token por sesión.</item>
+            <item>La restauración de copias de seguridad ignora las claves de preferencias que pertenecen a gestores de módulo dedicados.</item>
+            <item>Se reforzó el registro en las versiones de lanzamiento para que las cabeceras de las solicitudes HTTP y los registros sin procesar de Android no eludan el filtro de lanzamiento de Timber.</item>
+            <item>También incluye persistencia de listas inteligentes, detección de pistas duplicadas, control de la velocidad de reproducción, mensajes de error de reproducción y sincronización más claros, y mejor accesibilidad.</item>
+        </string-array>
+</resources>

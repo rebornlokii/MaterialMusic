@@ -23,6 +23,4 @@
     <string name="queue_name_liked_songs">Liked Songs</string>
     <string name="queue_name_liked_songs_shuffled">Liked Songs (Shuffled)</string>
     <string name="queue_name_selected_songs">Selected Songs</string>
-    <string name="queue_empty">queue_empty</string>
-    <string name="queue_recently_played">queue_recently_played</string>
-</resources>
+        </resources>

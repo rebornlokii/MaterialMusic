@@ -15,8 +15,7 @@
     <string name="search_songs_to_include_placeholder">Search songs to include…</string>
     <string name="search_songs_by_title_artist_album">Search by title, artist, or album</string>
     <string name="search_playlists_hint">Search for playlists…</string>
-    <string name="cd_clear_search">Clear search</string>
-    <string name="clear_all">Clear all</string>
+        <string name="clear_all">Clear all</string>
     <string name="recent_searches">Recent searches</string>
     <string name="search_no_songs_match">No songs match your search.</string>
 </resources>
