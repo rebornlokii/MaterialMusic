@@ -42,6 +42,28 @@ class UserPreferencesRepositoryTest {
     }
 
     @Test
+    fun `immersive detail headers is opt-in and persists`() = runTest {
+        val tempDir = Files.createTempDirectory("immersive-detail-headers-preference-test")
+        try {
+            val repository = UserPreferencesRepository(
+                dataStore = PreferenceDataStoreFactory.create(
+                    scope = backgroundScope,
+                    produceFile = { tempDir.resolve("settings.preferences_pb").toFile() }
+                ),
+                json = Json
+            )
+
+            assertEquals(false, repository.immersiveDetailHeadersEnabledFlow.first())
+
+            repository.setImmersiveDetailHeadersEnabled(true)
+
+            assertTrue(repository.immersiveDetailHeadersEnabledFlow.first())
+        } finally {
+            tempDir.toFile().deleteRecursively()
+        }
+    }
+
+    @Test
     fun `keep screen awake while playing is opt-in and persists`() = runTest {
         val tempDir = Files.createTempDirectory("user-preferences-repository-test")
         try {

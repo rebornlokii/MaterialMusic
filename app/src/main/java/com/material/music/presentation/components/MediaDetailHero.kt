@@ -274,6 +274,7 @@ fun MediaDetailHero(
     enabled: Boolean = true,
     dock: DetailHeroDock? = null,
     titleStyle: TextStyle = heroTitleStyle(),
+    playContainerColor: Color? = null,
 ) {
     val colors = MaterialTheme.colorScheme
     Column(
@@ -351,7 +352,8 @@ fun MediaDetailHero(
                 playState = playState,
                 menuActions = menuActions,
                 enabled = enabled,
-                modifier = Modifier.heroActionGroupSize()
+                modifier = Modifier.heroActionGroupSize(),
+                playContainerColor = playContainerColor
             )
         }
     }
@@ -411,6 +413,7 @@ fun BoxScope.DetailHeroFloatingLayer(
     titleStyle: TextStyle = heroTitleStyle(),
     metaLine: String? = null,
     chip: (@Composable () -> Unit)? = null,
+    playContainerColor: Color? = null,
 ) {
     val density = LocalDensity.current
     val surface = MaterialTheme.colorScheme.surface
@@ -474,7 +477,8 @@ fun BoxScope.DetailHeroFloatingLayer(
                     enabled = enabled,
                     modifier = Modifier
                         .width(with(density) { dock.actionsWidthPx.toDp() })
-                        .height(HeroSegmentHeight)
+                        .height(HeroSegmentHeight),
+                    playContainerColor = playContainerColor
                 )
             }
         }
@@ -627,6 +631,7 @@ private fun HeroActionGroup(
     menuActions: ImmutableList<DetailHeroMenuAction>,
     enabled: Boolean,
     modifier: Modifier = Modifier,
+    playContainerColor: Color? = null,
 ) {
     val colors = MaterialTheme.colorScheme
     val motionScheme = remember { MotionScheme.expressive() }
@@ -669,12 +674,14 @@ private fun HeroActionGroup(
                 // The active state trades the neutral inverse surface for the album's
                 // primary colour, so "this album is playing" reads at a glance.
                 val container by animateColorAsState(
-                    targetValue = if (isActive) colors.primary else colors.inverseSurface,
+                    targetValue = if (isActive) colors.primary else playContainerColor ?: colors.inverseSurface,
                     animationSpec = motionScheme.defaultEffectsSpec(),
                     label = "heroPlayContainer"
                 )
                 val content by animateColorAsState(
-                    targetValue = if (isActive) colors.onPrimary else colors.inverseOnSurface,
+                    targetValue = if (isActive) colors.onPrimary
+                        else if (playContainerColor != null) colors.onPrimaryContainer
+                        else colors.inverseOnSurface,
                     animationSpec = motionScheme.defaultEffectsSpec(),
                     label = "heroPlayContent"
                 )

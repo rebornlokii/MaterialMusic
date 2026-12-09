@@ -103,6 +103,7 @@ data class SettingsUiState(
     val fullPlayerLoadingTweaks: FullPlayerLoadingTweaks = FullPlayerLoadingTweaks(),
     val showPlayerFileInfo: Boolean = true,
     val expressiveNowPlayingEnabled: Boolean = false,
+    val immersiveDetailHeadersEnabled: Boolean = false,
     val showScrollbar: Boolean = true,
     val albumArtQuality: AlbumArtQuality = AlbumArtQuality.MEDIUM,
     val albumArtCacheLimitMb: Int = 200,
@@ -431,6 +432,12 @@ class SettingsViewModel @Inject constructor(
         }
 
         viewModelScope.launch {
+            userPreferencesRepository.immersiveDetailHeadersEnabledFlow.collect { enabled ->
+                _uiState.update { it.copy(immersiveDetailHeadersEnabled = enabled) }
+            }
+        }
+
+        viewModelScope.launch {
             userPreferencesRepository.fullPlayerLoadingTweaksFlow.collect { tweaks ->
                 _uiState.update { it.copy(fullPlayerLoadingTweaks = tweaks) }
             }
@@ -743,6 +750,12 @@ class SettingsViewModel @Inject constructor(
     fun setExpressiveNowPlayingEnabled(enabled: Boolean) {
         viewModelScope.launch {
             userPreferencesRepository.setExpressiveNowPlayingEnabled(enabled)
+        }
+    }
+
+    fun setImmersiveDetailHeadersEnabled(enabled: Boolean) {
+        viewModelScope.launch {
+            userPreferencesRepository.setImmersiveDetailHeadersEnabled(enabled)
         }
     }
 

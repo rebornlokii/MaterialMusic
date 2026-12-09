@@ -144,6 +144,7 @@ fun AlbumDetailScreen(
         derivedStateOf { stablePlayerState.currentSong != null }
     }
     val favoriteIds by playerViewModel.favoriteSongIds.collectAsStateWithLifecycle()
+    val immersiveDetailHeaders by playerViewModel.immersiveDetailHeadersEnabled.collectAsStateWithLifecycle()
     val navBarCompactMode by playerViewModel.navBarCompactMode.collectAsStateWithLifecycle()
     val swipeToQueue = rememberSwipeToQueue(playerViewModel)
     val completedOfflineUris by viewModel.completedOfflineUris.collectAsStateWithLifecycle()
@@ -167,6 +168,16 @@ fun AlbumDetailScreen(
     val albumColorScheme = remember(albumColorSchemePair, isDarkTheme, baseColorScheme) {
         albumColorSchemePair?.let { pair -> if (isDarkTheme) pair.dark else pair.light }
             ?: baseColorScheme
+    }
+    // Prototype immersive headers: the screen background (and the artwork gradient's end
+    // colour) blend from the album surface into its primary container, so the whole page
+    // sits in the album's colours like the reference design. Identical to surface when off.
+    val immersiveBackground = remember(albumColorScheme, immersiveDetailHeaders) {
+        if (immersiveDetailHeaders) {
+            lerpColor(albumColorScheme.surface, albumColorScheme.primaryContainer, 0.55f)
+        } else {
+            albumColorScheme.surface
+        }
     }
     var headerArtworkLoaded by remember(albumArtUri) { mutableStateOf(albumArtUri == null) }
     var themeRequestIssued by remember(albumArtUri) { mutableStateOf(albumArtUri == null) }
@@ -279,7 +290,7 @@ fun AlbumDetailScreen(
 
                 val statusBarHeight = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
                 val minTopBarHeight = 64.dp + statusBarHeight
-                val maxTopBarHeight = 300.dp
+                val maxTopBarHeight = if (immersiveDetailHeaders) 440.dp else 300.dp
 
                 val minTopBarHeightPx = with(density) { minTopBarHeight.toPx() }
                 val maxTopBarHeightPx = with(density) { maxTopBarHeight.toPx() }
@@ -312,7 +323,8 @@ fun AlbumDetailScreen(
                     }
                 }
 
-                val heroOverlapPx = with(density) { HeroHeaderOverlap.toPx() }
+                val heroOverlap = if (immersiveDetailHeaders) 180.dp else HeroHeaderOverlap
+                val heroOverlapPx = with(density) { heroOverlap.toPx() }
                 val listTopPadding = minTopBarHeight + 8.dp
                 val listTopPaddingPx = with(density) { listTopPadding.toPx() }
                 // The list rides down with the header, overlapping its artwork by the hero overlap.
@@ -322,9 +334,25 @@ fun AlbumDetailScreen(
                         .coerceAtLeast(0)
                 }
                 // Same per-album variable-font title as the album cards in the Library.
-                val heroTitleStyle = remember(album.id, album.title) {
+                // Immersive prototype keeps that per-album style but scales it up to a
+                // display size, shrinking back for long titles so they still fit.
+                val baseHeroTitleStyle = remember(album.id, album.title) {
                     GenreTypography.getGenreStyle(album.id.toString(), album.title)
                 }.withInterfaceFont()
+                val heroTitleStyle = if (!immersiveDetailHeaders) {
+                    baseHeroTitleStyle
+                } else {
+                    val targetSize = when {
+                        album.title.length <= 8 -> 54f
+                        album.title.length <= 16 -> 46f
+                        album.title.length <= 28 -> 40f
+                        else -> 34f
+                    }
+                    baseHeroTitleStyle.copy(
+                        fontSize = targetSize.sp,
+                        lineHeight = (targetSize * 0.92f).sp
+                    )
+                }
                 val heroMetaLine = listOfNotNull(
                     albumGenre,
                     album.year.takeIf { it > 0 }?.toString()
@@ -434,7 +462,7 @@ fun AlbumDetailScreen(
                     modifier = Modifier
                         .fillMaxSize()
                         .background(
-                            color = MaterialTheme.colorScheme.surface
+                            color = immersiveBackground
                         )
                         .nestedScroll(nestedScrollConnection)
                 ) {
@@ -461,6 +489,7 @@ fun AlbumDetailScreen(
                             collapseFraction = collapseFraction,
                             headerHeight = currentTopBarHeightDp,
                             headerImageRequestSize = headerImageRequestSize,
+                            bottomColor = immersiveBackground,
                             onHeaderArtworkState = { state ->
                                 if (state is AsyncImagePainter.State.Success) {
                                     headerArtworkLoaded = true
@@ -495,7 +524,12 @@ fun AlbumDetailScreen(
                                 menuActions = albumMenuActions,
                                 enabled = songs.isNotEmpty(),
                                 dock = heroDock,
-                                titleStyle = heroTitleStyle
+                                titleStyle = heroTitleStyle,
+                                playContainerColor = if (immersiveDetailHeaders) {
+                                    albumColorScheme.primaryContainer
+                                } else {
+                                    null
+                                }
                             )
                         }
                         if (songs.isNotEmpty()) {
@@ -566,7 +600,8 @@ fun AlbumDetailScreen(
                             onBackPressed = { navController.popBackStack() },
                             showDownloadAction = showDownloadAction,
                             allDownloaded = allCloudSongsDownloaded,
-                            onDownloadClick = onDownloadClick
+                            onDownloadClick = onDownloadClick,
+                            barColor = immersiveBackground
                         )
                     } else {
                         CollapsingAlbumTopBar(
@@ -604,7 +639,12 @@ fun AlbumDetailScreen(
                         enabled = songs.isNotEmpty(),
                         titleStyle = heroTitleStyle,
                         metaLine = heroMetaLine,
-                        chip = heroChip
+                        chip = heroChip,
+                        playContainerColor = if (immersiveDetailHeaders) {
+                            albumColorScheme.primaryContainer
+                        } else {
+                            null
+                        }
                     )
                 }
 
@@ -728,16 +768,17 @@ private fun AlbumHeaderBackdrop(
     headerHeight: Dp,
     headerImageRequestSize: Size,
     onHeaderArtworkState: ((AsyncImagePainter.State) -> Unit)? = null,
+    bottomColor: Color? = null,
 ) {
-    val surfaceColor = MaterialTheme.colorScheme.surface
+    val fadeColor = bottomColor ?: MaterialTheme.colorScheme.surface
     val expandedContentAlpha = 1f - (collapseFraction * 2f).coerceIn(0f, 1f)
-    val headerOverlayBrush = remember(surfaceColor, expandedContentAlpha) {
+    val headerOverlayBrush = remember(fadeColor, expandedContentAlpha) {
         Brush.verticalGradient(
             colors = listOf(
                 Color.Transparent,
-                surfaceColor.copy(alpha = 0.22f * expandedContentAlpha),
-                surfaceColor.copy(alpha = 0.82f * expandedContentAlpha),
-                surfaceColor
+                fadeColor.copy(alpha = 0.22f * expandedContentAlpha),
+                fadeColor.copy(alpha = 0.82f * expandedContentAlpha),
+                fadeColor
             )
         )
     }
@@ -783,8 +824,9 @@ private fun SharedAlbumTopBarProbe(
     showDownloadAction: Boolean,
     allDownloaded: Boolean,
     onDownloadClick: () -> Unit,
+    barColor: Color? = null,
 ) {
-    val surfaceColor = MaterialTheme.colorScheme.surface
+    val surfaceColor = barColor ?: MaterialTheme.colorScheme.surface
     val statusBarColor =
         if (LocalMaterialMusicDarkTheme.current) Color.Black.copy(alpha = 0.6f)
         else Color.White.copy(alpha = 0.4f)

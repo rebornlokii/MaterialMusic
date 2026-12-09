@@ -899,6 +899,18 @@ object SettingsRegistry {
                 onToggle = { viewModel, checked -> viewModel.setExpressiveNowPlayingEnabled(checked) }
             ),
             SettingSpec(
+                id = "developer_immersive_headers",
+                itemKey = "item_developer_immersive_headers",
+                titleRes = R.string.setcat_immersive_headers_title,
+                subtitleRes = R.string.setcat_immersive_headers_subtitle,
+                category = SettingsCategory.DEVELOPER,
+                subscreenRoute = Screen.SettingsCategory.createRoute("developer"),
+                type = SettingType.SWITCH,
+                keywordsStatic = listOf("album", "header", "immersive", "prototype", "hero"),
+                getValue = { it.immersiveDetailHeadersEnabled },
+                onToggle = { viewModel, checked -> viewModel.setImmersiveDetailHeadersEnabled(checked) }
+            ),
+            SettingSpec(
                 id = "developer_daily_mix",
                 itemKey = "item_developer_daily_mix",
                 titleRes = R.string.setcat_force_daily_mix_title,

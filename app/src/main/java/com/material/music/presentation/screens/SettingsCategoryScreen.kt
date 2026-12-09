@@ -1334,6 +1334,20 @@ fun SettingsCategoryScreen(
                                     },
                                     modifier = Modifier.settingHighlight("item_developer_expressive_player", highlightKey)
                                 )
+                                SwitchSettingItem(
+                                    title = stringResource(R.string.setcat_immersive_headers_title),
+                                    subtitle = stringResource(R.string.setcat_immersive_headers_subtitle),
+                                    checked = uiState.immersiveDetailHeadersEnabled,
+                                    onCheckedChange = settingsViewModel::setImmersiveDetailHeadersEnabled,
+                                    leadingIcon = {
+                                        Icon(
+                                            imageVector = Icons.Outlined.Image,
+                                            contentDescription = null,
+                                            tint = MaterialTheme.colorScheme.secondary
+                                        )
+                                    },
+                                    modifier = Modifier.settingHighlight("item_developer_immersive_headers", highlightKey)
+                                )
                             }
 
                             SettingsSubsection(title = stringResource(R.string.setcat_experiments)) {

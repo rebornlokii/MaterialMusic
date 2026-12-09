@@ -1365,6 +1365,11 @@ class PlayerViewModel @Inject constructor(
         .distinctUntilChanged()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), PlayerConfigSlice())
 
+    /** Prototype: taller, album-tinted detail headers. See immersiveDetailHeadersEnabledFlow. */
+    val immersiveDetailHeadersEnabled: StateFlow<Boolean> =
+        userPreferencesRepository.immersiveDetailHeadersEnabledFlow
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), false)
+
     val favoritesPagingFlow = libraryStateHolder.favoritesPagingFlow
 
     val dailyMixSongs: StateFlow<ImmutableList<Song>> = dailyMixStateHolder.dailyMixSongs
