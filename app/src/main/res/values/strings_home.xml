@@ -11,14 +11,14 @@
     <string name="home_recently_added_title">Recently added</string>
     <string name="home_recently_added_play_cd">Play recently added songs</string>
     <string name="genre_quick_fill">Quick Fill Genre</string>
-    <string name="cloud_only">cloud_only</string>
-    <string name="cloud_sources_heading">cloud_sources_heading</string>
-    <string name="daily_mix_based_on_history">daily_mix_based_on_history</string>
-    <string name="daily_mix_heading">daily_mix_heading</string>
-    <string name="daily_mix_queue_name">daily_mix_queue_name</string>
-    <string name="daily_mix_see_all">daily_mix_see_all</string>
-    <string name="daily_mix_title">daily_mix_title</string>
-    <string name="date_today">date_today</string>
-    <string name="date_yesterday">date_yesterday</string>
-    <string name="home_option_dj_mashup">home_option_dj_mashup</string>
+    <string name="cloud_only">Cloud only</string>
+    <string name="cloud_sources_heading">Cloud sources</string>
+    <string name="daily_mix_based_on_history">Based on your listening history</string>
+    <string name="daily_mix_heading">Daily Mix</string>
+    <string name="daily_mix_queue_name">Daily Mix</string>
+    <string name="daily_mix_see_all">See all</string>
+    <string name="daily_mix_title">Daily Mix</string>
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="home_option_dj_mashup">DJ Mashup</string>
 </resources>

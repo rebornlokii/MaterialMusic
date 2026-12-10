@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Penyempurnaan desain Material 3 Expressive: skema gerak baru, indikator progres bergelombang, dan animasi perubahan bentuk di seluruh aplikasi.</item>
+            <item>Server Jellyfin lewat HTTP biasa kini diizinkan untuk host VPN dan jaringan lokal.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>Aplikasi lebih kecil: aturan penyusutan kode yang lebih ramping memangkas sekitar 1,5 MB dari ukuran instalasi.</item>
+            <item>Startup lebih cepat dan mulus: Baseline Profiles dibuat ulang dari awal agar sesuai dengan UI dan jalur kode yang baru.</item>
+            <item>Daftar, sheet, dan equalizer lebih gesit berkat penyempurnaan kinerja Compose secara menyeluruh.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Pemutaran cloud lebih andal: permintaan Navidrome/Jellyfin yang dibatalkan tidak lagi salah dilaporkan sebagai kesalahan jaringan saat melewati trek dengan cepat.</item>
+            <item>Peristiwa cadangan, pemulihan, dan penyiapan tidak lagi bisa hilang saat layar diputar.</item>
+            <item>Bersih-bersih besar: kode mati dihapus, API yang usang dimigrasikan, dan dependensi diperbarui.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>Rilis FOSS publik pertama dari MaterialMusic.</item>
+            <item>Mencakup pemutaran lokal, playlist, favorit, lirik, statistik mendengarkan, tema dinamis Material 3, widget, dan cadangan/pemulihan.</item>
+            <item>Tetap mendukung Navidrome/Subsonic dan Jellyfin yang dihosting sendiri, ditambah lirik LRCLIB opsional dan pencarian gambar artis Deezer.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Menghapus dependensi runtime Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, penagihan Play Store, Firebase, Crashlytics, dan Google Play Services.</item>
+            <item>Menghapus scrobbling publik Last.fm dan ListenBrainz; pelaporan Navidrome/Subsonic yang dihosting sendiri tetap terbatas pada server milik pengguna.</item>
+            <item>Menghapus terjemahan bawaan dan pemilih bahasa di dalam aplikasi untuk rilis FOSS pertama ini; sumber daya bahasa Inggris dirilis lebih dulu.</item>
+            <item>Menghapus jalur rilis yang bergantung pada artefak penandatanganan lokal/privat, nilai penandatanganan palsu, atau asumsi khusus toko aplikasi.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>Menambahkan metadata github, metadata toko Fastlane, catatan privasi, catatan keamanan, dokumentasi dependensi/lisensi, dan panduan kontributor.</item>
+            <item>Build rilis tetap tidak ditandatangani saat kunci penandatanganan lokal tidak ada.</item>
+            <item>Menambahkan pixelplayer.disableReleaseSigning=true untuk build verifikasi tanpa tanda tangan yang deterministik.</item>
+            <item>Mendokumentasikan jejak lisensi aset dan dependensi, termasuk artefak Maven native/biner dan dependensi JitPack.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Streaming cloud loopback kini memerlukan token per sesi.</item>
+            <item>Pemulihan cadangan mengabaikan kunci preferensi yang dimiliki oleh penangan modul khusus.</item>
+            <item>Pencatatan log rilis diperketat agar header permintaan HTTP dan log Android mentah tidak melewati filter rilis Timber.</item>
+            <item>Juga mencakup persistensi playlist pintar, pemindaian trek duplikat, kontrol kecepatan pemutaran, pesan kegagalan pemutaran/sinkronisasi yang lebih jelas, dan aksesibilitas yang lebih baik.</item>
+        </string-array>
+</resources>

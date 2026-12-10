@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Material 3 Expressive design pass: a new motion scheme, wavy progress indicators, and shape-morphing animations throughout the app.</item>
+            <item>Jellyfin servers over plain HTTP are now allowed for VPN and local-network hosts.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>Smaller app: leaner code-shrinking rules trim about 1.5 MB off the install size.</item>
+            <item>Faster, smoother startup: Baseline Profiles were regenerated from scratch to match the new UI and code paths.</item>
+            <item>Snappier lists, sheets, and the equalizer thanks to a wide Compose performance pass.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>More reliable cloud playback: cancelled Navidrome/Jellyfin requests are no longer misreported as network errors when skipping tracks quickly.</item>
+            <item>Backup, restore, and setup events can no longer be lost during screen rotation.</item>
+            <item>Spring cleaning: dead code removed, deprecated APIs migrated, and dependencies updated.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>First public FOSS release of MaterialMusic.</item>
+            <item>Includes local playback, playlists, favorites, lyrics, listening stats, dynamic Material 3 theming, widgets, and backup/restore.</item>
+            <item>Keeps self-hosted Navidrome/Subsonic and Jellyfin support, plus optional LRCLIB lyrics and Deezer artist artwork lookup.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Removed Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, Play Store billing, Firebase, Crashlytics, and Google Play Services runtime dependencies.</item>
+            <item>Removed public Last.fm and ListenBrainz scrobbling; self-hosted Navidrome/Subsonic reporting remains scoped to the user\'s own server.</item>
+            <item>Removed bundled translations and the in-app language selector for this first FOSS release; English resources ship first.</item>
+            <item>Removed release paths that depended on local/private signing artifacts, dummy signing values, or app-store-only assumptions.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>Added github metadata, Fastlane store metadata, privacy notes, security notes, dependency/license documentation, and contributor guidance.</item>
+            <item>Release builds stay unsigned when local signing keys are absent.</item>
+            <item>Added pixelplayer.disableReleaseSigning=true for deterministic unsigned verification builds.</item>
+            <item>Documented asset and dependency license trails, including native/binary Maven artifacts and JitPack dependencies.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Loopback cloud streaming now requires a per-session token.</item>
+            <item>Backup restore ignores preference keys owned by dedicated module handlers.</item>
+            <item>Release logging is tightened so HTTP request headers and raw Android logs do not bypass the Timber release filter.</item>
+            <item>Also includes smart playlist persistence, duplicate-track scanning, playback speed control, clearer playback/sync failure messages, and improved accessibility.</item>
+        </string-array>
+</resources>

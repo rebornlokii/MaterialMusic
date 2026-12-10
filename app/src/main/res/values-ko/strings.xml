@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">주요 아티스트</string>
     <string name="artist_picker_shortcut_label">아티스트 페이지</string>
     <string name="artist_picker_title">아티스트 선택</string>
-    <string name="close_notification_player">플레이어 닫기</string>
-    <string name="external_playback_error">오디오 파일을 열 수 없습니다.</string>
+        <string name="external_playback_error">오디오 파일을 열 수 없습니다.</string>
     <string name="external_queue_label">빠른 재생</string>
-    <string name="glance_widget_description">크기에 따라 조절되는 반응형 위젯</string>
-    <string name="next_track">다음 트랙</string>
-    <string name="open_full_player">전체 플레이어 열기</string>
-    <string name="play_playback">재생</string>
-    <string name="player_no_playable_songs_in_genres">선택된 장르에 재생할 수 있는 곡이 없습니다</string>
-    <string name="previous_track">이전 트랙</string>
-    <string name="setcat_playback_speed">재생 속도</string>
-    <string name="widget_bar_4x1_desc">컴팩트 플레이어 바</string>
-    <string name="widget_control_4x2_desc">셔플 및 반복 기능이 포함된 전체 컨트롤</string>
-    <string name="widget_grid_2x2_desc">미니멀한 사각형 플레이어</string>
-</resources>
+        <string name="next_track">다음 트랙</string>
+        <string name="play_playback">재생</string>
+        <string name="previous_track">이전 트랙</string>
+                </resources>

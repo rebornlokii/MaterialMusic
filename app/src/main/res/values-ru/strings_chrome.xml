@@ -1,6 +1,3 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="song_info_label_provider">Источник</string>
-    <string name="song_info_label_path">Путь</string>
-    <string name="cd_playlist_artwork">Плейлист</string>
-</resources>
+            </resources>

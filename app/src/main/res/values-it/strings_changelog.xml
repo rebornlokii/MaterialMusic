@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Revisione del design Material 3 Expressive: un nuovo schema di movimento, indicatori di avanzamento ondulati e animazioni di trasformazione delle forme in tutta l\'app.</item>
+            <item>Ora i server Jellyfin tramite HTTP semplice sono consentiti per gli host VPN e di rete locale.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>App più leggera: regole di riduzione del codice più snelle tolgono circa 1,5 MB alle dimensioni di installazione.</item>
+            <item>Avvio più rapido e fluido: i Baseline Profiles sono stati rigenerati da zero per adattarsi alla nuova interfaccia e ai nuovi percorsi del codice.</item>
+            <item>Liste, schermate a scorrimento ed equalizzatore più reattivi grazie a un\'ampia ottimizzazione delle prestazioni di Compose.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>Riproduzione cloud più affidabile: le richieste Navidrome/Jellyfin annullate non vengono più segnalate erroneamente come errori di rete quando si saltano rapidamente i brani.</item>
+            <item>Gli eventi di backup, ripristino e configurazione non possono più andare persi durante la rotazione dello schermo.</item>
+            <item>Pulizie di primavera: rimosso il codice inutilizzato, migrate le API deprecate e aggiornate le dipendenze.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>Prima release FOSS pubblica di MaterialMusic.</item>
+            <item>Include riproduzione locale, playlist, preferiti, testi, statistiche di ascolto, temi dinamici Material 3, widget e backup/ripristino.</item>
+            <item>Mantiene il supporto a Navidrome/Subsonic e Jellyfin self-hosted, oltre alla ricerca opzionale dei testi su LRCLIB e delle immagini artista su Deezer.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Rimosse le dipendenze di runtime da Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, fatturazione Play Store, Firebase, Crashlytics e Google Play Services.</item>
+            <item>Rimosso lo scrobbling pubblico su Last.fm e ListenBrainz; l\'invio dei dati a Navidrome/Subsonic self-hosted resta limitato al server dell\'utente.</item>
+            <item>Rimosse le traduzioni incluse e il selettore della lingua dell\'app per questa prima release FOSS; per ora vengono distribuite le risorse in inglese.</item>
+            <item>Rimossi i percorsi di rilascio che dipendevano da artefatti di firma locali o privati, valori di firma fittizi o presupposti validi solo per gli app store.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>Aggiunti metadati github, metadati dello store Fastlane, note sulla privacy, note sulla sicurezza, documentazione di dipendenze e licenze e linee guida per i contributori.</item>
+            <item>Le build di release restano non firmate quando mancano le chiavi di firma locali.</item>
+            <item>Aggiunto pixelplayer.disableReleaseSigning=true per build di verifica non firmate e deterministiche.</item>
+            <item>Documentato il percorso delle licenze di risorse e dipendenze, inclusi gli artefatti Maven nativi/binari e le dipendenze JitPack.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>Lo streaming cloud in loopback ora richiede un token per sessione.</item>
+            <item>Il ripristino del backup ignora le chiavi delle preferenze gestite da moduli dedicati.</item>
+            <item>Il logging di release è stato rafforzato, così gli header delle richieste HTTP e i log Android grezzi non aggirano il filtro di release di Timber.</item>
+            <item>Include anche la persistenza delle playlist smart, la scansione dei brani duplicati, il controllo della velocità di riproduzione, messaggi di errore di riproduzione e sincronizzazione più chiari e un\'accessibilità migliorata.</item>
+        </string-array>
+</resources>

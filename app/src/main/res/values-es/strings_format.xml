@@ -10,19 +10,7 @@
     <string name="duration_minutes_short">%1$dm</string>
     <string name="duration_seconds_medium">%1$d s</string>
     <string name="duration_seconds_short">%1$ds</string>
-    <plurals name="time_ago_days">
-        <item quantity="one">%d day ago</item>
-        <item quantity="other">%d days ago</item>
-    </plurals>
-    <plurals name="time_ago_hours">
-        <item quantity="one">%d hour ago</item>
-        <item quantity="other">%d hours ago</item>
-    </plurals>
-    <string name="time_ago_just_now">Just now</string>
-    <plurals name="time_ago_minutes">
-        <item quantity="one">%d minute ago</item>
-        <item quantity="other">%d minutes ago</item>
-    </plurals>
-    <string name="time_ago_never">Never</string>
+            <string name="time_ago_just_now">Just now</string>
+        <string name="time_ago_never">Never</string>
     <string name="ui_format_percent_d">%1$d%%</string>
 </resources>

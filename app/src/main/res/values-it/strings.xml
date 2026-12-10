@@ -5,17 +5,9 @@
     <string name="artist_picker_primary_label">Artista principale</string>
     <string name="artist_picker_shortcut_label">Pagina artista</string>
     <string name="artist_picker_title">Scegli un artista</string>
-    <string name="close_notification_player">Chiudi lettore</string>
-    <string name="external_playback_error">Impossibile aprire questo file audio.</string>
+        <string name="external_playback_error">Impossibile aprire questo file audio.</string>
     <string name="external_queue_label">Riproduzione rapida</string>
-    <string name="glance_widget_description">Widget reattivo che si adatta alla sua dimensione</string>
-    <string name="next_track">Traccia successiva</string>
-    <string name="open_full_player">Apri lettore completo</string>
-    <string name="play_playback">Riproduci</string>
-    <string name="player_no_playable_songs_in_genres">Nessun brano riproducibile trovato nei generi selezionati</string>
-    <string name="previous_track">Traccia precedente</string>
-    <string name="setcat_playback_speed">Velocità di riproduzione</string>
-    <string name="widget_bar_4x1_desc">Barra di riproduzione compatta</string>
-    <string name="widget_control_4x2_desc">Controlli completi con modalità casuale e ripetizione</string>
-    <string name="widget_grid_2x2_desc">Lettore quadrato minimalista</string>
-</resources>
+        <string name="next_track">Traccia successiva</string>
+        <string name="play_playback">Riproduci</string>
+        <string name="previous_track">Traccia precedente</string>
+                </resources>

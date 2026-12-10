@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presentation_batch_g_changelog_v020_whats_new">
+            <item>Material 3 Expressive 디자인 개편: 새로운 모션 체계, 물결 모양 진행 표시기, 앱 전반의 모양 변형 애니메이션.</item>
+            <item>VPN 및 로컬 네트워크 호스트에서는 일반 HTTP를 사용하는 Jellyfin 서버가 이제 허용됩니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_improvements">
+            <item>더 작아진 앱: 더 간결해진 코드 축소 규칙으로 설치 크기가 약 1.5 MB 줄었습니다.</item>
+            <item>더 빠르고 매끄러운 시작: 새로운 UI와 코드 경로에 맞춰 Baseline Profiles를 처음부터 다시 생성했습니다.</item>
+            <item>Compose 성능 전반 개선으로 목록, 시트, 이퀄라이저가 더 민첩해졌습니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_v020_under_the_hood">
+            <item>더 안정적인 클라우드 재생: 곡을 빠르게 넘길 때 취소된 Navidrome/Jellyfin 요청이 더 이상 네트워크 오류로 잘못 보고되지 않습니다.</item>
+            <item>화면을 회전해도 백업, 복구, 설정 이벤트가 유실되지 않습니다.</item>
+            <item>대청소: 사용하지 않는 코드를 제거하고, 지원 중단된 API를 마이그레이션하고, 의존성을 업데이트했습니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_whats_new">
+            <item>MaterialMusic의 첫 공개 FOSS 릴리스입니다.</item>
+            <item>로컬 재생, 플레이리스트, 즐겨찾기, 가사, 감상 통계, 다이내믹 Material 3 테마, 위젯, 백업/복구를 포함합니다.</item>
+            <item>자체 호스팅 Navidrome/Subsonic 및 Jellyfin 지원은 그대로 유지하며, 선택 사항으로 LRCLIB 가사와 Deezer 아티스트 아트워크 조회도 사용할 수 있습니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_improvements">
+            <item>Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, Play Store 결제, Firebase, Crashlytics, Google Play Services 런타임 의존성을 제거했습니다.</item>
+            <item>공개 Last.fm 및 ListenBrainz 스크로블링을 제거했습니다. 자체 호스팅 Navidrome/Subsonic 보고는 사용자 본인의 서버로 한정됩니다.</item>
+            <item>이번 첫 FOSS 릴리스에서는 번들 번역과 앱 내 언어 선택기를 제거했으며, 영어 리소스가 먼저 제공됩니다.</item>
+            <item>로컬/비공개 서명 아티팩트, 더미 서명 값, 앱 스토어 전용 가정에 의존하던 릴리스 경로를 제거했습니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_fixes">
+            <item>github 메타데이터, Fastlane 스토어 메타데이터, 개인정보 보호 안내, 보안 안내, 의존성/라이선스 문서, 기여자 가이드를 추가했습니다.</item>
+            <item>로컬 서명 키가 없으면 릴리스 빌드는 서명되지 않은 상태로 유지됩니다.</item>
+            <item>결정적인 미서명 검증 빌드를 위해 pixelplayer.disableReleaseSigning=true를 추가했습니다.</item>
+            <item>네이티브/바이너리 Maven 아티팩트와 JitPack 의존성을 포함하여 에셋 및 의존성 라이선스 내역을 문서화했습니다.</item>
+        </string-array>
+    <string-array name="presentation_batch_g_changelog_070_added">
+            <item>루프백 클라우드 스트리밍에 이제 세션별 토큰이 필요합니다.</item>
+            <item>백업 복구 시 전용 모듈 핸들러가 소유한 환경설정 키는 무시합니다.</item>
+            <item>HTTP 요청 헤더와 원시 Android 로그가 Timber 릴리스 필터를 우회하지 않도록 릴리스 로깅을 강화했습니다.</item>
+            <item>스마트 플레이리스트 유지, 중복 트랙 검색, 재생 속도 제어, 더 명확한 재생/동기화 실패 메시지, 향상된 접근성도 포함됩니다.</item>
+        </string-array>
+</resources>

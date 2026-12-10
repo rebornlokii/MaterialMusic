@@ -7,24 +7,8 @@
     <string name="artist_picker_shortcut_label">Página do artista</string>
     <string name="external_queue_label">Reprodução rápida</string>
     <string name="external_playback_error">Não foi possível abrir esse arquivo de áudio.</string>
-    <string name="open_full_player">Abrir reprodutor completo</string>
-    <string name="close_notification_player">Fechar reprodutor</string>
-    <string name="previous_track">Faixa anterior</string>
+            <string name="previous_track">Faixa anterior</string>
     <string name="next_track">Próxima faixa</string>
     <string name="play_playback">Reproduzir</string>
-    <string name="glance_widget_description">Widget que se adapta ao próprio tamanho</string>
-    <string name="widget_bar_4x1_desc">Barra compacta do reprodutor</string>
-    <string name="widget_control_4x2_desc">Controles completos com reprodução aleatória e repetição</string>
-    <string name="widget_grid_2x2_desc">Reprodutor quadrado minimalista</string>
-    <string name="player_no_playable_songs_in_genres">Nenhuma música reproduzível encontrada nos gêneros selecionados</string>
-    <string name="setcat_playback_speed">Velocidade de reprodução</string>
-    <string name="song_info_label_provider">Provedor</string>
-    <string name="song_info_label_path">Caminho</string>
-    <string name="cd_playlist_artwork">Capa da playlist</string>
-    <string name="setcat_group_local_albums_by_title">Agrupar álbuns locais por título</string>
-    <string name="setcat_group_local_albums_by_title_subtitle">Combina faixas locais com o mesmo título de álbum, mesmo quando os artistas do álbum são diferentes. Isso também pode combinar álbuns diferentes com o mesmo título.</string>
-    <string name="presentation_batch_d_cd_open_album_title">Abrir álbum %1$s</string>
-    <string name="setcat_audio_output_mode_bit_perfect_usb">USB bit-perfect (experimental)</string>
-    <string name="setcat_audio_output_mode_bit_perfect_usb_description">Envia cada faixa sem alterações para um DAC USB em sua própria taxa de amostragem. Requer celular e DAC compatíveis com saída USB bit-perfect; caso contrário, usa o caminho normal. O volume passa a ser controlado pelo DAC e ativar o equalizador altera o sinal.</string>
-    <string name="setcat_audio_output_mode_bit_perfect_usb_unsupported">Requer Android 14 ou superior e suporte à saída PCM_FLOAT.</string>
-</resources>
+                                                <string name="presentation_batch_d_cd_open_album_title">Abrir álbum %1$s</string>
+            </resources>

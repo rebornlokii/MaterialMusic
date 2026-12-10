@@ -7,15 +7,7 @@
     <string name="artist_picker_shortcut_label">Nghệ sĩ</string>
     <string name="external_queue_label">Hàng đợi bên ngoài</string>
     <string name="external_playback_error">Lỗi phát lại bên ngoài</string>
-    <string name="open_full_player">Mở toàn bộ trình phát</string>
-    <string name="close_notification_player">Đóng trình phát</string>
-    <string name="previous_track">Bài trước</string>
+            <string name="previous_track">Bài trước</string>
     <string name="next_track">Bài tiếp theo</string>
     <string name="play_playback">Phát</string>
-    <string name="glance_widget_description">Tiện ích màn hình chính của PixelPlayerOSS</string>
-    <string name="widget_bar_4x1_desc">Thanh điều khiển thu gọn</string>
-    <string name="widget_control_4x2_desc">Trình điều khiển kích thước lớn kèm ảnh bìa</string>
-    <string name="widget_grid_2x2_desc">Bố cục lưới tiện ích</string>
-    <string name="player_no_playable_songs_in_genres">Không có bài hát nào có thể phát trong các thể loại này</string>
-    <string name="setcat_playback_speed">Tốc độ phát</string>
-</resources>
+                        </resources>

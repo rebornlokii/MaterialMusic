@@ -1,6 +1,3 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="song_info_label_provider">Proveedor</string>
-    <string name="song_info_label_path">Ruta</string>
-    <string name="cd_playlist_artwork">Lista de reproducción</string>
-</resources>
+            </resources>

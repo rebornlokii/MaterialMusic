@@ -7,15 +7,7 @@
     <string name="artist_picker_shortcut_label">Stránka interpreta</string>
     <string name="external_queue_label">Rychlé přehrání</string>
     <string name="external_playback_error">Tento zvukový soubor nelze otevřít.</string>
-    <string name="open_full_player">Otevřít celý přehrávač</string>
-    <string name="close_notification_player">Zavřít přehrávač</string>
-    <string name="previous_track">Předchozí skladba</string>
+            <string name="previous_track">Předchozí skladba</string>
     <string name="next_track">Další skladba</string>
     <string name="play_playback">Přehrát</string>
-    <string name="glance_widget_description">Widget, který se přizpůsobí zvolené velikosti</string>
-    <string name="widget_bar_4x1_desc">Kompaktní lišta přehrávače</string>
-    <string name="widget_control_4x2_desc">Úplné ovládání včetně náhodného přehrávání a opakování</string>
-    <string name="widget_grid_2x2_desc">Jednoduchý čtvercový přehrávač</string>
-    <string name="player_no_playable_songs_in_genres">Ve vybraných žánrech nejsou žádné skladby k přehrání</string>
-    <string name="setcat_playback_speed">Rychlost přehrávání</string>
-</resources>
+                        </resources>

@@ -5,7 +5,7 @@
     <string name="action_locate_current_song">Locate current song</string>
     <string name="queue_named_suffix">%1$s queue</string>
     <string name="queue_current">Current queue</string>
-    <string name="removed">removed</string>
+    <string name="removed">Removed</string>
     <string name="clear_queue_dialog_title">Clear queue</string>
     <string name="clear_queue_dialog_message">Are you sure you want to clear all songs from the queue except the current one?</string>
     <string name="next_up">Next up</string>
@@ -23,6 +23,4 @@
     <string name="queue_name_liked_songs">Liked Songs</string>
     <string name="queue_name_liked_songs_shuffled">Liked Songs (Shuffled)</string>
     <string name="queue_name_selected_songs">Selected Songs</string>
-    <string name="queue_empty">queue_empty</string>
-    <string name="queue_recently_played">queue_recently_played</string>
 </resources>

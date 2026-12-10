@@ -1,12 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:ns0="http://schemas.android.com/tools">
-    <string name="cd_options">Options</string>
-    <string name="cd_generic_artist">Generic artist</string>
-    <string name="cd_play_album">Play album</string>
-    <string name="cd_shuffle_play_album">Shuffle play album</string>
-    <string name="cd_shuffle_play">Shuffle Play</string>
-    <string name="cd_album_art_for_title">Album art for %1$s</string>
-    <string name="mix_auto">Auto</string>
+                            <string name="mix_auto">Auto</string>
     <string name="mix_back">Back to your request</string>
     <string name="mix_close">Close mix</string>
     <string name="mix_daily_subtitle">Preview a change before using it today</string>

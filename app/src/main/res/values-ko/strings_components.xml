@@ -56,8 +56,7 @@
     <string name="cd_open">Open</string>
     <string name="cd_play_artist">Play artist</string>
     <string name="cd_play_playlist">Play playlist</string>
-    <string name="cd_remove_from_history">Remove from history</string>
-    <string name="cd_select_all">Select all</string>
+        <string name="cd_select_all">Select all</string>
     <string name="cd_song_cover">Song cover</string>
     <string name="cd_toggle_grid_list">Toggle grid/list view</string>
     <string name="easter_egg_thank_you">Thank you for using MaterialMusic!</string>
@@ -75,9 +74,7 @@
     <string name="add_custom_genre">add_custom_genre</string>
     <string name="add_custom_genre_title">add_custom_genre_title</string>
     <string name="add_songs_playlist">add_songs_playlist</string>
-    <string name="album_cover_for">album_cover_for</string>
-    <string name="album_detail_meta_line">album_detail_meta_line</string>
-    <string name="cd_add_all_to_queue">cd_add_all_to_queue</string>
+            <string name="cd_add_all_to_queue">cd_add_all_to_queue</string>
     <string name="cd_add_selected_albums_to_queue">cd_add_selected_albums_to_queue</string>
     <string name="cd_add_to_playlist">cd_add_to_playlist</string>
     <string name="cd_add_to_queue">cd_add_to_queue</string>
@@ -143,19 +140,7 @@
     <string name="cd_unlike_all">cd_unlike_all</string>
     <string name="change_photo">change_photo</string>
     <string name="clear">clear</string>
-    <string name="detail_hero_add_to_playlist">detail_hero_add_to_playlist</string>
-    <string name="detail_hero_add_to_queue">detail_hero_add_to_queue</string>
-    <string name="detail_hero_album_count_many">detail_hero_album_count_many</string>
-    <string name="detail_hero_album_count_one">detail_hero_album_count_one</string>
-    <string name="detail_hero_duration_hours">detail_hero_duration_hours</string>
-    <string name="detail_hero_duration_minutes">detail_hero_duration_minutes</string>
-    <string name="detail_hero_more_actions">detail_hero_more_actions</string>
-    <string name="detail_hero_pause">detail_hero_pause</string>
-    <string name="detail_hero_play">detail_hero_play</string>
-    <string name="detail_hero_play_next">detail_hero_play_next</string>
-    <string name="detail_hero_resume">detail_hero_resume</string>
-    <string name="detail_hero_shuffle">detail_hero_shuffle</string>
-    <string name="edit_artist_image_cd">edit_artist_image_cd</string>
+                                                    <string name="edit_artist_image_cd">edit_artist_image_cd</string>
     <string name="edit_library_tabs_cd">edit_library_tabs_cd</string>
     <string name="edit_song_add_custom_field">edit_song_add_custom_field</string>
     <string name="edit_song_apply_cover_art">edit_song_apply_cover_art</string>
@@ -180,10 +165,7 @@
     <string name="edit_song_toolbar_title">edit_song_toolbar_title</string>
     <string name="edit_song_unable_to_load_image">edit_song_unable_to_load_image</string>
     <string name="folder_state_excluded">folder_state_excluded</string>
-    <string name="previous_track">previous_track</string>
-    <string name="next_track">next_track</string>
-    <string name="play_playback">play_playback</string>
-    <string name="song_field_album">song_field_album</string>
+                <string name="song_field_album">song_field_album</string>
     <string name="song_field_album_artist">song_field_album_artist</string>
     <string name="song_field_artist">song_field_artist</string>
     <string name="song_field_artist_optional">song_field_artist_optional</string>
@@ -239,4 +221,9 @@
     <string name="percent">percent</string>
     <string name="dot_space_suffix">dot_space_suffix</string>
     <string name="loading">loading</string>
+    <string name="widget_tap_to_play">탭하여 재생</string>
+    <string name="cd_add_to_favorites">즐겨찾기에 추가</string>
+    <string name="cd_like_all">모두 좋아요</string>
+    <string name="folder_state_included">포함됨</string>
+    <string name="song_info_choose_tone">소리로 설정</string>
 </resources>

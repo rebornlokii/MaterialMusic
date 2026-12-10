@@ -12,10 +12,8 @@
     <string name="cd_generic_artist">Unbekannter Künstler</string>
     <string name="cd_options">Optionen</string>
     <string name="cd_play_album">Album abspielen</string>
-    <string name="cd_shuffle_play">Shuffle Play</string>
-    <string name="cd_shuffle_play_album">Album zufällig abspielen</string>
+        <string name="cd_shuffle_play_album">Album zufällig abspielen</string>
     <string name="tab_albums">ALBEN</string>
     <string name="tab_artists">KÜNSTLER</string>
-    <string name="tab_songs">SONGS</string>
-    <string name="about_support_title">MaterialMusic unterstützen</string>
+        <string name="about_support_title">MaterialMusic unterstützen</string>
 </resources>
