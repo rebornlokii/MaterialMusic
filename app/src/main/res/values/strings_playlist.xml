@@ -116,11 +116,9 @@
     <string name="playlist_not_found">Playlist not found.</string>
     <string name="playlist_share_chooser_title">Share playlists</string>
     <string name="playlist_share_failed">Share failed: %1$s</string>
-                                                    <string name="create_playlist_dialog_title">create_playlist_dialog_title</string>
-    <string name="create_playlist_name_label">create_playlist_name_label</string>
-    <string name="create_playlist_name_placeholder">create_playlist_name_placeholder</string>
-
-    <!-- DJ Mix playlist toggle -->
+    <string name="create_playlist_dialog_title">Create playlist</string>
+    <string name="create_playlist_name_label">Playlist name</string>
+    <string name="create_playlist_name_placeholder">Enter playlist name</string>
     <string name="mix_toggle_on">Turn on DJ Mix</string>
     <string name="mix_toggle_off">Turn off DJ Mix</string>
 </resources>

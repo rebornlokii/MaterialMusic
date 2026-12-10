@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="corner_dp_format">corner_dp_format</string>
-    <string name="corner_radius_label">corner_radius_label</string>
+    <string name="corner_dp_format">Corner: %d dp</string>
+    <string name="corner_radius_label">Corner radius</string>
 </resources>
