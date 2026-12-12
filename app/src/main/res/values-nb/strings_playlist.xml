@@ -208,6 +208,18 @@
 
     <string name="smoothness">Glatthet</string>
 
+    <string name="song_picker_action_add">Legg til</string>
+
+    <string name="song_picker_error_load_failed">Kunne ikke laste sanger</string>
+
+    <string name="song_picker_filter_favorites">Likt</string>
+
+    <string name="song_picker_load_more">Last inn flere</string>
+
+    <string name="song_picker_search_label">Søk eller filtrer sanger…</string>
+
+    <string name="song_picker_title">Legg til sanger</string>
+
     <string name="sort_songs">Sorter sanger</string>
 
     <string name="tab_default">Standard</string>

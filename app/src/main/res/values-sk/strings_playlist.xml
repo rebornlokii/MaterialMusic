@@ -224,6 +224,18 @@
 
     <string name="smoothness">Plynulosť</string>
 
+    <string name="song_picker_action_add">Pridať</string>
+
+    <string name="song_picker_error_load_failed">Skladby sa nepodarilo načítať</string>
+
+    <string name="song_picker_filter_favorites">Obľúbené</string>
+
+    <string name="song_picker_load_more">Načítať ďalšie</string>
+
+    <string name="song_picker_search_label">Hľadať alebo filtrovať skladby…</string>
+
+    <string name="song_picker_title">Pridať skladby</string>
+
     <string name="sort_songs">Zoradiť skladby</string>
 
     <string name="tab_default">Predvolené</string>

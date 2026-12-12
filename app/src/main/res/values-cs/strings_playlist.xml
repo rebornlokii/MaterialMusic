@@ -224,6 +224,18 @@
 
     <string name="smoothness">Plynulost</string>
 
+    <string name="song_picker_action_add">Přidat</string>
+
+    <string name="song_picker_error_load_failed">Skladby se nepodařilo načíst</string>
+
+    <string name="song_picker_filter_favorites">Oblíbené</string>
+
+    <string name="song_picker_load_more">Načíst další</string>
+
+    <string name="song_picker_search_label">Hledat nebo filtrovat skladby…</string>
+
+    <string name="song_picker_title">Přidat skladby</string>
+
     <string name="sort_songs">Seřadit skladby</string>
 
     <string name="tab_default">Výchozí</string>

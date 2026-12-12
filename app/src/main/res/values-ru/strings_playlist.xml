@@ -224,6 +224,18 @@
 
     <string name="smoothness">Плавность</string>
 
+    <string name="song_picker_action_add">Добавить</string>
+
+    <string name="song_picker_error_load_failed">Не удалось загрузить треки</string>
+
+    <string name="song_picker_filter_favorites">Любимые</string>
+
+    <string name="song_picker_load_more">Загрузить ещё</string>
+
+    <string name="song_picker_search_label">Поиск или фильтрация треков…</string>
+
+    <string name="song_picker_title">Добавить треки</string>
+
     <string name="sort_songs">Сортировать треки</string>
 
     <string name="tab_default">По умолчанию</string>

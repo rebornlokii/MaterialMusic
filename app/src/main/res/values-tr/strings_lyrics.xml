@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Sunucu hatası (kod %d). Lütfen daha sonra tekrar deneyin.</string>
 
+    <string name="lyrics_synced_badge">SENKRONİZE</string>
+
     <string name="no_lyrics_to_save">Kaydedilecek şarkı sözü yok</string>
 
     <string name="refresh_lyrics_processing">%2$d şarkıdan %1$d tanesi işleniyor</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">\"%s\" için arama yapıldı</string>
 
     <string name="searching_lyrics">Şarkı sözleri aranıyor…</string>
+
+    <string name="song_field_artist_optional">Sanatçı (isteğe bağlı)</string>
 </resources>

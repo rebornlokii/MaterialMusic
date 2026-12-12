@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Erreur serveur (code %d). Veuillez réessayer plus tard.</string>
 
+    <string name="lyrics_synced_badge">SYNCHRONISÉ</string>
+
     <string name="no_lyrics_to_save">Aucune parole disponible à enregistrer</string>
 
     <string name="refresh_lyrics_processing">Traitement de %1$d sur %2$d chansons</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Recherche de \"%s\"</string>
 
     <string name="searching_lyrics">Recherche des paroles…</string>
+
+    <string name="song_field_artist_optional">Artiste (facultatif)</string>
 </resources>

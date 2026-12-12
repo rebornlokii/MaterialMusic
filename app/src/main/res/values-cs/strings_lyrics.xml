@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Chyba serveru (kód %d). Zkuste to později.</string>
 
+    <string name="lyrics_synced_badge">SYNCHRONIZOVÁNO</string>
+
     <string name="no_lyrics_to_save">Není k dispozici žádný text k uložení</string>
 
     <string name="refresh_lyrics_processing">Zpracované skladby: %1$d z %2$d</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Hledaný výraz: „%s“</string>
 
     <string name="searching_lyrics">Vyhledávání textu skladby…</string>
+
+    <string name="song_field_artist_optional">Interpret (volitelné)</string>
 </resources>

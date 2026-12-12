@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Serverfeil (kode %d). Vennligst prøv igjen senere.</string>
 
+    <string name="lyrics_synced_badge">SYNKRONISERT</string>
+
     <string name="no_lyrics_to_save">Ingen sangtekster tilgjengelig å lagre</string>
 
     <string name="refresh_lyrics_processing">Behandler %1$d av %2$d sanger</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Søkte etter \"%s\"</string>
 
     <string name="searching_lyrics">Søker etter sangtekster…</string>
+
+    <string name="song_field_artist_optional">Artist (valgfritt)</string>
 </resources>

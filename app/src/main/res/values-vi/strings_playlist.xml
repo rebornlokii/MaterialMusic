@@ -200,6 +200,18 @@
 
     <string name="smoothness">Độ mượt</string>
 
+    <string name="song_picker_action_add">Thêm</string>
+
+    <string name="song_picker_error_load_failed">Không thể tải bài hát</string>
+
+    <string name="song_picker_filter_favorites">Đã thích</string>
+
+    <string name="song_picker_load_more">Tải thêm</string>
+
+    <string name="song_picker_search_label">Tìm kiếm hoặc lọc bài hát…</string>
+
+    <string name="song_picker_title">Thêm bài hát</string>
+
     <string name="sort_songs">Sắp xếp bài hát</string>
 
     <string name="tab_default">Mặc định</string>

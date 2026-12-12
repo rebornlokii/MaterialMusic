@@ -210,6 +210,18 @@
 
     <string name="smoothness">Lissage</string>
 
+    <string name="song_picker_action_add">Ajouter</string>
+
+    <string name="song_picker_error_load_failed">Échec du chargement des titres</string>
+
+    <string name="song_picker_filter_favorites">Aidé</string>
+
+    <string name="song_picker_load_more">Charger plus</string>
+
+    <string name="song_picker_search_label">Rechercher ou filtrer des titres…</string>
+
+    <string name="song_picker_title">Ajouter des titres</string>
+
     <string name="sort_songs">Trier les chansons</string>
 
     <string name="tab_default">Par défaut</string>

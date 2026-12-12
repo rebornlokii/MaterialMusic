@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Ошибка сервера (код %d). Повторите попытку позже.</string>
 
+    <string name="lyrics_synced_badge">СИНХР.</string>
+
     <string name="no_lyrics_to_save">Нет текста песни для сохранения</string>
 
     <string name="refresh_lyrics_processing">Обработка: %1$d из %2$d песен</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Искали \"%s\"</string>
 
     <string name="searching_lyrics">Поиск текста песни…</string>
+
+    <string name="song_field_artist_optional">Исполнитель (необязательно)</string>
 </resources>

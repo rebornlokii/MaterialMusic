@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Kesalahan server (kode %d). Silakan coba lagi nanti.</string>
 
+    <string name="lyrics_synced_badge">SYNCED</string>
+
     <string name="no_lyrics_to_save">Tidak ada lirik yang tersedia untuk disimpan</string>
 
     <string name="refresh_lyrics_processing">Memproses %1$d dari %2$d lagu</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Mencari \"%s\"</string>
 
     <string name="searching_lyrics">Mencari lirik…</string>
+
+    <string name="song_field_artist_optional">Artis (opsional)</string>
 </resources>

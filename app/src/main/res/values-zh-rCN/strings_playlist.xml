@@ -200,6 +200,18 @@
 
     <string name="smoothness">平滑度</string>
 
+    <string name="song_picker_action_add">添加</string>
+
+    <string name="song_picker_error_load_failed">歌曲加载失败</string>
+
+    <string name="song_picker_filter_favorites">我喜欢</string>
+
+    <string name="song_picker_load_more">加载更多</string>
+
+    <string name="song_picker_search_label">搜索或筛选歌曲…</string>
+
+    <string name="song_picker_title">添加歌曲</string>
+
     <string name="sort_songs">排序歌曲</string>
 
     <string name="tab_default">默认</string>

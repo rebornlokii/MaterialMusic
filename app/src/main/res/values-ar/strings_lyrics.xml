@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">خطأ في الخادم (رمز %d). يرجى المحاولة مرة أخرى لاحقاً.</string>
 
+    <string name="lyrics_synced_badge">متزامنة</string>
+
     <string name="no_lyrics_to_save">لا توجد كلمات أغنية متاحة لحفظها</string>
 
     <string name="refresh_lyrics_processing">جاري معالجة %1$d من أصل %2$d أغنية</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">تم البحث عن \"%s\"</string>
 
     <string name="searching_lyrics">جاري البحث عن كلمات الأغنية…</string>
+
+    <string name="song_field_artist_optional">الفنان (اختياري)</string>
 </resources>

@@ -240,6 +240,18 @@
 
     <string name="smoothness">النعومة</string>
 
+    <string name="song_picker_action_add">إضافة</string>
+
+    <string name="song_picker_error_load_failed">فشل تحميل الأغاني</string>
+
+    <string name="song_picker_filter_favorites">المحبوبة</string>
+
+    <string name="song_picker_load_more">تحميل المزيد</string>
+
+    <string name="song_picker_search_label">بحث أو تصفية الأغاني…</string>
+
+    <string name="song_picker_title">إضافة أغانٍ</string>
+
     <string name="sort_songs">فرز الأغاني</string>
 
     <string name="tab_default">الافتراضي</string>

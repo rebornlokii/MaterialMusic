@@ -210,6 +210,18 @@
 
     <string name="smoothness">Suavidad</string>
 
+    <string name="song_picker_action_add">Añadir</string>
+
+    <string name="song_picker_error_load_failed">Error al cargar canciones</string>
+
+    <string name="song_picker_filter_favorites">Favoritas</string>
+
+    <string name="song_picker_load_more">Cargar más</string>
+
+    <string name="song_picker_search_label">Buscar o filtrar canciones…</string>
+
+    <string name="song_picker_title">Añadir canciones</string>
+
     <string name="sort_songs">Ordenar canciones</string>
 
     <string name="tab_default">Predeterminado</string>

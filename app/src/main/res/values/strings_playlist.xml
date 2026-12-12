@@ -210,6 +210,18 @@
 
     <string name="smoothness">Smoothness</string>
 
+    <string name="song_picker_action_add">Add</string>
+
+    <string name="song_picker_error_load_failed">Failed to load songs</string>
+
+    <string name="song_picker_filter_favorites">Liked</string>
+
+    <string name="song_picker_load_more">Load more</string>
+
+    <string name="song_picker_search_label">Search or filter songs…</string>
+
+    <string name="song_picker_title">Add songs</string>
+
     <string name="sort_songs">Sort Songs</string>
 
     <string name="tab_default">Default</string>

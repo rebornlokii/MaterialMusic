@@ -210,6 +210,18 @@
 
     <string name="smoothness">Morbidezza</string>
 
+    <string name="song_picker_action_add">Aggiungi</string>
+
+    <string name="song_picker_error_load_failed">Impossibile caricare i brani</string>
+
+    <string name="song_picker_filter_favorites">Preferiti</string>
+
+    <string name="song_picker_load_more">Carica altro</string>
+
+    <string name="song_picker_search_label">Cerca o filtra brani…</string>
+
+    <string name="song_picker_title">Aggiungi brani</string>
+
     <string name="sort_songs">Ordina brani</string>
 
     <string name="tab_default">Predefinito</string>

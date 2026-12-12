@@ -128,6 +128,8 @@
 
     <string name="lyrics_server_error">Lỗi máy chủ (mã %d). Vui lòng thử lại sau.</string>
 
+    <string name="lyrics_synced_badge">ĐÃ KHỚP LỜI</string>
+
     <string name="no_lyrics_to_save">Không có lời bài hát nào để lưu</string>
 
     <string name="refresh_lyrics_processing">Đang xử lý %1$d trên %2$d bài hát</string>
@@ -151,4 +153,6 @@
     <string name="searched_for_x_format">Đã tìm kiếm "%s"</string>
 
     <string name="searching_lyrics">Đang tìm kiếm lời bài hát…</string>
+
+    <string name="song_field_artist_optional">Nghệ sĩ (không bắt buộc)</string>
 </resources>

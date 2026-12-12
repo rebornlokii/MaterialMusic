@@ -200,6 +200,18 @@
 
     <string name="smoothness">부드러움</string>
 
+    <string name="song_picker_action_add">추가</string>
+
+    <string name="song_picker_error_load_failed">곡을 불러오지 못했습니다</string>
+
+    <string name="song_picker_filter_favorites">좋아요</string>
+
+    <string name="song_picker_load_more">더 불러오기</string>
+
+    <string name="song_picker_search_label">곡 검색 및 필터링…</string>
+
+    <string name="song_picker_title">곡 추가</string>
+
     <string name="sort_songs">곡 정렬</string>
 
     <string name="tab_default">기본값</string>

@@ -208,6 +208,18 @@
 
     <string name="smoothness">Yumuşaklık</string>
 
+    <string name="song_picker_action_add">Ekle</string>
+
+    <string name="song_picker_error_load_failed">Şarkılar yüklenemedi</string>
+
+    <string name="song_picker_filter_favorites">Beğenilenler</string>
+
+    <string name="song_picker_load_more">Daha fazla yükle</string>
+
+    <string name="song_picker_search_label">Şarkı ara veya filtrele…</string>
+
+    <string name="song_picker_title">Şarkı ekle</string>
+
     <string name="sort_songs">Şarkıları Sırala</string>
 
     <string name="tab_default">Varsayılan</string>

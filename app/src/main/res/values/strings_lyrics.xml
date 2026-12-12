@@ -133,6 +133,8 @@
 
     <string name="lyrics_server_error">Server error (code %d). Please try again later.</string>
 
+    <string name="lyrics_synced_badge">SYNCED</string>
+
     <string name="no_lyrics_to_save">No lyrics available to save</string>
 
     <string name="refresh_lyrics_processing">Processing %1$d of %2$d songs</string>
@@ -156,4 +158,6 @@
     <string name="searched_for_x_format">Searched for \"%s\"</string>
 
     <string name="searching_lyrics">Searching for lyrics…</string>
+
+    <string name="song_field_artist_optional">Artist (optional)</string>
 </resources>
