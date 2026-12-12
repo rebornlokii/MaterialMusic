@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Sınırlayıcılar varsayılana sıfırlandı</string>
 
+    <string name="file_explorer_cd_close">Kapat</string>
+
+    <string name="file_explorer_cd_done">Bitti</string>
+
+    <string name="file_explorer_cd_go_root">Kök dizine git</string>
+
+    <string name="file_explorer_cd_navigate_up">Yukarı git</string>
+
+    <string name="file_explorer_cd_refresh">Yenile</string>
+
+    <string name="file_explorer_done">Bitti</string>
+
+    <string name="file_explorer_empty_folders">Burada alt klasör yok</string>
+
+    <string name="file_explorer_hint">Varsayılan olarak her şey dahildir. Bir klasörü atlamak için hariç tutun ya da hariç tutulan bir klasörü açıp alt klasörünü geçersiz kılma olarak dahil edin.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Tüm müzik klasörleri toplanıyor…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Tüm alt klasörler</string>
+
+    <string name="file_explorer_mode_folders">Klasörler</string>
+
     <string name="folder_state_excluded">Hariç tutuldu</string>
 
     <string name="folder_state_included">Dahil edildi</string>

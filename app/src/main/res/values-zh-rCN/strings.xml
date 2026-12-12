@@ -28,6 +28,10 @@
 
     <string name="action_undo">撤销</string>
 
+    <string name="action_update">更新</string>
+
+    <string name="add">添加</string>
+
     <string name="all_files_access_description">为了编辑歌曲元数据（mp3文件），Meloa需要全部文件访问权限，以此直接修改歌曲标签。请在下一界面授予权限，启用元数据编辑功能。</string>
 
     <string name="all_files_access_title">需要特殊权限</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">本应用现已更名为 Meloa！开启你的音乐之旅吧！</string>
 
     <string name="app_name_change_title">应用名称已变更</string>
+
+    <string name="app_tagline">音乐播放器</string>
 
     <string name="cancel">取消</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">关闭</string>
 
+    <string name="cd_confirm_add_songs">添加选中歌曲</string>
+
     <string name="cd_cover_art">封面</string>
 
     <string name="cd_cover_art_preview">新封面预览</string>
+
+    <string name="cd_create_new_playlist">新建歌单</string>
 
     <string name="cd_current_song_cover_art">当前歌曲封面</string>
 
     <string name="cd_drag_handle">拖拽把手</string>
 
     <string name="cd_favorite">收藏</string>
+
+    <string name="cd_import_m3u_playlist">导入 M3U 歌单</string>
+
+    <string name="cd_locate_current_song">定位当前播放歌曲</string>
 
     <string name="cd_options">选项</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">重置</string>
 
+    <string name="cd_selected">已选择</string>
+
     <string name="cd_show_controls">显示控制按钮</string>
 
     <string name="cd_shuffle_play">随机播放</string>
+
+    <string name="cd_shuffle_play_artist">随机播放该艺术家</string>
 
     <string name="cd_song_cover">歌曲封面</string>
 
     <string name="cd_switch_on">开启</string>
 
+    <string name="clear">清空</string>
+
     <string name="confirm">确认</string>
 
+    <string name="create_playlist_cd_close">关闭</string>
+
     <string name="delete_action">删除</string>
+
+    <string name="deselect_all">取消全选</string>
 
     <string name="dialog_cannot_undo">此操作无法撤销。</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">导入</string>
 
+    <string name="more_options">更多选项</string>
+
     <string name="no_internet_dialog_message">该内容需要网络，请检查网络设置后重试。</string>
 
     <string name="no_internet_dialog_title">无网络连接</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">确定</string>
 
+    <string name="open_settings_cd">设置</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">重排顺序</string>
+
     <string name="search">搜索</string>
 
+    <string name="select_all">全选</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">音乐库</string>
+
+    <string name="view_grid">网格</string>
+
+    <string name="view_list">列表</string>
 
     <string name="working_ellipsis">处理中…</string>
 </resources>

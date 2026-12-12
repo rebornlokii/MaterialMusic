@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Výchozí oddělovače byly obnoveny</string>
 
+    <string name="file_explorer_cd_close">Zavřít</string>
+
+    <string name="file_explorer_cd_done">Hotovo</string>
+
+    <string name="file_explorer_cd_go_root">Přejít do kořenové složky</string>
+
+    <string name="file_explorer_cd_navigate_up">O složku výš</string>
+
+    <string name="file_explorer_cd_refresh">Obnovit</string>
+
+    <string name="file_explorer_done">Hotovo</string>
+
+    <string name="file_explorer_empty_folders">Tady nejsou žádné podsložky</string>
+
+    <string name="file_explorer_hint">Ve výchozím stavu jsou zahrnuté všechny složky. Složku můžete vyloučit nebo uvnitř vyloučené složky ručně zahrnout podsložku.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Vyhledávání všech složek s hudbou…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Všechny podsložky</string>
+
+    <string name="file_explorer_mode_folders">Složky</string>
+
     <string name="folder_state_excluded">Vyloučeno</string>
 
     <string name="folder_state_included">Zahrnuto</string>

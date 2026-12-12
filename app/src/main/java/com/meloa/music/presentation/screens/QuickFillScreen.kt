@@ -221,7 +221,7 @@ fun QuickFillContent(
                             contentPadding = PaddingValues(horizontal = 16.dp),
                             modifier = Modifier.fillMaxHeight()
                         ) {
-                            Text(stringResource(R.string.presentation_batch_b_select_all), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(stringResource(R.string.select_all), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         }
                         
                         Spacer(modifier = Modifier.width(2.dp))
@@ -235,7 +235,7 @@ fun QuickFillContent(
                             contentPadding = PaddingValues(horizontal = 16.dp),
                             modifier = Modifier.fillMaxHeight()
                         ) {
-                            Text(stringResource(R.string.presentation_batch_b_clear), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            Text(stringResource(R.string.clear), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         }
                     }
                     Spacer(modifier = Modifier.weight(1f))
@@ -312,7 +312,7 @@ fun GenreValidatorContent(
     val addCustomGenreTitle = stringResource(R.string.add_custom_genre_title)
     val genreNameLabel = stringResource(R.string.genre_name_label)
     val selectIconLabel = stringResource(R.string.select_icon)
-    val addLabel = stringResource(R.string.presentation_batch_b_add)
+    val addLabel = stringResource(R.string.add)
 
     val allGenres = remember(customGenres) {
         (GenreIconProvider.DEFAULT_GENRES + customGenres.toList()).sorted()

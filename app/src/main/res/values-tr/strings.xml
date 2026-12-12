@@ -28,6 +28,10 @@
 
     <string name="action_undo">Geri al</string>
 
+    <string name="action_update">Güncelle</string>
+
+    <string name="add">Ekle</string>
+
     <string name="all_files_access_description">Şarkı meta verilerini (.mp3 dosyaları) düzenlemek için Meloa\'in tüm dosyalara özel erişime ihtiyacı vardır. Bu, parça etiketlerini doğrudan değiştirmemizi sağlar. Meta veri düzenlemeyi etkinleştirmek için lütfen sonraki ekranda bu izni verin.</string>
 
     <string name="all_files_access_title">Özel İzin Gerekiyor</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Bu uygulamanın yeni adı Meloa. Keyifli dinlemeler!</string>
 
     <string name="app_name_change_title">Uygulama Adı Değişikliği</string>
+
+    <string name="app_tagline">Müzik Çalar</string>
 
     <string name="cancel">İptal</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Kapat</string>
 
+    <string name="cd_confirm_add_songs">Seçilen şarkıları ekle</string>
+
     <string name="cd_cover_art">Kapak resmi</string>
 
     <string name="cd_cover_art_preview">Yeni kapak resminin önizlemesi</string>
+
+    <string name="cd_create_new_playlist">Yeni çalma listesi oluştur</string>
 
     <string name="cd_current_song_cover_art">Mevcut şarkı kapak resmi</string>
 
     <string name="cd_drag_handle">Sürükleme tutamacı</string>
 
     <string name="cd_favorite">Favori</string>
+
+    <string name="cd_import_m3u_playlist">M3U çalma listesi içe aktar</string>
+
+    <string name="cd_locate_current_song">Mevcut şarkıyı bul</string>
 
     <string name="cd_options">Seçenekler</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Sıfırla</string>
 
+    <string name="cd_selected">Seçildi</string>
+
     <string name="cd_show_controls">Kontrolleri göster</string>
 
     <string name="cd_shuffle_play">Karışık Oynat</string>
+
+    <string name="cd_shuffle_play_artist">Sanatçıyı karışık çal</string>
 
     <string name="cd_song_cover">Şarkı kapağı</string>
 
     <string name="cd_switch_on">Aç</string>
 
+    <string name="clear">Temizle</string>
+
     <string name="confirm">Onayla</string>
 
+    <string name="create_playlist_cd_close">Kapat</string>
+
     <string name="delete_action">Sil</string>
+
+    <string name="deselect_all">Tüm seçimi kaldır</string>
 
     <string name="dialog_cannot_undo">Bu işlem geri alınamaz.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">İçe aktar</string>
 
+    <string name="more_options">Daha Fazla Seçenek</string>
+
     <string name="no_internet_dialog_message">Bu içerik için internet bağlantısı gereklidir. Lütfen ağ ayarlarınızı kontrol edip tekrar deneyin.</string>
 
     <string name="no_internet_dialog_title">İnternet bağlantısı yok</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">Tamam</string>
 
+    <string name="open_settings_cd">Ayarlar</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Yeniden sırala</string>
+
     <string name="search">Ara</string>
 
+    <string name="select_all">Tümünü seç</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Kitaplık</string>
+
+    <string name="view_grid">Izgara</string>
+
+    <string name="view_list">Liste</string>
 
     <string name="working_ellipsis">Çalışıyor…</string>
 </resources>

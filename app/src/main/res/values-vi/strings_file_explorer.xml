@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Đã đặt lại ký tự phân tách</string>
 
+    <string name="file_explorer_cd_close">Đóng</string>
+
+    <string name="file_explorer_cd_done">Xong</string>
+
+    <string name="file_explorer_cd_go_root">Về thư mục gốc</string>
+
+    <string name="file_explorer_cd_navigate_up">Lên thư mục cha</string>
+
+    <string name="file_explorer_cd_refresh">Làm mới</string>
+
+    <string name="file_explorer_done">Xong</string>
+
+    <string name="file_explorer_empty_folders">Không có thư mục con nào ở đây</string>
+
+    <string name="file_explorer_hint">Mọi thư mục được bao gồm mặc định. Loại trừ một thư mục để bỏ qua, hoặc mở thư mục đã loại trừ và chọn thư mục con để ghi đè.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Đang tìm kiếm tất cả thư mục nhạc…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Tất cả thư mục con</string>
+
+    <string name="file_explorer_mode_folders">Thư mục</string>
+
     <string name="folder_state_excluded">Đã loại trừ</string>
 
     <string name="folder_state_included">Đã bao gồm</string>

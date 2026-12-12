@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">تمت إعادة تعيين المحددات إلى الافتراضية</string>
 
+    <string name="file_explorer_cd_close">إغلاق</string>
+
+    <string name="file_explorer_cd_done">تم</string>
+
+    <string name="file_explorer_cd_go_root">الانتقال إلى الدليل الرئيسي</string>
+
+    <string name="file_explorer_cd_navigate_up">الانتقال للأعلى</string>
+
+    <string name="file_explorer_cd_refresh">تحديث</string>
+
+    <string name="file_explorer_done">تم</string>
+
+    <string name="file_explorer_empty_folders">لا توجد مجلدات فرعية هنا</string>
+
+    <string name="file_explorer_hint">كل شيء مسموح به افتراضياً. اضغط مطولاً على أي مجلد لتمييزه كـ مستبعد من الفحص.</string>
+
+    <string name="file_explorer_loading_all_subfolders">جاري جمع كل مجلدات الموسيقى…</string>
+
+    <string name="file_explorer_mode_all_subfolders">كل المجلدات الفرعية</string>
+
+    <string name="file_explorer_mode_folders">المجلدات</string>
+
     <string name="folder_state_excluded">مستبعد</string>
 
     <string name="folder_state_included">مضمَّن</string>

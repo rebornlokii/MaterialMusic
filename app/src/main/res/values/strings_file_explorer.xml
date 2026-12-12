@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Delimiters reset to defaults</string>
 
+    <string name="file_explorer_cd_close">Close</string>
+
+    <string name="file_explorer_cd_done">Done</string>
+
+    <string name="file_explorer_cd_go_root">Go to root</string>
+
+    <string name="file_explorer_cd_navigate_up">Navigate up</string>
+
+    <string name="file_explorer_cd_refresh">Refresh</string>
+
+    <string name="file_explorer_done">Done</string>
+
+    <string name="file_explorer_empty_folders">No subfolders here</string>
+
+    <string name="file_explorer_hint">Everything is included by default. Exclude a folder to skip it, or open an excluded folder and include a child folder as an override.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Collecting every music folder…</string>
+
+    <string name="file_explorer_mode_all_subfolders">All subfolders</string>
+
+    <string name="file_explorer_mode_folders">Folders</string>
+
     <string name="folder_state_excluded">Excluded</string>
 
     <string name="folder_state_included">Included</string>

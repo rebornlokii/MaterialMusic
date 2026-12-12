@@ -127,38 +127,4 @@
     <string name="device_capabilities_storage_total">Celkovo: %1$s</string>
 
     <string name="device_capabilities_storage_unavailable_count">Nečitateľné súbory: %1$d</string>
-
-    <string name="presentation_batch_g_app_tagline">Hudobný prehrávač</string>
-
-    <string name="presentation_batch_g_cd_selected">Vybrané</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Zavrieť</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Hotovo</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Prejsť do koreňového priečinka</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Prejsť o úroveň vyššie</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Obnoviť</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Hotovo</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">Nie sú tu žiadne podpriečinky</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Predvolene sú zahrnuté všetky priečinky. Priečinok môžete vylúčiť alebo ho otvoriť a zahrnúť jednotlivé podpriečinky.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Vyhľadávajú sa všetky priečinky s hudbou…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">Všetky podpriečinky</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Priečinky</string>
-
-    <string name="selection_select_between">Vybrať všetky skladby medzi vybranými</string>
-
-    <string name="sidebar_edit_shortcuts">Upraviť skratky</string>
-
-    <string name="sidebar_open">Otvoriť ponuku</string>
-
-    <string name="sidebar_shortcuts_dialog_title">Skratky bočného panela</string>
 </resources>

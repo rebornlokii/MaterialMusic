@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d Dateien nicht lesbar</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">Musikplayer</string>
-
-    <string name="presentation_batch_g_cd_selected">Ausgewählt</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Schließen</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Fertig</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Zum Stammverzeichnis gehen</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Nach oben navigieren</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Aktualisieren</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Fertig</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">Keine Unterordner vorhanden</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Standardmäßig sind alle Ordner erlaubt. Ordner antippen, um sie vom Scan auszuschließen.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Alle Musikordner werden gesammelt…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">Alle Unterordner</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Ordner</string>
 </resources>

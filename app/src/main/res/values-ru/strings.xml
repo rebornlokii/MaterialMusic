@@ -28,6 +28,10 @@
 
     <string name="action_undo">Отменить</string>
 
+    <string name="action_update">Обновить</string>
+
+    <string name="add">Добавить</string>
+
     <string name="all_files_access_description">Чтобы редактировать метаданные треков (файлы .mp3), Meloa нужен специальный доступ ко всем файлам. Это позволяет напрямую изменять теги треков. Предоставьте это разрешение на следующем экране, чтобы включить редактирование метаданных.</string>
 
     <string name="all_files_access_title">Требуется специальное разрешение</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Теперь это приложение называется Meloa. Слушайте дальше!</string>
 
     <string name="app_name_change_title">Изменение названия</string>
+
+    <string name="app_tagline">Музыкальный плеер</string>
 
     <string name="cancel">Отмена</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Закрыть</string>
 
+    <string name="cd_confirm_add_songs">Добавить выбранные треки</string>
+
     <string name="cd_cover_art">Обложка</string>
 
     <string name="cd_cover_art_preview">Предпросмотр новой обложки</string>
+
+    <string name="cd_create_new_playlist">Создать новый плейлист</string>
 
     <string name="cd_current_song_cover_art">Текущая обложка трека</string>
 
     <string name="cd_drag_handle">Маркер перетаскивания</string>
 
     <string name="cd_favorite">Избранное</string>
+
+    <string name="cd_import_m3u_playlist">Импортировать плейлист M3U</string>
+
+    <string name="cd_locate_current_song">Найти текущий трек</string>
 
     <string name="cd_options">Опции</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Сбросить</string>
 
+    <string name="cd_selected">Выбрано</string>
+
     <string name="cd_show_controls">Показать элементы управления</string>
 
     <string name="cd_shuffle_play">Случайное воспроизведение</string>
+
+    <string name="cd_shuffle_play_artist">Перемешать треки исполнителя</string>
 
     <string name="cd_song_cover">Обложка песни</string>
 
     <string name="cd_switch_on">Включить</string>
 
+    <string name="clear">Очистить</string>
+
     <string name="confirm">Подтвердить</string>
 
+    <string name="create_playlist_cd_close">Закрыть</string>
+
     <string name="delete_action">Удалить</string>
+
+    <string name="deselect_all">Снять выделение</string>
 
     <string name="dialog_cannot_undo">Это действие нельзя отменить.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Импорт</string>
 
+    <string name="more_options">Дополнительные параметры</string>
+
     <string name="no_internet_dialog_message">Для этого контента требуется подключение к интернету. Проверьте настройки сети и попробуйте снова.</string>
 
     <string name="no_internet_dialog_title">Нет подключения к интернету</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">ОК</string>
 
+    <string name="open_settings_cd">Настройки</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Изменить порядок</string>
+
     <string name="search">Поиск</string>
 
+    <string name="select_all">Выбрать всё</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Медиатека</string>
+
+    <string name="view_grid">Сетка</string>
+
+    <string name="view_list">Список</string>
 
     <string name="working_ellipsis">Выполняется…</string>
 </resources>

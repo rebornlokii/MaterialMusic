@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Predvolené oddeľovače boli obnovené</string>
 
+    <string name="file_explorer_cd_close">Zavrieť</string>
+
+    <string name="file_explorer_cd_done">Hotovo</string>
+
+    <string name="file_explorer_cd_go_root">Prejsť do koreňového priečinka</string>
+
+    <string name="file_explorer_cd_navigate_up">Prejsť o úroveň vyššie</string>
+
+    <string name="file_explorer_cd_refresh">Obnoviť</string>
+
+    <string name="file_explorer_done">Hotovo</string>
+
+    <string name="file_explorer_empty_folders">Nie sú tu žiadne podpriečinky</string>
+
+    <string name="file_explorer_hint">Predvolene sú zahrnuté všetky priečinky. Priečinok môžete vylúčiť alebo ho otvoriť a zahrnúť jednotlivé podpriečinky.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Vyhľadávajú sa všetky priečinky s hudbou…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Všetky podpriečinky</string>
+
+    <string name="file_explorer_mode_folders">Priečinky</string>
+
     <string name="folder_state_excluded">Vylúčené</string>
 
     <string name="folder_state_included">Zahrnuté</string>

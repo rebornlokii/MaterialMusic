@@ -71,4 +71,6 @@
     <string name="selection_one_song">vybraná skladba</string>
 
     <string name="selection_play">Přehrát</string>
+
+    <string name="selection_select_between">Vybrat všechny skladby mezi vybranými</string>
 </resources>

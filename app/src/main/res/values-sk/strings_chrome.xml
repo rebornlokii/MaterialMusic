@@ -50,6 +50,12 @@
 
     <string name="shortcut_shuffle_short">Náhodné prehrávanie</string>
 
+    <string name="sidebar_edit_shortcuts">Upraviť skratky</string>
+
+    <string name="sidebar_open">Otvoriť ponuku</string>
+
+    <string name="sidebar_shortcuts_dialog_title">Skratky bočného panela</string>
+
     <string name="song_info_open_source">Otvoriť zdroj</string>
 
     <string name="song_info_open_source_failed">Tento odkaz nedokázala otvoriť žiadna aplikácia</string>

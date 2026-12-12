@@ -28,6 +28,10 @@
 
     <string name="action_undo">Annulla</string>
 
+    <string name="action_update">Aggiorna</string>
+
+    <string name="add">Aggiungi</string>
+
     <string name="all_files_access_description">Per modificare i metadati dei brani (file .mp3), Meloa ha bisogno di un accesso speciale a tutti i file. Questo ci permette di modificare direttamente i tag delle tracce. Concedi questo permesso nella schermata successiva per abilitare la modifica dei metadati.</string>
 
     <string name="all_files_access_title">Autorizzazione speciale richiesta</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Questa app ora si chiama Meloa. Continua ad ascoltare!</string>
 
     <string name="app_name_change_title">Cambio nome app</string>
+
+    <string name="app_tagline">Lettore musicale</string>
 
     <string name="cancel">Annulla</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Chiudi</string>
 
+    <string name="cd_confirm_add_songs">Aggiungi brani selezionati</string>
+
     <string name="cd_cover_art">Copertina</string>
 
     <string name="cd_cover_art_preview">Anteprima della nuova copertina</string>
+
+    <string name="cd_create_new_playlist">Crea nuova playlist</string>
 
     <string name="cd_current_song_cover_art">Copertina attuale del brano</string>
 
     <string name="cd_drag_handle">Maniglia trascinamento</string>
 
     <string name="cd_favorite">Preferito</string>
+
+    <string name="cd_import_m3u_playlist">Importa playlist M3U</string>
+
+    <string name="cd_locate_current_song">Trova brano attuale</string>
 
     <string name="cd_options">Opzioni</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Reimposta</string>
 
+    <string name="cd_selected">Selezionato</string>
+
     <string name="cd_show_controls">Mostra controlli</string>
 
     <string name="cd_shuffle_play">Riproduzione casuale</string>
+
+    <string name="cd_shuffle_play_artist">Riproduzione casuale artista</string>
 
     <string name="cd_song_cover">Copertina brano</string>
 
     <string name="cd_switch_on">Accendi</string>
 
+    <string name="clear">Cancella</string>
+
     <string name="confirm">Conferma</string>
 
+    <string name="create_playlist_cd_close">Chiudi</string>
+
     <string name="delete_action">Elimina</string>
+
+    <string name="deselect_all">Deseleziona tutti</string>
 
     <string name="dialog_cannot_undo">Questa azione non può essere annullata.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Importa</string>
 
+    <string name="more_options">Altre opzioni</string>
+
     <string name="no_internet_dialog_message">Questo contenuto richiede una connessione internet. Controlla le impostazioni di rete e riprova.</string>
 
     <string name="no_internet_dialog_title">Nessuna connessione internet</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">OK</string>
 
+    <string name="open_settings_cd">Impostazioni</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Riordina</string>
+
     <string name="search">Cerca</string>
 
+    <string name="select_all">Seleziona tutti</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Libreria</string>
+
+    <string name="view_grid">Griglia</string>
+
+    <string name="view_list">Elenco</string>
 
     <string name="working_ellipsis">Elaborazione…</string>
 </resources>

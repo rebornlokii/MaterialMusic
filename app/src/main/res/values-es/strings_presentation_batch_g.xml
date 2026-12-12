@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d archivos no legibles</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">Reproductor de música</string>
-
-    <string name="presentation_batch_g_cd_selected">Seleccionado</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Cerrar</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Hecho</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Ir al directorio raíz</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Subir de nivel</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Actualizar</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Hecho</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">No hay subcarpetas aquí</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Everything is allowed by default. Tap a folder to mark it as excluded from scans.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Reuniendo todas las carpetas de música…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">Todas las subcarpetas</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Carpetas</string>
 </resources>

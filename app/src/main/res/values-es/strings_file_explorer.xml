@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Delimitadores restablecidos a los predeterminados</string>
 
+    <string name="file_explorer_cd_close">Cerrar</string>
+
+    <string name="file_explorer_cd_done">Hecho</string>
+
+    <string name="file_explorer_cd_go_root">Ir al directorio raíz</string>
+
+    <string name="file_explorer_cd_navigate_up">Subir de nivel</string>
+
+    <string name="file_explorer_cd_refresh">Actualizar</string>
+
+    <string name="file_explorer_done">Hecho</string>
+
+    <string name="file_explorer_empty_folders">No hay subcarpetas aquí</string>
+
+    <string name="file_explorer_hint">Everything is allowed by default. Tap a folder to mark it as excluded from scans.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Reuniendo todas las carpetas de música…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Todas las subcarpetas</string>
+
+    <string name="file_explorer_mode_folders">Carpetas</string>
+
     <string name="folder_state_excluded">Excluida</string>
 
     <string name="folder_state_included">Incluida</string>

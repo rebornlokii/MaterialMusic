@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Délimiteurs réinitialisés aux valeurs par défaut</string>
 
+    <string name="file_explorer_cd_close">Fermer</string>
+
+    <string name="file_explorer_cd_done">Terminé</string>
+
+    <string name="file_explorer_cd_go_root">Aller à la racine</string>
+
+    <string name="file_explorer_cd_navigate_up">Remonter d\'un niveau</string>
+
+    <string name="file_explorer_cd_refresh">Actualiser</string>
+
+    <string name="file_explorer_done">Terminé</string>
+
+    <string name="file_explorer_empty_folders">Aucun sous-dossier ici</string>
+
+    <string name="file_explorer_hint">Tout est autorisé par défaut. Appuyez sur un dossier pour l\'exclure des analyses.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Collecte de tous les dossiers de musique…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Tous les sous-dossiers</string>
+
+    <string name="file_explorer_mode_folders">Dossiers</string>
+
     <string name="folder_state_excluded">Exclu</string>
 
     <string name="folder_state_included">Inclus</string>

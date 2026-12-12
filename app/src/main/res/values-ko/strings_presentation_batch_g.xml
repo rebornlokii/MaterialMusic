@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">읽을 수 없는 파일 %1$d개</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">뮤직 플레이어</string>
-
-    <string name="presentation_batch_g_cd_selected">선택됨</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">닫기</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">완료</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">최상위 폴더로 이동</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">상위 폴더로 이동</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">새로고침</string>
-
-    <string name="presentation_batch_g_file_explorer_done">완료</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">여기에 하위 폴더가 없습니다</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">모든 폴더가 기본적으로 허용됩니다. 폴더를 탭하여 스캔에서 제외할 수 있습니다.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">모든 음악 폴더를 불러오는 중…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">모든 하위 폴더</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">폴더</string>
 </resources>

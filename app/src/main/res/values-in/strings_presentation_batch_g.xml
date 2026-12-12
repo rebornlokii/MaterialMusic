@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d file tidak terbaca</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">Pemutar Musik</string>
-
-    <string name="presentation_batch_g_cd_selected">Terpilih</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Tutup</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Selesai</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Kembali ke root</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Navigasi ke atas</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Refresh</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Selesai</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">Tidak ada subfolder di sini</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Semuanya diizinkan secara default. Ketuk folder untuk menandainya sebagai dikecualikan dari pemindaian.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Mengumpulkan semua folder musik…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">Semua subfolder</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Folder</string>
 </resources>

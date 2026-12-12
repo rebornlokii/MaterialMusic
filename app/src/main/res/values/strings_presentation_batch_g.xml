@@ -129,32 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d files not readable</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">Music Player</string>
-
-    <string name="presentation_batch_g_cd_selected">Selected</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Close</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Done</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Go to root</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Navigate up</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Refresh</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Done</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">No subfolders here</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Everything is included by default. Exclude a folder to skip it, or open an excluded folder and include a child folder as an override.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Collecting every music folder…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">All subfolders</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Folders</string>
-
-    <string name="selection_select_between">Select all between selected tracks</string>
 </resources>

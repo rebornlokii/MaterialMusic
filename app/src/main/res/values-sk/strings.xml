@@ -28,6 +28,10 @@
 
     <string name="action_undo">Späť</string>
 
+    <string name="action_update">Aktualizovať</string>
+
+    <string name="add">Pridať</string>
+
     <string name="all_files_access_description">Na úpravu metadát skladieb (súborov .mp3) potrebuje Meloa osobitný prístup ku všetkým súborom. Vďaka nemu môže meniť značky priamo v súboroch. Ak chcete povoliť úpravy metadát, udeľte prístup na nasledujúcej obrazovke.</string>
 
     <string name="all_files_access_title">Vyžaduje sa osobitné povolenie</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Aplikácia sa teraz volá Meloa. Príjemné počúvanie!</string>
 
     <string name="app_name_change_title">Zmena názvu aplikácie</string>
+
+    <string name="app_tagline">Hudobný prehrávač</string>
 
     <string name="cancel">Zrušiť</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Zavrieť</string>
 
+    <string name="cd_confirm_add_songs">Pridať vybrané skladby</string>
+
     <string name="cd_cover_art">Obal</string>
 
     <string name="cd_cover_art_preview">Ukážka nového obalu</string>
+
+    <string name="cd_create_new_playlist">Vytvoriť nový zoznam skladieb</string>
 
     <string name="cd_current_song_cover_art">Aktuálny obal skladby</string>
 
     <string name="cd_drag_handle">Úchyt na presúvanie</string>
 
     <string name="cd_favorite">Obľúbené</string>
+
+    <string name="cd_import_m3u_playlist">Importovať zoznam skladieb M3U</string>
+
+    <string name="cd_locate_current_song">Nájsť aktuálnu skladbu</string>
 
     <string name="cd_options">Možnosti</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Obnoviť</string>
 
+    <string name="cd_selected">Vybrané</string>
+
     <string name="cd_show_controls">Zobraziť ovládanie</string>
 
     <string name="cd_shuffle_play">Prehrať náhodne</string>
+
+    <string name="cd_shuffle_play_artist">Prehrať skladby interpreta náhodne</string>
 
     <string name="cd_song_cover">Obal skladby</string>
 
     <string name="cd_switch_on">Zapnúť</string>
 
+    <string name="clear">Vymazať</string>
+
     <string name="confirm">Potvrdiť</string>
 
+    <string name="create_playlist_cd_close">Zavrieť</string>
+
     <string name="delete_action">Odstrániť</string>
+
+    <string name="deselect_all">Zrušiť výber všetkých</string>
 
     <string name="dialog_cannot_undo">Túto akciu nemožno vrátiť späť.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Importovať</string>
 
+    <string name="more_options">Ďalšie možnosti</string>
+
     <string name="no_internet_dialog_message">Tento obsah vyžaduje pripojenie k internetu. Skontrolujte nastavenia siete a skúste to znova.</string>
 
     <string name="no_internet_dialog_title">Bez pripojenia k internetu</string>
@@ -108,9 +134,21 @@
 
     <string name="offline_screen_title">Ste offline</string>
 
+    <string name="open_settings_cd">Nastavenia</string>
+
+    <string name="percent">%1$d %%</string>
+
+    <string name="reorder">Zmeniť poradie</string>
+
     <string name="search">Hľadať</string>
 
+    <string name="select_all">Vybrať všetko</string>
+
     <string name="tab_library">Knižnica</string>
+
+    <string name="view_grid">Mriežka</string>
+
+    <string name="view_list">Zoznam</string>
 
     <string name="working_ellipsis">Spracúva sa…</string>
 </resources>

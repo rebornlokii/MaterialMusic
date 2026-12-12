@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Delimitere tilbakestilt til standard</string>
 
+    <string name="file_explorer_cd_close">Lukk</string>
+
+    <string name="file_explorer_cd_done">Ferdig</string>
+
+    <string name="file_explorer_cd_go_root">Gå til rot</string>
+
+    <string name="file_explorer_cd_navigate_up">Naviger opp</string>
+
+    <string name="file_explorer_cd_refresh">Oppdater</string>
+
+    <string name="file_explorer_done">Ferdig</string>
+
+    <string name="file_explorer_empty_folders">Ingen undermapper her</string>
+
+    <string name="file_explorer_hint">Alt er tillatt som standard. Trykk på en mappe for å ekskludere den fra skanninger.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Samler alle musikkmapper…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Alle undermapper</string>
+
+    <string name="file_explorer_mode_folders">Mapper</string>
+
     <string name="folder_state_excluded">Ekskludert</string>
 
     <string name="folder_state_included">Inkludert</string>

@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d ملف غير قابل للقراءة</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">مشغل موسيقى</string>
-
-    <string name="presentation_batch_g_cd_selected">محدد</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">إغلاق</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">تم</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">الانتقال إلى الدليل الرئيسي</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">الانتقال للأعلى</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">تحديث</string>
-
-    <string name="presentation_batch_g_file_explorer_done">تم</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">لا توجد مجلدات فرعية هنا</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">كل شيء مسموح به افتراضياً. اضغط مطولاً على أي مجلد لتمييزه كـ مستبعد من الفحص.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">جاري جمع كل مجلدات الموسيقى…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">كل المجلدات الفرعية</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">المجلدات</string>
 </resources>

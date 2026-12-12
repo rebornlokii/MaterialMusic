@@ -51,6 +51,12 @@
 
     <string name="shortcut_shuffle_short">Xáo trộn</string>
 
+    <string name="sidebar_edit_shortcuts">Chỉnh sửa lối tắt thanh bên</string>
+
+    <string name="sidebar_open">Mở thanh bên</string>
+
+    <string name="sidebar_shortcuts_dialog_title">Tùy biến lối tắt</string>
+
     <string name="tile_last_playlist">Danh sách phát gần nhất</string>
 
     <string name="tile_last_playlist_unavailable">Không có danh sách phát nào gần đây</string>

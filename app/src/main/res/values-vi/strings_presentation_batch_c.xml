@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="cd_confirm_add_songs">Thêm các bài hát đã chọn</string>
-
-    <string name="cd_create_new_playlist">Tạo danh sách phát mới</string>
-
-    <string name="cd_import_m3u_playlist">Nhập danh sách phát M3U</string>
-
-    <string name="cd_locate_current_song">Định vị bài hát hiện tại</string>
-
     <string name="cd_no_songs_in_library">Không tìm thấy bài hát nào</string>
 
     <string name="cd_sort_options">Tùy chọn sắp xếp</string>

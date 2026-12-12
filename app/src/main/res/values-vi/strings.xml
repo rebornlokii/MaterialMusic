@@ -28,6 +28,10 @@
 
     <string name="action_undo">Hoàn tác</string>
 
+    <string name="action_update">Cập nhật</string>
+
+    <string name="add">Thêm</string>
+
     <string name="all_files_access_description">Để chỉnh sửa siêu dữ liệu bài hát (tệp .mp3), Meloa cần quyền truy cập vào tất cả các tệp. Điều này cho phép chỉnh sửa trực tiếp các thẻ bài hát. Vui lòng cấp quyền này ở màn hình tiếp theo để bật tính năng chỉnh sửa siêu dữ liệu.</string>
 
     <string name="all_files_access_title">Cần cấp quyền đặc biệt</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Ứng dụng này hiện là Meloa. Tiếp tục thưởng thức âm nhạc nhé!</string>
 
     <string name="app_name_change_title">Tên ứng dụng đã thay đổi</string>
+
+    <string name="app_tagline">Tự do thưởng thức âm nhạc theo cách của bạn</string>
 
     <string name="cancel">Hủy</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Đóng</string>
 
+    <string name="cd_confirm_add_songs">Thêm các bài hát đã chọn</string>
+
     <string name="cd_cover_art">Ảnh bìa</string>
 
     <string name="cd_cover_art_preview">Xem trước ảnh bìa mới</string>
+
+    <string name="cd_create_new_playlist">Tạo danh sách phát mới</string>
 
     <string name="cd_current_song_cover_art">Ảnh bìa bài hát hiện tại</string>
 
     <string name="cd_drag_handle">Tay cầm kéo</string>
 
     <string name="cd_favorite">Yêu thích</string>
+
+    <string name="cd_import_m3u_playlist">Nhập danh sách phát M3U</string>
+
+    <string name="cd_locate_current_song">Định vị bài hát hiện tại</string>
 
     <string name="cd_options">Tùy chọn</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Đặt lại</string>
 
+    <string name="cd_selected">Đã chọn</string>
+
     <string name="cd_show_controls">Hiện các nút điều khiển</string>
 
     <string name="cd_shuffle_play">Phát ngẫu nhiên</string>
+
+    <string name="cd_shuffle_play_artist">Phát ngẫu nhiên nghệ sĩ</string>
 
     <string name="cd_song_cover">Ảnh bìa bài hát</string>
 
     <string name="cd_switch_on">Bật công tắc</string>
 
+    <string name="clear">Xóa</string>
+
     <string name="confirm">Xác nhận</string>
 
+    <string name="create_playlist_cd_close">Đóng</string>
+
     <string name="delete_action">Xóa</string>
+
+    <string name="deselect_all">Bỏ chọn tất cả</string>
 
     <string name="dialog_cannot_undo">Hành động này không thể hoàn tác.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Nhập tệp</string>
 
+    <string name="more_options">Tùy chọn khác</string>
+
     <string name="no_internet_dialog_message">Nội dung này yêu cầu có kết nối Internet. Vui lòng kiểm tra cài đặt mạng và thử lại.</string>
 
     <string name="no_internet_dialog_title">Không có kết nối Internet</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">OK</string>
 
+    <string name="open_settings_cd">Cài đặt</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Sắp xếp lại</string>
+
     <string name="search">Tìm kiếm</string>
 
+    <string name="select_all">Chọn tất cả</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Thư viện</string>
+
+    <string name="view_grid">Lưới</string>
+
+    <string name="view_list">Danh sách</string>
 
     <string name="working_ellipsis">Đang xử lý…</string>
 </resources>

@@ -48,6 +48,12 @@
 
     <string name="shortcut_shuffle_short">Náhodně</string>
 
+    <string name="sidebar_edit_shortcuts">Upravit zkratky</string>
+
+    <string name="sidebar_open">Otevřít nabídku</string>
+
+    <string name="sidebar_shortcuts_dialog_title">Zkratky v postranní liště</string>
+
     <string name="song_info_open_source">Otevřít zdroj</string>
 
     <string name="song_info_open_source_failed">Tento odkaz se nepodařilo otevřít v žádné aplikaci</string>

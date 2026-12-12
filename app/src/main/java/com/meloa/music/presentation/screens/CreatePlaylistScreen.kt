@@ -813,7 +813,7 @@ fun EditPlaylistContent(
                     ) {
                         Icon(
                             if (showCropUi) Icons.AutoMirrored.Rounded.ArrowBack else Icons.Rounded.Close,
-                            contentDescription = stringResource(if (showCropUi) R.string.cd_back_or_cancel else R.string.presentation_batch_f_cd_close)
+                            contentDescription = stringResource(if (showCropUi) R.string.cd_back_or_cancel else R.string.create_playlist_cd_close)
                         )
                     }
                 },

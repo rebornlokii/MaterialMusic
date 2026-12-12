@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Pemisah direset ke default</string>
 
+    <string name="file_explorer_cd_close">Tutup</string>
+
+    <string name="file_explorer_cd_done">Selesai</string>
+
+    <string name="file_explorer_cd_go_root">Kembali ke root</string>
+
+    <string name="file_explorer_cd_navigate_up">Navigasi ke atas</string>
+
+    <string name="file_explorer_cd_refresh">Refresh</string>
+
+    <string name="file_explorer_done">Selesai</string>
+
+    <string name="file_explorer_empty_folders">Tidak ada subfolder di sini</string>
+
+    <string name="file_explorer_hint">Semuanya diizinkan secara default. Ketuk folder untuk menandainya sebagai dikecualikan dari pemindaian.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Mengumpulkan semua folder musik…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Semua subfolder</string>
+
+    <string name="file_explorer_mode_folders">Folder</string>
+
     <string name="folder_state_excluded">Dikecualikan</string>
 
     <string name="folder_state_included">Disertakan</string>

@@ -200,14 +200,14 @@ fun PlaylistDetailScreen(
     val context = LocalContext.current
     val fallbackPlaylistName = stringResource(R.string.shortcut_playlist_short)
     val sortSongsLabel = stringResource(R.string.sort_songs)
-    val moreOptionsLabel = stringResource(R.string.presentation_batch_b_more_options)
+    val moreOptionsLabel = stringResource(R.string.more_options)
     val playItLabel = stringResource(R.string.play_it)
     val shuffleLabel = stringResource(R.string.shortcut_shuffle_short)
     val addSongsCd = stringResource(R.string.playlist_add_songs)
-    val addLabel = stringResource(R.string.presentation_batch_b_add)
+    val addLabel = stringResource(R.string.add)
     val removeLabel = stringResource(R.string.cd_remove)
     val removeSongsCd = stringResource(R.string.remove_songs)
-    val reorderLabel = stringResource(R.string.presentation_batch_b_reorder)
+    val reorderLabel = stringResource(R.string.reorder)
     val reorderSongsCd = stringResource(R.string.reorder_songs)
     val reorderSongCd = stringResource(R.string.reorder_song)
     val playlistEmptyTitle = stringResource(R.string.playlist_empty_title)
@@ -393,7 +393,7 @@ fun PlaylistDetailScreen(
                             Modifier.padding(start = 8.dp)
                         },
                         text = stringResource(
-                            R.string.presentation_batch_f_status_bullet_step,
+                            R.string.status_bullet_step,
                             formatSongCount(songsInPlaylist.size),
                             formatTotalDuration(songsInPlaylist)
                         ),

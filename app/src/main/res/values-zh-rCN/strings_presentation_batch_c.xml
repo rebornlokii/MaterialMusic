@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="cd_confirm_add_songs">添加选中歌曲</string>
-
-    <string name="cd_create_new_playlist">新建歌单</string>
-
-    <string name="cd_import_m3u_playlist">导入 M3U 歌单</string>
-
-    <string name="cd_locate_current_song">定位当前播放歌曲</string>
-
     <string name="cd_no_songs_in_library">未找到歌曲</string>
 
     <string name="cd_sort_options">排序选项</string>

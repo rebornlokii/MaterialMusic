@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="cd_confirm_add_songs">Pridať vybrané skladby</string>
-
-    <string name="cd_create_new_playlist">Vytvoriť nový zoznam skladieb</string>
-
-    <string name="cd_import_m3u_playlist">Importovať zoznam skladieb M3U</string>
-
-    <string name="cd_locate_current_song">Nájsť aktuálnu skladbu</string>
-
     <string name="cd_no_songs_in_library">Nenašli sa žiadne skladby</string>
 
     <string name="cd_sort_options">Možnosti zoradenia</string>

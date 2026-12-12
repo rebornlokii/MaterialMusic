@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="presentation_batch_f_cd_close">Kapat</string>
-
-    <string name="presentation_batch_f_percent">%1$d%%</string>
-
-    <string name="presentation_batch_f_status_bullet_step">%1$s • %2$s</string>
-</resources>

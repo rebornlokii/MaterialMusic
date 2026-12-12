@@ -1,13 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="cd_confirm_add_songs">Add selected songs</string>
-
-    <string name="cd_create_new_playlist">Create new playlist</string>
-
-    <string name="cd_import_m3u_playlist">Import M3U playlist</string>
-
-    <string name="cd_locate_current_song">Locate current song</string>
-
     <string name="cd_no_songs_in_library">No songs found</string>
 
     <string name="cd_sort_options">Sort options</string>

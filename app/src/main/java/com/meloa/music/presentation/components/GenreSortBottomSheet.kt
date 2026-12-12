@@ -187,7 +187,7 @@ fun SortOptionCard(
             if (isSelected) {
                 Icon(
                     imageVector = Icons.Rounded.Check,
-                    contentDescription = stringResource(R.string.presentation_batch_g_cd_selected),
+                    contentDescription = stringResource(R.string.cd_selected),
                     tint = contentColor
                 )
             }

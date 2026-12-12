@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d 个文件无法读取</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">音乐播放器</string>
-
-    <string name="presentation_batch_g_cd_selected">已选择</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">关闭</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">完成</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">回到根目录</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">返回上一级</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">刷新</string>
-
-    <string name="presentation_batch_g_file_explorer_done">完成</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">此处没有子文件夹</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">默认全部文件夹纳入扫描。排除文件夹即可跳过该目录；也可打开已排除目录，将内部子文件夹重新加入扫描。</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">正在收集所有音乐文件夹…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">所有子文件夹</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">文件夹</string>
 </resources>

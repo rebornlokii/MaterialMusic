@@ -75,4 +75,6 @@
     <string name="selection_overflow_count">+%1$d</string>
 
     <string name="selection_play">Play</string>
+
+    <string name="selection_select_between">Select all between selected tracks</string>
 </resources>

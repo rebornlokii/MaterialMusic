@@ -129,30 +129,4 @@
     <string name="device_capabilities_storage_unavailable_count">%1$d dosya okunamaz durumda</string>
 
     <string name="device_capabilities_unknown_short">--</string>
-
-    <string name="presentation_batch_g_app_tagline">Müzik Çalar</string>
-
-    <string name="presentation_batch_g_cd_selected">Seçildi</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_close">Kapat</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_done">Bitti</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_go_root">Kök dizine git</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_navigate_up">Yukarı git</string>
-
-    <string name="presentation_batch_g_file_explorer_cd_refresh">Yenile</string>
-
-    <string name="presentation_batch_g_file_explorer_done">Bitti</string>
-
-    <string name="presentation_batch_g_file_explorer_empty_folders">Burada alt klasör yok</string>
-
-    <string name="presentation_batch_g_file_explorer_hint">Varsayılan olarak her şey dahildir. Bir klasörü atlamak için hariç tutun ya da hariç tutulan bir klasörü açıp alt klasörünü geçersiz kılma olarak dahil edin.</string>
-
-    <string name="presentation_batch_g_file_explorer_loading_all_subfolders">Tüm müzik klasörleri toplanıyor…</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_all_subfolders">Tüm alt klasörler</string>
-
-    <string name="presentation_batch_g_file_explorer_mode_folders">Klasörler</string>
 </resources>

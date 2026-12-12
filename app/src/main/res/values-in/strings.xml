@@ -28,6 +28,10 @@
 
     <string name="action_undo">Urungkan</string>
 
+    <string name="action_update">Perbarui</string>
+
+    <string name="add">Tambah</string>
+
     <string name="all_files_access_description">Untuk mengedit metadata lagu (file .mp3), Meloa memerlukan akses khusus ke semua file. Ini memungkinkan kami mengubah tag trek secara langsung. Harap berikan izin ini di layar berikutnya untuk mengaktifkan pengeditan metadata.</string>
 
     <string name="all_files_access_title">Izin Khusus Diperlukan</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Aplikasi ini sekarang bernama Meloa. Selamat mendengarkan!</string>
 
     <string name="app_name_change_title">Perubahan Nama Aplikasi</string>
+
+    <string name="app_tagline">Pemutar Musik</string>
 
     <string name="cancel">Batal</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Tutup</string>
 
+    <string name="cd_confirm_add_songs">Tambahkan lagu terpilih</string>
+
     <string name="cd_cover_art">Sampul album</string>
 
     <string name="cd_cover_art_preview">Preview sampul album baru</string>
+
+    <string name="cd_create_new_playlist">Buat playlist baru</string>
 
     <string name="cd_current_song_cover_art">Sampul album lagu saat ini</string>
 
     <string name="cd_drag_handle">Drag handle</string>
 
     <string name="cd_favorite">Favorit</string>
+
+    <string name="cd_import_m3u_playlist">Impor playlist M3U</string>
+
+    <string name="cd_locate_current_song">Temukan lagu saat ini</string>
 
     <string name="cd_options">Opsi</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Reset</string>
 
+    <string name="cd_selected">Terpilih</string>
+
     <string name="cd_show_controls">Tampilkan kontrol</string>
 
     <string name="cd_shuffle_play">Putar Acak</string>
+
+    <string name="cd_shuffle_play_artist">Putar acak artis</string>
 
     <string name="cd_song_cover">Sampul lagu</string>
 
     <string name="cd_switch_on">Nyalakan</string>
 
+    <string name="clear">Bersihkan</string>
+
     <string name="confirm">Konfirmasi</string>
 
+    <string name="create_playlist_cd_close">Tutup</string>
+
     <string name="delete_action">Hapus</string>
+
+    <string name="deselect_all">Batalkan pilihan semua</string>
 
     <string name="dialog_cannot_undo">Tindakan ini tidak dapat dibatalkan.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Impor</string>
 
+    <string name="more_options">Opsi Lainnya</string>
+
     <string name="no_internet_dialog_message">Konten ini memerlukan koneksi internet. Silakan periksa pengaturan jaringan Anda dan coba lagi.</string>
 
     <string name="no_internet_dialog_title">Tidak ada koneksi internet</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">OK</string>
 
+    <string name="open_settings_cd">Pengaturan</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Urutkan ulang</string>
+
     <string name="search">Cari</string>
 
+    <string name="select_all">Pilih Semua</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Pustaka</string>
+
+    <string name="view_grid">Grid</string>
+
+    <string name="view_list">List</string>
 
     <string name="working_ellipsis">Bekerja…</string>
 </resources>

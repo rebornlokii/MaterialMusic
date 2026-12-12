@@ -30,6 +30,28 @@
 
     <string name="delimiter_toast_reset">Trennzeichen auf Standard zurückgesetzt</string>
 
+    <string name="file_explorer_cd_close">Schließen</string>
+
+    <string name="file_explorer_cd_done">Fertig</string>
+
+    <string name="file_explorer_cd_go_root">Zum Stammverzeichnis gehen</string>
+
+    <string name="file_explorer_cd_navigate_up">Nach oben navigieren</string>
+
+    <string name="file_explorer_cd_refresh">Aktualisieren</string>
+
+    <string name="file_explorer_done">Fertig</string>
+
+    <string name="file_explorer_empty_folders">Keine Unterordner vorhanden</string>
+
+    <string name="file_explorer_hint">Standardmäßig sind alle Ordner erlaubt. Ordner antippen, um sie vom Scan auszuschließen.</string>
+
+    <string name="file_explorer_loading_all_subfolders">Alle Musikordner werden gesammelt…</string>
+
+    <string name="file_explorer_mode_all_subfolders">Alle Unterordner</string>
+
+    <string name="file_explorer_mode_folders">Ordner</string>
+
     <string name="folder_state_excluded">Ausgeschlossen</string>
 
     <string name="folder_state_included">Eingeschlossen</string>

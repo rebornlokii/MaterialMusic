@@ -28,6 +28,10 @@
 
     <string name="action_undo">Annuler</string>
 
+    <string name="action_update">Mettre à jour</string>
+
+    <string name="add">Ajouter</string>
+
     <string name="all_files_access_description">Pour modifier les métadonnées des chansons (fichiers .mp3), Meloa a besoin d\'un accès spécial à tous les fichiers. Cela nous permet de modifier directement les balises des pistes. Veuillez accorder cette autorisation sur l\'écran suivant pour activer la modification des métadonnées.</string>
 
     <string name="all_files_access_title">Autorisation spéciale requise</string>
@@ -35,6 +39,8 @@
     <string name="app_name_change_message">Cette application s\'appelle désormais Meloa. Bonne écoute !</string>
 
     <string name="app_name_change_title">Changement de nom de l\'application</string>
+
+    <string name="app_tagline">Lecteur de musique</string>
 
     <string name="cancel">Annuler</string>
 
@@ -46,15 +52,23 @@
 
     <string name="cd_close">Fermer</string>
 
+    <string name="cd_confirm_add_songs">Ajouter les titres sélectionnés</string>
+
     <string name="cd_cover_art">Pochette</string>
 
     <string name="cd_cover_art_preview">Aperçu de la nouvelle pochette</string>
+
+    <string name="cd_create_new_playlist">Créer une nouvelle playlist</string>
 
     <string name="cd_current_song_cover_art">Pochette actuelle de la chanson</string>
 
     <string name="cd_drag_handle">Poignée de glissement</string>
 
     <string name="cd_favorite">Favori</string>
+
+    <string name="cd_import_m3u_playlist">Importer une playlist M3U</string>
+
+    <string name="cd_locate_current_song">Localiser le titre en cours</string>
 
     <string name="cd_options">Options</string>
 
@@ -72,17 +86,27 @@
 
     <string name="cd_reset">Réinitialiser</string>
 
+    <string name="cd_selected">Sélectionné</string>
+
     <string name="cd_show_controls">Afficher les commandes</string>
 
     <string name="cd_shuffle_play">Lecture aléatoire</string>
+
+    <string name="cd_shuffle_play_artist">Lecture aléatoire de l\'artiste</string>
 
     <string name="cd_song_cover">Pochette de la chanson</string>
 
     <string name="cd_switch_on">Allumer</string>
 
+    <string name="clear">Effacer</string>
+
     <string name="confirm">Confirmer</string>
 
+    <string name="create_playlist_cd_close">Fermer</string>
+
     <string name="delete_action">Supprimer</string>
+
+    <string name="deselect_all">Tout désélectionner</string>
 
     <string name="dialog_cannot_undo">Cette action ne peut pas être annulée.</string>
 
@@ -100,6 +124,8 @@
 
     <string name="import_file">Importer</string>
 
+    <string name="more_options">Plus d\'options</string>
+
     <string name="no_internet_dialog_message">Ce contenu nécessite une connexion Internet. Veuillez vérifier vos paramètres réseau et réessayer.</string>
 
     <string name="no_internet_dialog_title">Pas de connexion Internet</string>
@@ -110,9 +136,23 @@
 
     <string name="ok">OK</string>
 
+    <string name="open_settings_cd">Paramètres</string>
+
+    <string name="percent">%1$d%%</string>
+
+    <string name="reorder">Réorganiser</string>
+
     <string name="search">Rechercher</string>
 
+    <string name="select_all">Tout sélectionner</string>
+
+    <string name="status_bullet_step">%1$s • %2$s</string>
+
     <string name="tab_library">Bibliothèque</string>
+
+    <string name="view_grid">Grille</string>
+
+    <string name="view_list">Liste</string>
 
     <string name="working_ellipsis">Travail en cours…</string>
 </resources>
