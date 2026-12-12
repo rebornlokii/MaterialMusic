@@ -24,20 +24,20 @@
 -dontwarn com.jsyn.**
 -dontwarn com.softsynth.**
 
--keepclassmembers class com.material.music.data.model.** { *; }
+-keepclassmembers class com.meloa.music.data.model.** { *; }
 
 -keep class com.google.gson.reflect.TypeToken { *; }
 -keep class * extends com.google.gson.reflect.TypeToken
 
--keep class com.material.music.data.preferences.PreferenceBackupEntry { *; }
--keep class com.material.music.data.backup.model.** { *; }
--keep class com.material.music.data.backup.module.** { *; }
--keep class com.material.music.data.database.FavoritesEntity { *; }
--keep class com.material.music.data.database.SongEngagementEntity { *; }
--keep class com.material.music.data.database.LyricsEntity { *; }
--keep class com.material.music.data.database.SearchHistoryEntity { *; }
--keep class com.material.music.data.database.TransitionRuleEntity { *; }
--keep class com.material.music.data.database.AudioBookmarkEntity { *; }
+-keep class com.meloa.music.data.preferences.PreferenceBackupEntry { *; }
+-keep class com.meloa.music.data.backup.model.** { *; }
+-keep class com.meloa.music.data.backup.module.** { *; }
+-keep class com.meloa.music.data.database.FavoritesEntity { *; }
+-keep class com.meloa.music.data.database.SongEngagementEntity { *; }
+-keep class com.meloa.music.data.database.LyricsEntity { *; }
+-keep class com.meloa.music.data.database.SearchHistoryEntity { *; }
+-keep class com.meloa.music.data.database.TransitionRuleEntity { *; }
+-keep class com.meloa.music.data.database.AudioBookmarkEntity { *; }
 
 -keep class io.ktor.server.engine.** { *; }
 -keep class io.ktor.server.cio.** { *; }

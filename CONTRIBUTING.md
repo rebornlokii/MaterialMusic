@@ -1,6 +1,6 @@
-# Contributing to MaterialMusic
+# Contributing to Meloa Music
 
-Thanks for your interest in improving MaterialMusic! This guide covers the
+Thanks for your interest in improving Meloa Music! This guide covers the
 conventions that aren't obvious from the code alone. For a deeper architectural
 overview, see [CLAUDE.md](CLAUDE.md) (written for AI assistants but accurate for
 humans too).
@@ -8,11 +8,11 @@ humans too).
 ## Getting started
 
 ```sh
-git clone https://github.com/rebornlokii/MaterialMusic.git
-cd MaterialMusic
+git clone https://github.com/rebornlokii/Meloa.git
+cd Meloa
 
 # Universal debug APK for local installation
-JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleDebug -Ppixelplayer.enableAbiSplits=false
+JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleDebug -Pmeloa.enableAbiSplits=false
 ```
 
 Requirements: **JDK 21**, Android **compile/target SDK 37**, min SDK 30 (Android 11+).
@@ -32,7 +32,7 @@ Run a single test class/method:
 
 ```sh
 JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:testDebugUnitTest \
-  --tests "com.material.music.SomeTestClass.someMethod"
+  --tests "com.meloa.music.SomeTestClass.someMethod"
 ```
 
 > Unit tests use **JUnit Jupiter** (`useJUnitPlatform()`), not JUnit 4 — use

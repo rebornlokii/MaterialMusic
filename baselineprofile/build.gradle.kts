@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.material.music.baselineprofile"
+    namespace = "com.meloa.music.baselineprofile"
     compileSdk = 37
 
     compileOptions {
