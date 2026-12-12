@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Connecter ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Jeton utilisateur</string>
+
+    <string name="accounts_unable_open_screen">Impossible d\'ouvrir cet écran pour le moment.</string>
 </resources>

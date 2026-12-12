@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">ListenBrainz\'e Bağlan</string>
 
     <string name="accounts_listenbrainz_token_hint">Kullanıcı jetonu</string>
+
+    <string name="accounts_unable_open_screen">Bu ekran şu anda açılamıyor.</string>
 </resources>

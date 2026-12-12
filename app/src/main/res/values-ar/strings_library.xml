@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">غلاف %1$s</string>
+
+    <string name="album_detail_meta_line">%1$s · %2$s</string>
+
     <string name="album_id_not_found">لم يتم العثور على معرف الألبوم</string>
 
     <string name="album_not_found">لم يتم العثور على الألبوم</string>
 
     <string name="artist_id_not_found">لم يتم العثور على معرف الفنان</string>
+
+    <string name="cd_artist_format">الفنان: %1$s</string>
+
+    <string name="cd_generic_artist">فنان عام</string>
+
+    <string name="cd_play_album">تشغيل الألبوم</string>
+
+    <string name="cd_play_artist">تشغيل الفنان</string>
+
+    <string name="cd_play_playlist">تشغيل قائمة التشغيل</string>
+
+    <string name="cd_shuffle_play_album">تشغيل الألبوم عشوائياً</string>
+
+    <string name="cd_toggle_grid_list">تبديل عرض الشبكة/القائمة</string>
 
     <string name="could_not_find_artist">تعذر العثور على الفنان</string>
 
@@ -18,6 +36,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">سيتم حذف هذه الأغاني نهائياً من جهازك ولا يمكن استعادتها.</string>
+
+    <string name="detail_hero_add_to_playlist">إضافة إلى قائمة التشغيل</string>
+
+    <string name="detail_hero_add_to_queue">إضافة إلى قائمة الانتظار</string>
+
+    <string name="detail_hero_album_count_many">%1$d ألبومات</string>
+
+    <string name="detail_hero_album_count_one">ألبوم واحد</string>
+
+    <string name="detail_hero_duration_hours">%1$d س %2$d د</string>
+
+    <string name="detail_hero_duration_minutes">%1$d د</string>
+
+    <string name="detail_hero_more_actions">المزيد من الإجراءات</string>
+
+    <string name="detail_hero_pause">إيقاف مؤقت</string>
+
+    <string name="detail_hero_play">تشغيل</string>
+
+    <string name="detail_hero_play_next">التشغيل تالياً</string>
+
+    <string name="detail_hero_resume">استئناف</string>
+
+    <string name="detail_hero_shuffle">تشغيل عشوائي</string>
+
+    <string name="dialog_delete_song_message">\"%1$s\" بواسطة %2$s\n\nسيتم حذف هذه الأغنية نهائياً من جهازك ولا يمكن استعادتها.</string>
+
+    <string name="dialog_delete_song_title">حذف الأغنية؟</string>
 
     <string name="disc_number_header">القرص %d</string>
 

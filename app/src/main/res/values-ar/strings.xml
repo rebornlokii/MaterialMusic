@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">مفعل</string>
 
+    <string name="action_copy">نسخ</string>
+
+    <string name="action_reset">إعادة تعيين</string>
+
+    <string name="action_share">مشاركة</string>
+
     <string name="all_files_access_description">لتعديل البيانات الوصفية للأغاني (ملفات .mp3)، يحتاج Meloa إلى إذن خاص للوصول إلى جميع الملفات. يتيح لنا ذلك تعديل وسوم المسارات مباشرةً. يرجى منح هذا الإذن في الشاشة التالية لتمكين تعديل البيانات الوصفية.</string>
 
     <string name="all_files_access_title">مطلوب إذن خاص</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">تغيير اسم التطبيق</string>
 
     <string name="cancel">إلغاء</string>
+
+    <string name="cd_album_art_for_title">غلاف ألبوم لـ %1$s</string>
+
+    <string name="cd_close">إغلاق</string>
+
+    <string name="cd_options">خيارات</string>
+
+    <string name="cd_remove">إزالة</string>
+
+    <string name="cd_shuffle_play">تشغيل عشوائي</string>
+
+    <string name="cd_song_cover">غلاف الأغنية</string>
 
     <string name="cd_switch_on">تشغيل المفتاح</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">لا تظهره مرة أخرى</string>
 
+    <string name="easter_egg_thank_you">شكراً لاستخدامك Meloa!</string>
+
     <string name="error">خطأ</string>
 
     <string name="error_unknown">خطأ غير معروف</string>
@@ -37,6 +57,8 @@
     <string name="ok">موافق</string>
 
     <string name="search">بحث</string>
+
+    <string name="tab_library">المكتبة</string>
 
     <string name="working_ellipsis">جاري العمل…</string>
 </resources>

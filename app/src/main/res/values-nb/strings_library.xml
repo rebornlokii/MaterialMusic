@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">Cover for %1$s</string>
+
+    <string name="album_detail_meta_line">%1$s · %2$s</string>
+
     <string name="album_id_not_found">Album-ID ikke funnet</string>
 
     <string name="album_not_found">Album ikke funnet</string>
 
     <string name="artist_id_not_found">Artist-ID ikke funnet</string>
+
+    <string name="cd_artist_format">Artist: %1$s</string>
+
+    <string name="cd_generic_artist">Artist</string>
+
+    <string name="cd_play_album">Spill album</string>
+
+    <string name="cd_play_artist">Spill artist</string>
+
+    <string name="cd_play_playlist">Spill spilleliste</string>
+
+    <string name="cd_shuffle_play_album">Bland album</string>
+
+    <string name="cd_toggle_grid_list">Bytt mellom rutenett og liste</string>
 
     <string name="could_not_find_artist">Kunne ikke finne artisten</string>
 
@@ -14,6 +32,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">Disse sangene vil bli permanent slettet fra enheten din og kan ikke gjenopprettes.</string>
+
+    <string name="detail_hero_add_to_playlist">Legg til i spilleliste</string>
+
+    <string name="detail_hero_add_to_queue">Legg til i kø</string>
+
+    <string name="detail_hero_album_count_many">%1$d album</string>
+
+    <string name="detail_hero_album_count_one">1 album</string>
+
+    <string name="detail_hero_duration_hours">%1$d t %2$d min</string>
+
+    <string name="detail_hero_duration_minutes">%1$d min</string>
+
+    <string name="detail_hero_more_actions">Flere handlinger</string>
+
+    <string name="detail_hero_pause">Pause</string>
+
+    <string name="detail_hero_play">Spill av</string>
+
+    <string name="detail_hero_play_next">Spill neste</string>
+
+    <string name="detail_hero_resume">Fortsett</string>
+
+    <string name="detail_hero_shuffle">Bland</string>
+
+    <string name="dialog_delete_song_message">\"%1$s\" av %2$s\n\nDenne sangen vil bli permanent slettet fra enheten din og kan ikke gjenopprettes.</string>
+
+    <string name="dialog_delete_song_title">Slett sang?</string>
 
     <string name="disc_number_header">Disk %d</string>
 

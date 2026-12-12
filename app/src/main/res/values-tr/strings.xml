@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">Açık</string>
 
+    <string name="action_copy">Kopyala</string>
+
+    <string name="action_reset">Sıfırla</string>
+
+    <string name="action_share">Paylaş</string>
+
     <string name="all_files_access_description">Şarkı meta verilerini (.mp3 dosyaları) düzenlemek için Meloa\'in tüm dosyalara özel erişime ihtiyacı vardır. Bu, parça etiketlerini doğrudan değiştirmemizi sağlar. Meta veri düzenlemeyi etkinleştirmek için lütfen sonraki ekranda bu izni verin.</string>
 
     <string name="all_files_access_title">Özel İzin Gerekiyor</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">Uygulama Adı Değişikliği</string>
 
     <string name="cancel">İptal</string>
+
+    <string name="cd_album_art_for_title">%1$s için albüm kapağı</string>
+
+    <string name="cd_close">Kapat</string>
+
+    <string name="cd_options">Seçenekler</string>
+
+    <string name="cd_remove">Kaldır</string>
+
+    <string name="cd_shuffle_play">Karışık Oynat</string>
+
+    <string name="cd_song_cover">Şarkı kapağı</string>
 
     <string name="cd_switch_on">Aç</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">Bir daha gösterme</string>
 
+    <string name="easter_egg_thank_you">Meloa\'i kullandığınız için teşekkürler!</string>
+
     <string name="error">Hata</string>
 
     <string name="error_unknown">Bilinmeyen hata</string>
@@ -37,6 +57,8 @@
     <string name="ok">Tamam</string>
 
     <string name="search">Ara</string>
+
+    <string name="tab_library">Kitaplık</string>
 
     <string name="working_ellipsis">Çalışıyor…</string>
 </resources>

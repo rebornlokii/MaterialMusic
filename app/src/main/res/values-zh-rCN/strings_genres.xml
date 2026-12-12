@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">流派配图</string>
+
+    <string name="genre_quick_fill">快速填充流派</string>
+
     <string name="lib_empty_genres_subtitle">歌曲标签中的流派会显示在这里。</string>
 
     <string name="lib_empty_genres_title">未找到流派</string>
 
     <string name="library_tab_genres">流派</string>
+
+    <string name="nav_error_genre_id_missing">错误：缺少流派ID</string>
 </resources>

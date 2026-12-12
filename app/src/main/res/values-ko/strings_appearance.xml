@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">앨범 팔레트 재생성 중…</string>
 
+    <string name="navigation_rail_collapse">탐색 접기</string>
+
+    <string name="navigation_rail_expand">탐색 펼치기</string>
+
     <string name="palette_force_regenerate_subtitle">곡을 선택하여 캐시된 테마 데이터를 지우고 앨범 아트에서 모든 팔레트 스타일을 재생성합니다.</string>
 
     <string name="palette_force_regenerate_title">앨범 팔레트 강제 재생성</string>

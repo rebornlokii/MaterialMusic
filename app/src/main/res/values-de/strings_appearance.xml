@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Album-Paletten werden neu generiert…</string>
 
+    <string name="navigation_rail_collapse">Navigation einklappen</string>
+
+    <string name="navigation_rail_expand">Navigation ausklappen</string>
+
     <string name="palette_force_regenerate_subtitle">Wähle einen Song aus, um gecachte Theme-Daten zu löschen und alle Palettenstile aus dem Album-Cover neu zu generieren.</string>
 
     <string name="palette_force_regenerate_title">Album-Palette neu generieren erzwingen</string>

@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Koble til ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Brukertoken</string>
+
+    <string name="accounts_unable_open_screen">Kan ikke åpne denne skjermen akkurat nå.</string>
 </resources>

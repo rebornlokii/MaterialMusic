@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Обновить</string>
+
+    <string name="home_empty_placeholder_subtitle">Ваш микс появится здесь, когда Meloa найдёт треки или синхронизирует источник.</string>
+
+    <string name="home_empty_placeholder_title">Пока нет данных для отображения</string>
+
     <string name="home_recently_added_play_cd">Воспроизвести недавно добавленные треки</string>
 
     <string name="home_recently_added_title">Недавно добавленные</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Ваш микс</string>
 
     <string name="home_your_mix_subtitle">Микс дня для вас</string>
+
+    <string name="home_your_mix_title">Ваш\nмикс</string>
 </resources>

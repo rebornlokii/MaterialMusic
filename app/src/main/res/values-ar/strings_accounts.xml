@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">الاتصال بـ ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">الرمز المميز للمستخدم</string>
+
+    <string name="accounts_unable_open_screen">تعذر فتح هذه الشاشة في الوقت الحالي.</string>
 </resources>

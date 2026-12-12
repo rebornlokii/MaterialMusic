@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">اختر فناناً</string>
 
+    <string name="audio_bookmarks_actions">إجراءات الإشارة المرجعية</string>
+
+    <string name="audio_bookmarks_back_to_top">العودة إلى الأعلى</string>
+
+    <string name="audio_bookmarks_cd_add">حفظ إشارة مرجعية</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">حذف المحدد</string>
+
+    <string name="audio_bookmarks_cd_open">الإشارات المرجعية الصوتية</string>
+
+    <string name="audio_bookmarks_cd_selected">محدد</string>
+
+    <string name="audio_bookmarks_clear_filter">مسح عامل التصفية</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="zero">سيتم حذف %1$d لحظة محفوظة نهائياً. لا يمكن التراجع عن ذلك.</item>
         <item quantity="one">سيتم حذف %1$d لحظة محفوظة نهائياً. لا يمكن التراجع عن ذلك.</item>
@@ -28,6 +42,8 @@
         <item quantity="other">هل تريد حذف %1$d مجلد؟</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">سيتم حذف اللحظات المحفوظة المحددة نهائياً. لا يمكن التراجع عن ذلك.</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="zero">هل تريد حذف %1$d لحظة؟</item>
         <item quantity="one">هل تريد حذف %1$d لحظة؟</item>
@@ -36,6 +52,12 @@
         <item quantity="many">هل تريد حذف %1$d لحظة؟</item>
         <item quantity="other">هل تريد حذف %1$d لحظة؟</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">اسم الإشارة المرجعية</string>
+
+    <string name="audio_bookmarks_selected_count">تم تحديد %1$d</string>
+
+    <string name="audio_bookmarks_title">الإشارات المرجعية</string>
 
     <string name="batch_edit_cover_art_heading">تعديل غلاف المجموعة</string>
 

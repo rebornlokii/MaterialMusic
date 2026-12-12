@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Hình minh họa thể loại</string>
+
+    <string name="genre_quick_fill">Điền nhanh thể loại</string>
+
     <string name="lib_empty_genres_subtitle">Thể loại từ thẻ của các bài hát sẽ xuất hiện ở đây.</string>
 
     <string name="lib_empty_genres_title">Không tìm thấy thể loại nào</string>
 
     <string name="library_tab_genres">Thể loại</string>
+
+    <string name="nav_error_genre_id_missing">Thiếu mã thể loại</string>
 </resources>

@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Connect ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">User token</string>
+
+    <string name="accounts_unable_open_screen">Unable to open this screen right now.</string>
 </resources>

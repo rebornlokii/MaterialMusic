@@ -41,4 +41,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Připojit ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Uživatelský token</string>
+
+    <string name="accounts_unable_open_screen">Tuto obrazovku teď nelze otevřít.</string>
 </resources>

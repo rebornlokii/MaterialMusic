@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Albüm paletleri yeniden oluşturuluyor…</string>
 
+    <string name="navigation_rail_collapse">Gezinmeyi daralt</string>
+
+    <string name="navigation_rail_expand">Gezinmeyi genişlet</string>
+
     <string name="palette_force_regenerate_subtitle">Önbelleğe alınmış tema verilerini temizlemek ve albüm kapağından tüm palet stillerini yeniden oluşturmak için bir şarkı seçin.</string>
 
     <string name="palette_force_regenerate_title">Albüm Paletini Yeniden Oluşturmaya Zorla</string>

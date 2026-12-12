@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Regenerando paletas de álbum…</string>
 
+    <string name="navigation_rail_collapse">Contraer navegación</string>
+
+    <string name="navigation_rail_expand">Expandir navegación</string>
+
     <string name="palette_force_regenerate_subtitle">Selecciona una canción para borrar los datos del tema en caché y regenerar todos los estilos de paleta a partir de la carátula del álbum.</string>
 
     <string name="palette_force_regenerate_title">Forzar regeneración de paleta de álbum</string>

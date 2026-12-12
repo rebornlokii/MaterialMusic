@@ -162,4 +162,6 @@
     <string name="dj_mix_volume_smooth_crossfade">Smooth crossfade</string>
 
     <string name="dj_mix_waveform_unavailable">Can\'t display waveform</string>
+
+    <string name="mashup_cd_play_pause">Play/Pause</string>
 </resources>

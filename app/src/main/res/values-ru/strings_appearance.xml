@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Пересоздание палитр альбомов…</string>
 
+    <string name="navigation_rail_collapse">Свернуть навигацию</string>
+
+    <string name="navigation_rail_expand">Развернуть навигацию</string>
+
     <string name="palette_force_regenerate_subtitle">Выберите трек, чтобы очистить сохранённые данные темы и заново создать все стили палитры из обложки альбома.</string>
 
     <string name="palette_force_regenerate_title">Обновить палитру альбома</string>

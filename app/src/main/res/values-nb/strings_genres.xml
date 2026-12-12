@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Sjangerillustrasjon</string>
+
+    <string name="genre_quick_fill">Hurtigutfylling av sjanger</string>
+
     <string name="lib_empty_genres_subtitle">Sjangere fra taggene på sangene dine vises her.</string>
 
     <string name="lib_empty_genres_title">Ingen sjangere funnet</string>
 
     <string name="library_tab_genres">Sjangere</string>
+
+    <string name="nav_error_genre_id_missing">Feil: Sjanger-ID mangler</string>
 </resources>

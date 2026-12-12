@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">On</string>
 
+    <string name="action_copy">Copy</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="action_share">Share</string>
+
     <string name="all_files_access_description">To edit song metadata (.mp3 files), Meloa Music needs special access to all files. This allows us to modify track tags directly. Please grant this permission on the next screen to enable metadata editing.</string>
 
     <string name="all_files_access_title">Special Permission Required</string>
@@ -15,6 +21,18 @@
     <string name="app_name_change_title">App Name Change</string>
 
     <string name="cancel">Cancel</string>
+
+    <string name="cd_album_art_for_title">Album art for %1$s</string>
+
+    <string name="cd_close">Close</string>
+
+    <string name="cd_options">Options</string>
+
+    <string name="cd_remove">Remove</string>
+
+    <string name="cd_shuffle_play">Shuffle Play</string>
+
+    <string name="cd_song_cover">Song cover</string>
 
     <string name="cd_switch_on">Switch on</string>
 
@@ -28,6 +46,8 @@
 
     <string name="do_not_show_again">Do not show again</string>
 
+    <string name="easter_egg_thank_you">Thank you for using Meloa!</string>
+
     <string name="error">Error</string>
 
     <string name="error_unknown">Unknown error</string>
@@ -39,6 +59,8 @@
     <string name="ok">OK</string>
 
     <string name="search">Search</string>
+
+    <string name="tab_library">Library</string>
 
     <string name="working_ellipsis">Working…</string>
 </resources>

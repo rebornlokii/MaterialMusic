@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Tür görseli</string>
+
+    <string name="genre_quick_fill">Türü Hızlı Doldur</string>
+
     <string name="lib_empty_genres_subtitle">Şarkılarınızın etiketlerindeki türler burada görünecek.</string>
 
     <string name="lib_empty_genres_title">Tür bulunamadı</string>
 
     <string name="library_tab_genres">Türler</string>
+
+    <string name="nav_error_genre_id_missing">Hata: Tür kimliği (Genre ID) eksik</string>
 </resources>

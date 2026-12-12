@@ -1,10 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">Obal albumu %1$s</string>
+
     <string name="album_id_not_found">Identifikátor albumu sa nenašiel</string>
 
     <string name="album_not_found">Album sa nenašiel</string>
 
     <string name="artist_id_not_found">Identifikátor interpreta sa nenašiel</string>
+
+    <string name="cd_artist_format">Interpret: %1$s</string>
+
+    <string name="cd_generic_artist">Ilustračný obrázok interpreta</string>
+
+    <string name="cd_play_album">Prehrať album</string>
+
+    <string name="cd_play_artist">Prehrať skladby interpreta</string>
+
+    <string name="cd_play_playlist">Prehrať zoznam skladieb</string>
+
+    <string name="cd_shuffle_play_album">Prehrať album náhodne</string>
+
+    <string name="cd_toggle_grid_list">Prepnúť medzi mriežkou a zoznamom</string>
 
     <string name="could_not_find_artist">Interpreta sa nepodarilo nájsť</string>
 
@@ -16,6 +32,30 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">Tieto skladby sa natrvalo odstránia zo zariadenia a nebude možné ich obnoviť.</string>
+
+    <string name="detail_hero_add_to_playlist">Pridať do zoznamu skladieb</string>
+
+    <string name="detail_hero_add_to_queue">Pridať do frontu</string>
+
+    <string name="detail_hero_album_count_many">Počet albumov: %1$d</string>
+
+    <string name="detail_hero_album_count_one">1 album</string>
+
+    <string name="detail_hero_more_actions">Ďalšie možnosti</string>
+
+    <string name="detail_hero_pause">Pozastaviť</string>
+
+    <string name="detail_hero_play">Prehrať</string>
+
+    <string name="detail_hero_play_next">Prehrať ako nasledujúce</string>
+
+    <string name="detail_hero_resume">Pokračovať</string>
+
+    <string name="detail_hero_shuffle">Náhodne</string>
+
+    <string name="dialog_delete_song_message">„%1$s“ od interpreta %2$s\n\nSkladba sa natrvalo odstráni zo zariadenia a nebude ju možné obnoviť.</string>
+
+    <string name="dialog_delete_song_title">Odstrániť skladbu?</string>
 
     <string name="disc_number_header">Disk %d</string>
 

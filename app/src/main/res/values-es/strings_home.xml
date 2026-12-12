@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Actualizar</string>
+
+    <string name="home_empty_placeholder_subtitle">Tu mezcla aparecerá aquí cuando Meloa encuentre canciones o sincronice una fuente.</string>
+
+    <string name="home_empty_placeholder_title">Aun no hay datos para mostrar</string>
+
     <string name="home_recently_added_play_cd">Reproducir canciones añadidas recientemente</string>
 
     <string name="home_recently_added_title">Añadido recientemente</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Tu Mix</string>
 
     <string name="home_your_mix_subtitle">Tu mix de hoy</string>
+
+    <string name="home_your_mix_title">Tu\nMix</string>
 </resources>

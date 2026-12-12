@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">Выберите исполнителя</string>
 
+    <string name="audio_bookmarks_actions">Действия с закладкой</string>
+
+    <string name="audio_bookmarks_back_to_top">Наверх</string>
+
+    <string name="audio_bookmarks_cd_add">Сохранить закладку</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">Удалить выбранные</string>
+
+    <string name="audio_bookmarks_cd_open">Аудиозакладки</string>
+
+    <string name="audio_bookmarks_cd_selected">Выбрано</string>
+
+    <string name="audio_bookmarks_clear_filter">Сбросить фильтр</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="one">%1$d закладка будет удалена безвозвратно. Это действие нельзя отменить.</item>
         <item quantity="few">%1$d закладки будут удалены безвозвратно. Это действие нельзя отменить.</item>
@@ -24,12 +38,20 @@
         <item quantity="other">Удалить %1$d папки?</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">Выбранные закладки будут удалены безвозвратно. Это действие нельзя отменить.</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="one">Удалить %1$d закладку?</item>
         <item quantity="few">Удалить %1$d закладки?</item>
         <item quantity="many">Удалить %1$d закладок?</item>
         <item quantity="other">Удалить %1$d закладки?</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">Название закладки</string>
+
+    <string name="audio_bookmarks_selected_count">Выбрано: %1$d</string>
+
+    <string name="audio_bookmarks_title">Закладки</string>
 
     <string name="batch_edit_cover_art_heading">Массовая смена обложки</string>
 

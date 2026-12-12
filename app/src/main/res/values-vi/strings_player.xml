@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">Chọn nghệ sĩ</string>
 
+    <string name="audio_bookmarks_actions">Tác vụ dấu trang</string>
+
+    <string name="audio_bookmarks_back_to_top">Lên đầu trang</string>
+
+    <string name="audio_bookmarks_cd_add">Thêm dấu trang</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">Xóa các mục đã chọn</string>
+
+    <string name="audio_bookmarks_cd_open">Mở dấu trang âm thanh</string>
+
+    <string name="audio_bookmarks_cd_selected">Đã chọn</string>
+
+    <string name="audio_bookmarks_clear_filter">Xóa bộ lọc</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="other">%1$d khoảnh khắc đã lưu sẽ bị xóa vĩnh viễn. Không thể hoàn tác thao tác này.</item>
     </plurals>
@@ -18,9 +32,17 @@
         <item quantity="other">Xóa %1$d thư mục?</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">Các khoảnh khắc đã chọn sẽ bị xóa vĩnh viễn.</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="other">Xóa %1$d khoảnh khắc?</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">Tên dấu trang</string>
+
+    <string name="audio_bookmarks_selected_count">Đã chọn %1$d</string>
+
+    <string name="audio_bookmarks_title">Dấu trang âm thanh</string>
 
     <string name="batch_edit_cover_art_heading">Ảnh bìa hàng loạt</string>
 

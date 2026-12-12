@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Regenererer album-paletter…</string>
 
+    <string name="navigation_rail_collapse">Skjul navigasjon</string>
+
+    <string name="navigation_rail_expand">Vis navigasjon</string>
+
     <string name="palette_force_regenerate_subtitle">Velg en sang for å tømme cachede temadata og regenerere alle palettstiler fra albumkunsten.</string>
 
     <string name="palette_force_regenerate_title">Tving regenerering av album-palett</string>

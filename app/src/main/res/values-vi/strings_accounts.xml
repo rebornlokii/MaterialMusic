@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Kết nối ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Mã khóa người dùng</string>
+
+    <string name="accounts_unable_open_screen">Không thể mở màn hình tài khoản</string>
 </resources>

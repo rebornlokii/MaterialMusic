@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Ilustración del género</string>
+
+    <string name="genre_quick_fill">Rellenar género rápido</string>
+
     <string name="lib_empty_genres_subtitle">Aquí aparecerán los géneros de las etiquetas de tus canciones.</string>
 
     <string name="lib_empty_genres_title">No se encontraron géneros</string>
 
     <string name="library_tab_genres">Géneros</string>
+
+    <string name="nav_error_genre_id_missing">Error: falta el ID del género</string>
 </resources>

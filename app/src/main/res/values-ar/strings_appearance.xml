@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">جاري إعادة توليد لوحات ألوان الألبومات…</string>
 
+    <string name="navigation_rail_collapse">طي التنقل</string>
+
+    <string name="navigation_rail_expand">توسيع التنقل</string>
+
     <string name="palette_force_regenerate_subtitle">اختر أغنية لمسح بيانات المظهر المخزنة مؤقتاً وإعادة توليد جميع أنماط الألوان من غلاف الألبوم.</string>
 
     <string name="palette_force_regenerate_title">فرض إعادة توليد لوحة ألوان الألبوم</string>

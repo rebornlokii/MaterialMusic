@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Yenile</string>
+
+    <string name="home_empty_placeholder_subtitle">Meloa şarkı bulduğunda veya bir kaynağı senkronize ettiğinde miksiniz burada görünecek.</string>
+
+    <string name="home_empty_placeholder_title">Henüz gösterilecek veri yok</string>
+
     <string name="home_recently_added_play_cd">Son eklenen şarkıları çal</string>
 
     <string name="home_recently_added_title">Son eklenenler</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Size Özel Miks</string>
 
     <string name="home_your_mix_subtitle">Bugün sizin için hazırlanan miks</string>
+
+    <string name="home_your_mix_title">Sizin\nMix</string>
 </resources>

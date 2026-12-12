@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">켜짐</string>
 
+    <string name="action_copy">복사</string>
+
+    <string name="action_reset">초기화</string>
+
+    <string name="action_share">공유</string>
+
     <string name="all_files_access_description">곡 메타데이터(.mp3 파일)를 편집하려면 Meloa에 모든 파일에 대한 특별 접근 권한이 필요합니다. 이 권한이 있어야 트랙 태그를 직접 수정할 수 있습니다. 다음 화면에서 이 권한을 허용하여 메타데이터 편집을 활성화하세요.</string>
 
     <string name="all_files_access_title">특별 권한 필요</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">앱 이름 변경</string>
 
     <string name="cancel">취소</string>
+
+    <string name="cd_album_art_for_title">%1$s의 앨범 아트</string>
+
+    <string name="cd_close">닫기</string>
+
+    <string name="cd_options">옵션</string>
+
+    <string name="cd_remove">제거</string>
+
+    <string name="cd_shuffle_play">셔플 재생</string>
+
+    <string name="cd_song_cover">곡 커버</string>
 
     <string name="cd_switch_on">켜기</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">다시 보지 않기</string>
 
+    <string name="easter_egg_thank_you">Meloa를 이용해 주셔서 감사합니다!</string>
+
     <string name="error">오류</string>
 
     <string name="error_unknown">알 수 없는 오류</string>
@@ -37,6 +57,8 @@
     <string name="ok">확인</string>
 
     <string name="search">검색</string>
+
+    <string name="tab_library">라이브러리</string>
 
     <string name="working_ellipsis">작업 중…</string>
 </resources>

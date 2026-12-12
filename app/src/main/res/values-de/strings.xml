@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">An</string>
 
+    <string name="action_copy">Kopieren</string>
+
+    <string name="action_reset">Zurücksetzen</string>
+
+    <string name="action_share">Teilen</string>
+
     <string name="all_files_access_description">Um Song-Metadaten (.mp3-Dateien) zu bearbeiten, benötigt Meloa einen speziellen Zugriff auf alle Dateien. So können wir die Tags der Titel direkt ändern. Erteile diese Berechtigung auf dem nächsten Bildschirm, um die Metadatenbearbeitung zu aktivieren.</string>
 
     <string name="all_files_access_title">Berechtigung erforderlich</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">Neuer App-Name</string>
 
     <string name="cancel">Abbrechen</string>
+
+    <string name="cd_album_art_for_title">Cover für %1$s</string>
+
+    <string name="cd_close">Schließen</string>
+
+    <string name="cd_options">Optionen</string>
+
+    <string name="cd_remove">Entfernen</string>
+
+    <string name="cd_shuffle_play">Shuffle Play</string>
+
+    <string name="cd_song_cover">Song-Cover</string>
 
     <string name="cd_switch_on">Schalter an</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">Nicht mehr anzeigen</string>
 
+    <string name="easter_egg_thank_you">Danke, dass du Meloa verwendest!</string>
+
     <string name="error">Fehler</string>
 
     <string name="error_unknown">Unbekannter Fehler</string>
@@ -37,6 +57,8 @@
     <string name="ok">OK</string>
 
     <string name="search">Suchen</string>
+
+    <string name="tab_library">Bibliothek</string>
 
     <string name="working_ellipsis">Wird bearbeitet…</string>
 </resources>

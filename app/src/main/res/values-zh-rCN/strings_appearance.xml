@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">正在重建专辑配色…</string>
 
+    <string name="navigation_rail_collapse">收起导航栏</string>
+
+    <string name="navigation_rail_expand">展开导航栏</string>
+
     <string name="palette_force_regenerate_subtitle">选中歌曲，清除缓存并从专辑封面重新生成配色</string>
 
     <string name="palette_force_regenerate_title">强制重建专辑配色</string>

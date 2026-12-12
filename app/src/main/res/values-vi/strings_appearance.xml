@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Đang tạo lại bảng màu…</string>
 
+    <string name="navigation_rail_collapse">Thu gọn thanh điều hướng</string>
+
+    <string name="navigation_rail_expand">Mở rộng thanh điều hướng</string>
+
     <string name="palette_force_regenerate_subtitle">Quét và tính lại màu sắc của ảnh bìa album</string>
 
     <string name="palette_force_regenerate_title">Tạo lại bảng màu ảnh bìa</string>

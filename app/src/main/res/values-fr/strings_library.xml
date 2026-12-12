@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">Couverture de %1$s</string>
+
+    <string name="album_detail_meta_line">%1$s · %2$s</string>
+
     <string name="album_id_not_found">ID d\'album non trouvé</string>
 
     <string name="album_not_found">Album non trouvé</string>
 
     <string name="artist_id_not_found">ID d\'artiste non trouvé</string>
+
+    <string name="cd_artist_format">Artiste : %1$s</string>
+
+    <string name="cd_generic_artist">Artiste générique</string>
+
+    <string name="cd_play_album">Lire l\'album</string>
+
+    <string name="cd_play_artist">Lire l\'artiste</string>
+
+    <string name="cd_play_playlist">Lire la liste de lecture</string>
+
+    <string name="cd_shuffle_play_album">Lire l\'album en aléatoire</string>
+
+    <string name="cd_toggle_grid_list">Basculer entre la vue grille et la vue liste</string>
 
     <string name="could_not_find_artist">Impossible de trouver l\'artiste</string>
 
@@ -14,6 +32,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">Ces chansons seront définitivement supprimées de votre appareil et ne pourront pas être récupérées.</string>
+
+    <string name="detail_hero_add_to_playlist">Ajouter à la playlist</string>
+
+    <string name="detail_hero_add_to_queue">Ajouter à la file d\'attente</string>
+
+    <string name="detail_hero_album_count_many">%1$d albums</string>
+
+    <string name="detail_hero_album_count_one">1 album</string>
+
+    <string name="detail_hero_duration_hours">%1$d h %2$d min</string>
+
+    <string name="detail_hero_duration_minutes">%1$d min</string>
+
+    <string name="detail_hero_more_actions">Plus d\'actions</string>
+
+    <string name="detail_hero_pause">Pause</string>
+
+    <string name="detail_hero_play">Lecture</string>
+
+    <string name="detail_hero_play_next">Lire ensuite</string>
+
+    <string name="detail_hero_resume">Reprendre</string>
+
+    <string name="detail_hero_shuffle">Aléatoire</string>
+
+    <string name="dialog_delete_song_message">« %1$s » par %2$s\n\nCette chanson sera définitivement supprimée de votre appareil et ne pourra pas être récupérée.</string>
+
+    <string name="dialog_delete_song_title">Supprimer la chanson ?</string>
 
     <string name="disc_number_header">Disque %d</string>
 

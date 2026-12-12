@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Obnovujú sa palety albumov…</string>
 
+    <string name="navigation_rail_collapse">Zbaliť navigáciu</string>
+
+    <string name="navigation_rail_expand">Rozbaliť navigáciu</string>
+
     <string name="palette_force_regenerate_subtitle">Vyberte skladbu, ktorej údaje motívu sa majú odstrániť z vyrovnávacej pamäte a všetky štýly paliet znova vytvoriť z obalu albumu.</string>
 
     <string name="palette_force_regenerate_title">Vynútiť obnovu palety albumu</string>

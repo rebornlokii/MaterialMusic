@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Ilustrace žánru</string>
+
+    <string name="genre_quick_fill">Rychle vyplnit žánr</string>
+
     <string name="lib_empty_genres_subtitle">Tady se zobrazí žánry z metadat vašich skladeb.</string>
 
     <string name="lib_empty_genres_title">Žádné žánry nenalezeny</string>
 
     <string name="library_tab_genres">Žánry</string>
+
+    <string name="nav_error_genre_id_missing">Chyba: chybí ID žánru</string>
 </resources>

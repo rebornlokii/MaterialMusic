@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">رسم توضيحي للنوع</string>
+
+    <string name="genre_quick_fill">ملء سريع للنوع</string>
+
     <string name="lib_empty_genres_subtitle">ستظهر هنا الأنواع المأخوذة من وسوم أغانيك.</string>
 
     <string name="lib_empty_genres_title">لم يتم العثور على أنواع</string>
 
     <string name="library_tab_genres">الأنواع</string>
+
+    <string name="nav_error_genre_id_missing">خطأ: معرف النوع (Genre ID) مفقود</string>
 </resources>

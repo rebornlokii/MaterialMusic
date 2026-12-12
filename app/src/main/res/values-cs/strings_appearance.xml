@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Obnovování palet obalů alb…</string>
 
+    <string name="navigation_rail_collapse">Sbalit navigaci</string>
+
+    <string name="navigation_rail_expand">Rozbalit navigaci</string>
+
     <string name="palette_force_regenerate_subtitle">Vyberte skladbu. Data motivu v mezipaměti se vymažou a podle obalu alba se znovu vytvoří všechny styly palet.</string>
 
     <string name="palette_force_regenerate_title">Vynutit obnovu palety alba</string>

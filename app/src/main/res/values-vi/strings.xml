@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">Bật</string>
 
+    <string name="action_copy">Sao chép</string>
+
+    <string name="action_reset">Đặt lại</string>
+
+    <string name="action_share">Chia sẻ</string>
+
     <string name="all_files_access_description">Để chỉnh sửa siêu dữ liệu bài hát (tệp .mp3), Meloa cần quyền truy cập vào tất cả các tệp. Điều này cho phép chỉnh sửa trực tiếp các thẻ bài hát. Vui lòng cấp quyền này ở màn hình tiếp theo để bật tính năng chỉnh sửa siêu dữ liệu.</string>
 
     <string name="all_files_access_title">Cần cấp quyền đặc biệt</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">Tên ứng dụng đã thay đổi</string>
 
     <string name="cancel">Hủy</string>
+
+    <string name="cd_album_art_for_title">Ảnh bìa album của %1$s</string>
+
+    <string name="cd_close">Đóng</string>
+
+    <string name="cd_options">Tùy chọn</string>
+
+    <string name="cd_remove">Xóa</string>
+
+    <string name="cd_shuffle_play">Phát ngẫu nhiên</string>
+
+    <string name="cd_song_cover">Ảnh bìa bài hát</string>
 
     <string name="cd_switch_on">Bật công tắc</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">Không hiển thị lại</string>
 
+    <string name="easter_egg_thank_you">Cảm ơn bạn đã sử dụng Meloa! ❤️</string>
+
     <string name="error">Lỗi</string>
 
     <string name="error_unknown">Lỗi không xác định</string>
@@ -37,6 +57,8 @@
     <string name="ok">OK</string>
 
     <string name="search">Tìm kiếm</string>
+
+    <string name="tab_library">Thư viện</string>
 
     <string name="working_ellipsis">Đang xử lý…</string>
 </resources>

@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Régénération des palettes d\'albums…</string>
 
+    <string name="navigation_rail_collapse">Réduire la navigation</string>
+
+    <string name="navigation_rail_expand">Développer la navigation</string>
+
     <string name="palette_force_regenerate_subtitle">Sélectionnez une chanson pour effacer les données de thème en cache et régénérer tous les styles de palette à partir de la pochette.</string>
 
     <string name="palette_force_regenerate_title">Forcer la régénération de la palette</string>

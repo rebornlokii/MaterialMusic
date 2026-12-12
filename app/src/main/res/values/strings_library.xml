@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">Cover of %1$s</string>
+
+    <string name="album_detail_meta_line">%1$s · %2$s</string>
+
     <string name="album_id_not_found">Album ID not found</string>
 
     <string name="album_not_found">Album not found</string>
 
     <string name="artist_id_not_found">Artist ID not found</string>
+
+    <string name="cd_artist_format">Artist: %1$s</string>
+
+    <string name="cd_generic_artist">Generic artist</string>
+
+    <string name="cd_play_album">Play album</string>
+
+    <string name="cd_play_artist">Play artist</string>
+
+    <string name="cd_play_playlist">Play playlist</string>
+
+    <string name="cd_shuffle_play_album">Shuffle play album</string>
+
+    <string name="cd_toggle_grid_list">Toggle grid/list view</string>
 
     <string name="could_not_find_artist">Could not find the artist</string>
 
@@ -14,6 +32,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">These songs will be permanently deleted from your device and cannot be recovered.</string>
+
+    <string name="detail_hero_add_to_playlist">Add to playlist</string>
+
+    <string name="detail_hero_add_to_queue">Add to queue</string>
+
+    <string name="detail_hero_album_count_many">%1$d Albums</string>
+
+    <string name="detail_hero_album_count_one">1 Album</string>
+
+    <string name="detail_hero_duration_hours">%1$d h %2$d min</string>
+
+    <string name="detail_hero_duration_minutes">%1$d min</string>
+
+    <string name="detail_hero_more_actions">More actions</string>
+
+    <string name="detail_hero_pause">Pause</string>
+
+    <string name="detail_hero_play">Play</string>
+
+    <string name="detail_hero_play_next">Play next</string>
+
+    <string name="detail_hero_resume">Resume</string>
+
+    <string name="detail_hero_shuffle">Shuffle</string>
+
+    <string name="dialog_delete_song_message">\"%1$s\" by %2$s\n\nThis song will be permanently deleted from your device and cannot be recovered.</string>
+
+    <string name="dialog_delete_song_title">Delete song?</string>
 
     <string name="disc_number_header">Disc %d</string>
 

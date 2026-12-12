@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Hubungkan ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Token pengguna</string>
+
+    <string name="accounts_unable_open_screen">Tidak dapat membuka layar ini sekarang.</string>
 </resources>

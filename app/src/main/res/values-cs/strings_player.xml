@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">Vyberte interpreta</string>
 
+    <string name="audio_bookmarks_actions">Akce záložky</string>
+
+    <string name="audio_bookmarks_back_to_top">Zpět nahoru</string>
+
+    <string name="audio_bookmarks_cd_add">Uložit záložku</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">Smazat vybrané</string>
+
+    <string name="audio_bookmarks_cd_open">Záložky přehrávání</string>
+
+    <string name="audio_bookmarks_cd_selected">Vybráno</string>
+
+    <string name="audio_bookmarks_clear_filter">Zrušit filtr</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="one">%1$d záložka bude trvale smazána. Tuto akci nelze vrátit zpět.</item>
         <item quantity="few">%1$d záložky budou trvale smazány. Tuto akci nelze vrátit zpět.</item>
@@ -24,12 +38,20 @@
         <item quantity="other">Smazat %1$d složek?</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">Vybrané uložené pozice budou trvale odstraněny. Tuto akci nelze vrátit zpět.</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="one">Smazat tuto záložku?</item>
         <item quantity="few">Smazat %1$d záložky?</item>
         <item quantity="many">Smazat %1$d záložky?</item>
         <item quantity="other">Smazat %1$d záložek?</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">Název záložky</string>
+
+    <string name="audio_bookmarks_selected_count">Vybráno: %1$d</string>
+
+    <string name="audio_bookmarks_title">Záložky</string>
 
     <string name="batch_edit_cover_art_heading">Hromadná úprava obalu</string>
 

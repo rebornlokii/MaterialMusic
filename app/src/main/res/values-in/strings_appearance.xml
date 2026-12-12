@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Meregenerasi palet album…</string>
 
+    <string name="navigation_rail_collapse">Ciutkan navigasi</string>
+
+    <string name="navigation_rail_expand">Luaskan navigasi</string>
+
     <string name="palette_force_regenerate_subtitle">Pilih lagu untuk membersihkan data tema yang dicache dan meregenerasi semua gaya palet dari sampul album.</string>
 
     <string name="palette_force_regenerate_title">Paksa Regenerasi Palet Album</string>

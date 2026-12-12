@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Refresh</string>
+
+    <string name="home_empty_placeholder_subtitle">Mix Anda akan muncul di sini saat Meloa menemukan lagu atau menyinkronkan sumber.</string>
+
+    <string name="home_empty_placeholder_title">Belum ada data untuk ditampilkan</string>
+
     <string name="home_recently_added_play_cd">Putar lagu yang baru ditambahkan</string>
 
     <string name="home_recently_added_title">Baru ditambahkan</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Mix Anda</string>
 
     <string name="home_your_mix_subtitle">Mix hari ini untuk Anda</string>
+
+    <string name="home_your_mix_title">Your\nMix</string>
 </resources>

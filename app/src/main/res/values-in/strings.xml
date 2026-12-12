@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">Aktif</string>
 
+    <string name="action_copy">Salin</string>
+
+    <string name="action_reset">Reset</string>
+
+    <string name="action_share">Bagikan</string>
+
     <string name="all_files_access_description">Untuk mengedit metadata lagu (file .mp3), Meloa memerlukan akses khusus ke semua file. Ini memungkinkan kami mengubah tag trek secara langsung. Harap berikan izin ini di layar berikutnya untuk mengaktifkan pengeditan metadata.</string>
 
     <string name="all_files_access_title">Izin Khusus Diperlukan</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">Perubahan Nama Aplikasi</string>
 
     <string name="cancel">Batal</string>
+
+    <string name="cd_album_art_for_title">Sampul album untuk %1$s</string>
+
+    <string name="cd_close">Tutup</string>
+
+    <string name="cd_options">Opsi</string>
+
+    <string name="cd_remove">Hapus</string>
+
+    <string name="cd_shuffle_play">Putar Acak</string>
+
+    <string name="cd_song_cover">Sampul lagu</string>
 
     <string name="cd_switch_on">Nyalakan</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">Jangan tampilkan lagi</string>
 
+    <string name="easter_egg_thank_you">Terima kasih telah menggunakan Meloa!</string>
+
     <string name="error">Kesalahan</string>
 
     <string name="error_unknown">Kesalahan tidak dikenal</string>
@@ -37,6 +57,8 @@
     <string name="ok">OK</string>
 
     <string name="search">Cari</string>
+
+    <string name="tab_library">Pustaka</string>
 
     <string name="working_ellipsis">Bekerja…</string>
 </resources>

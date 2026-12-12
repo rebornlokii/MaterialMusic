@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Illustrazione genere</string>
+
+    <string name="genre_quick_fill">Riempimento rapido genere</string>
+
     <string name="lib_empty_genres_subtitle">I generi presi dai tag dei tuoi brani appariranno qui.</string>
 
     <string name="lib_empty_genres_title">Nessun genere trovato</string>
 
     <string name="library_tab_genres">Generi</string>
+
+    <string name="nav_error_genre_id_missing">Errore: ID genere mancante</string>
 </resources>

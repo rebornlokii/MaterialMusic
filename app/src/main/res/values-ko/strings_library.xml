@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">%1$s 커버</string>
+
+    <string name="album_detail_meta_line">%1$s • %2$s</string>
+
     <string name="album_id_not_found">앨범 ID를 찾을 수 없습니다</string>
 
     <string name="album_not_found">앨범을 찾을 수 없습니다</string>
 
     <string name="artist_id_not_found">아티스트 ID를 찾을 수 없습니다</string>
+
+    <string name="cd_artist_format">아티스트: %1$s</string>
+
+    <string name="cd_generic_artist">일반 아티스트</string>
+
+    <string name="cd_play_album">앨범 재생</string>
+
+    <string name="cd_play_artist">아티스트 재생</string>
+
+    <string name="cd_play_playlist">플레이리스트 재생</string>
+
+    <string name="cd_shuffle_play_album">앨범 셔플 재생</string>
+
+    <string name="cd_toggle_grid_list">그리드/목록 보기 전환</string>
 
     <string name="could_not_find_artist">아티스트를 찾을 수 없습니다</string>
 
@@ -13,6 +31,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">이 곡들은 기기에서 영구적으로 삭제되며 복구할 수 없습니다.</string>
+
+    <string name="detail_hero_add_to_playlist">플레이리스트에 추가</string>
+
+    <string name="detail_hero_add_to_queue">대기열에 추가</string>
+
+    <string name="detail_hero_album_count_many">앨범 %1$d개</string>
+
+    <string name="detail_hero_album_count_one">앨범 1개</string>
+
+    <string name="detail_hero_duration_hours">%1$d시간 %2$d분</string>
+
+    <string name="detail_hero_duration_minutes">%1$d분</string>
+
+    <string name="detail_hero_more_actions">추가 작업</string>
+
+    <string name="detail_hero_pause">일시정지</string>
+
+    <string name="detail_hero_play">재생</string>
+
+    <string name="detail_hero_play_next">다음에 재생</string>
+
+    <string name="detail_hero_resume">이어서 재생</string>
+
+    <string name="detail_hero_shuffle">셔플</string>
+
+    <string name="dialog_delete_song_message">아티스트 %2$s의 \"%1$s\"\n\n이 곡은 기기에서 영구적으로 삭제되며 복구할 수 없습니다.</string>
+
+    <string name="dialog_delete_song_title">곡을 삭제하시겠습니까?</string>
 
     <string name="disc_number_header">디스크 %d</string>
 

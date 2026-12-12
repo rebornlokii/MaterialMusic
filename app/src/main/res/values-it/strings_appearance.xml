@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Rigenerazione palette album…</string>
 
+    <string name="navigation_rail_collapse">Comprimi navigazione</string>
+
+    <string name="navigation_rail_expand">Espandi navigazione</string>
+
     <string name="palette_force_regenerate_subtitle">Seleziona un brano per cancellare i dati tema in cache e rigenerare tutti gli stili palette dalla copertina album.</string>
 
     <string name="palette_force_regenerate_title">Forza rigenerazione palette album</string>

@@ -4,6 +4,12 @@
 
     <string name="a11y_toggle_on">Zapnuté</string>
 
+    <string name="action_copy">Kopírovať</string>
+
+    <string name="action_reset">Obnoviť</string>
+
+    <string name="action_share">Zdieľať</string>
+
     <string name="all_files_access_description">Na úpravu metadát skladieb (súborov .mp3) potrebuje Meloa osobitný prístup ku všetkým súborom. Vďaka nemu môže meniť značky priamo v súboroch. Ak chcete povoliť úpravy metadát, udeľte prístup na nasledujúcej obrazovke.</string>
 
     <string name="all_files_access_title">Vyžaduje sa osobitné povolenie</string>
@@ -13,6 +19,18 @@
     <string name="app_name_change_title">Zmena názvu aplikácie</string>
 
     <string name="cancel">Zrušiť</string>
+
+    <string name="cd_album_art_for_title">Obal albumu %1$s</string>
+
+    <string name="cd_close">Zavrieť</string>
+
+    <string name="cd_options">Možnosti</string>
+
+    <string name="cd_remove">Odstrániť</string>
+
+    <string name="cd_shuffle_play">Prehrať náhodne</string>
+
+    <string name="cd_song_cover">Obal skladby</string>
 
     <string name="cd_switch_on">Zapnúť</string>
 
@@ -26,6 +44,8 @@
 
     <string name="do_not_show_again">Viac nezobrazovať</string>
 
+    <string name="easter_egg_thank_you">Ďakujeme, že používate Meloa!</string>
+
     <string name="error">Chyba</string>
 
     <string name="error_unknown">Neznáma chyba</string>
@@ -35,6 +55,8 @@
     <string name="import_file">Importovať</string>
 
     <string name="search">Hľadať</string>
+
+    <string name="tab_library">Knižnica</string>
 
     <string name="working_ellipsis">Spracúva sa…</string>
 </resources>

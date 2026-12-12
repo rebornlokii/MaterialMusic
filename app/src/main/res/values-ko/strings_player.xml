@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">아티스트 선택</string>
 
+    <string name="audio_bookmarks_actions">북마크 작업</string>
+
+    <string name="audio_bookmarks_back_to_top">맨 위로</string>
+
+    <string name="audio_bookmarks_cd_add">북마크 저장</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">선택 항목 삭제</string>
+
+    <string name="audio_bookmarks_cd_open">오디오 북마크</string>
+
+    <string name="audio_bookmarks_cd_selected">선택됨</string>
+
+    <string name="audio_bookmarks_clear_filter">필터 지우기</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="other">저장된 북마크 %1$d개가 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</item>
     </plurals>
@@ -18,9 +32,17 @@
         <item quantity="other">폴더 %1$d개를 삭제하시겠습니까?</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">선택한 북마크가 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="other">북마크 %1$d개를 삭제하시겠습니까?</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">북마크 이름</string>
+
+    <string name="audio_bookmarks_selected_count">%1$d개 선택됨</string>
+
+    <string name="audio_bookmarks_title">북마크</string>
 
     <string name="batch_edit_cover_art_heading">일괄 커버 아트</string>
 

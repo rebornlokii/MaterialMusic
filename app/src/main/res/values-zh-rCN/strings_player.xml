@@ -10,6 +10,20 @@
 
     <string name="artist_picker_title">选择歌手</string>
 
+    <string name="audio_bookmarks_actions">书签操作</string>
+
+    <string name="audio_bookmarks_back_to_top">返回顶部</string>
+
+    <string name="audio_bookmarks_cd_add">保存书签</string>
+
+    <string name="audio_bookmarks_cd_delete_selected">删除所选</string>
+
+    <string name="audio_bookmarks_cd_open">音频书签</string>
+
+    <string name="audio_bookmarks_cd_selected">已选择</string>
+
+    <string name="audio_bookmarks_clear_filter">清除筛选</string>
+
     <plurals name="audio_bookmarks_delete_folders_message">
         <item quantity="other">%1$d 个书签将被永久删除，此操作无法撤销。</item>
     </plurals>
@@ -18,9 +32,17 @@
         <item quantity="other">确定删除 %1$d 个文件夹？</item>
     </plurals>
 
+    <string name="audio_bookmarks_delete_moments_message">所选书签将被永久删除，此操作无法撤销。</string>
+
     <plurals name="audio_bookmarks_delete_moments_title">
         <item quantity="other">确定删除 %1$d 个书签？</item>
     </plurals>
+
+    <string name="audio_bookmarks_name_label">书签名称</string>
+
+    <string name="audio_bookmarks_selected_count">已选择 %1$d 项</string>
+
+    <string name="audio_bookmarks_title">书签</string>
 
     <string name="batch_edit_cover_art_heading">批量专辑封面</string>
 

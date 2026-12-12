@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Oppdater</string>
+
+    <string name="home_empty_placeholder_subtitle">Miksen din vises her når Meloa finner sanger eller synkroniserer en kilde.</string>
+
+    <string name="home_empty_placeholder_title">Ingen data å vise ennå</string>
+
     <string name="home_recently_added_play_cd">Spill av nylig tillagte sanger</string>
 
     <string name="home_recently_added_title">Nylig lagt til</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Din miks</string>
 
     <string name="home_your_mix_subtitle">Dagens miks for deg</string>
+
+    <string name="home_your_mix_title">Din\nMix</string>
 </resources>

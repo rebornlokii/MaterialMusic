@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">ListenBrainz verbinden</string>
 
     <string name="accounts_listenbrainz_token_hint">User-Token</string>
+
+    <string name="accounts_unable_open_screen">Dieser Bildschirm ist gerade nicht verfügbar.</string>
 </resources>

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">Obnovit</string>
+
+    <string name="home_empty_placeholder_subtitle">Váš mix se zobrazí, až Meloa najde skladby nebo synchronizuje některý zdroj.</string>
+
+    <string name="home_empty_placeholder_title">Zatím není co zobrazit</string>
+
     <string name="home_recently_added_play_cd">Přehrát nedávno přidané skladby</string>
 
     <string name="home_recently_added_title">Nedávno přidané</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">Váš mix</string>
 
     <string name="home_your_mix_subtitle">Dnešní mix pro vás</string>
+
+    <string name="home_your_mix_title">Váš\nmix</string>
 </resources>

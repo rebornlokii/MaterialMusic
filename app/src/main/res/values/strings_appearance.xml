@@ -34,6 +34,10 @@
 
     <string name="dialog_regenerating_palettes_title">Regenerating album palettes…</string>
 
+    <string name="navigation_rail_collapse">Collapse navigation</string>
+
+    <string name="navigation_rail_expand">Expand navigation</string>
+
     <string name="palette_force_regenerate_subtitle">Select a song to clear cached theme data and regenerate all palette styles from the album art.</string>
 
     <string name="palette_force_regenerate_title">Force Regenerate Album Palette</string>

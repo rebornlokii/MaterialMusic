@@ -45,4 +45,6 @@
     <string name="accounts_listenbrainz_token_dialog_title">Подключить ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Пользовательский токен</string>
+
+    <string name="accounts_unable_open_screen">Сейчас невозможно открыть этот экран.</string>
 </resources>

@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_genre_illustration">Illustration du genre</string>
+
+    <string name="genre_quick_fill">Remplissage rapide du genre</string>
+
     <string name="lib_empty_genres_subtitle">Les genres issus des tags de vos titres apparaîtront ici.</string>
 
     <string name="lib_empty_genres_title">Aucun genre trouvé</string>
 
     <string name="library_tab_genres">Genres</string>
+
+    <string name="nav_error_genre_id_missing">Erreur : ID de genre manquant</string>
 </resources>

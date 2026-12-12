@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="album_cover_for">Ảnh bìa album của %1$s</string>
+
+    <string name="album_detail_meta_line">%1$s • %2$s</string>
+
     <string name="album_id_not_found">Không tìm thấy album</string>
 
     <string name="album_not_found">Không tìm thấy album</string>
 
     <string name="artist_id_not_found">Không tìm thấy nghệ sĩ</string>
+
+    <string name="cd_artist_format">Nghệ sĩ %1$s</string>
+
+    <string name="cd_generic_artist">Nghệ sĩ</string>
+
+    <string name="cd_play_album">Phát album</string>
+
+    <string name="cd_play_artist">Phát nghệ sĩ</string>
+
+    <string name="cd_play_playlist">Phát danh sách phát</string>
+
+    <string name="cd_shuffle_play_album">Phát ngẫu nhiên album</string>
+
+    <string name="cd_toggle_grid_list">Chuyển đổi dạng lưới / danh sách</string>
 
     <string name="could_not_find_artist">Không thể tìm thấy nghệ sĩ</string>
 
@@ -13,6 +31,34 @@
     </plurals>
 
     <string name="delete_songs_permanent_message">Thao tác này sẽ xóa vĩnh viễn các bài hát đã chọn khỏi thiết bị của bạn.</string>
+
+    <string name="detail_hero_add_to_playlist">Thêm vào danh sách phát</string>
+
+    <string name="detail_hero_add_to_queue">Thêm vào hàng đợi</string>
+
+    <string name="detail_hero_album_count_many">%1$d album</string>
+
+    <string name="detail_hero_album_count_one">1 album</string>
+
+    <string name="detail_hero_duration_hours">%1$d giờ %2$d phút</string>
+
+    <string name="detail_hero_duration_minutes">%1$d phút</string>
+
+    <string name="detail_hero_more_actions">Tác vụ khác</string>
+
+    <string name="detail_hero_pause">Tạm dừng</string>
+
+    <string name="detail_hero_play">Phát</string>
+
+    <string name="detail_hero_play_next">Phát tiếp theo</string>
+
+    <string name="detail_hero_resume">Tiếp tục</string>
+
+    <string name="detail_hero_shuffle">Xáo trộn</string>
+
+    <string name="dialog_delete_song_message">"%1$s" của %2$s\n\nBài hát này sẽ bị xóa vĩnh viễn khỏi thiết bị và không thể khôi phục.</string>
+
+    <string name="dialog_delete_song_title">Xóa bài hát?</string>
 
     <string name="disc_number_header">Đĩa %d</string>
 

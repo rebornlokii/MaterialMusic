@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="home_empty_placeholder_refresh">새로고침</string>
+
+    <string name="home_empty_placeholder_subtitle">Meloa가 곡을 찾거나 소스를 동기화하면 여기에 믹스가 표시됩니다.</string>
+
+    <string name="home_empty_placeholder_title">표시할 데이터가 아직 없습니다</string>
+
     <string name="home_recently_added_play_cd">최근 추가된 곡 재생</string>
 
     <string name="home_recently_added_title">최근 추가된 음악</string>
@@ -7,4 +13,6 @@
     <string name="home_your_mix_queue_name">나의 믹스</string>
 
     <string name="home_your_mix_subtitle">오늘의 맞춤 믹스</string>
+
+    <string name="home_your_mix_title">나의\n믹스</string>
 </resources>
