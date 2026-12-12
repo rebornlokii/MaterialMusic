@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Legg til egendefinert sjanger</string>
 
-    <string name="presentation_batch_b_add_songs">Legg til sanger</string>
-
     <string name="presentation_batch_b_clear">Tøm</string>
 
     <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
@@ -33,16 +31,6 @@
     <string name="presentation_batch_b_date_today">I dag</string>
 
     <string name="presentation_batch_b_date_yesterday">I går</string>
-
-    <string name="presentation_batch_b_delete_playlist">Slett spilleliste</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Er du sikker på at du vil slette denne spillelisten?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Slett spilleliste?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Rediger spilleliste</string>
-
-    <string name="presentation_batch_b_export_playlist">Eksporter spilleliste</string>
 
     <string name="presentation_batch_b_genre_label_format">Sjanger: %1$s</string>
 
@@ -58,21 +46,7 @@
 
     <string name="presentation_batch_b_new_genre">Ny sjanger</string>
 
-    <string name="presentation_batch_b_new_name">Nytt navn</string>
-
-    <string name="presentation_batch_b_play_it">Spill den</string>
-
     <string name="presentation_batch_b_play_latest">Spill siste</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">Trykk på \'Legg til sanger\' for å starte.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">Denne mappen inneholder ingen sanger.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Ingen sanger samsvarer med denne smartregelen ennå.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Denne spillelisten er tom.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Alternativer for spilleliste</string>
 
     <string name="presentation_batch_b_queue_recently_played">Nylig spilt</string>
 
@@ -88,15 +62,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Nylig spilt</string>
 
-    <string name="presentation_batch_b_remove_songs">Fjern sanger</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Gi nytt navn</string>
-
     <string name="presentation_batch_b_reorder">Endre rekkefølge</string>
-
-    <string name="presentation_batch_b_reorder_song">Endre rekkefølge på sang</string>
-
-    <string name="presentation_batch_b_reorder_songs">Endre rekkefølge på sanger</string>
 
     <string name="presentation_batch_b_search_songs_label">Søk etter sanger</string>
 
@@ -106,12 +72,8 @@
 
     <string name="presentation_batch_b_select_icon">Velg ikon</string>
 
-    <string name="presentation_batch_b_set_default_transition">Angi standard overgang</string>
-
     <plurals name="presentation_batch_b_songs_dot_duration">
         <item quantity="one">%1$d sang • %2$s</item>
         <item quantity="other">%1$d sanger • %2$s</item>
     </plurals>
-
-    <string name="presentation_batch_b_sort_songs">Sorter sanger</string>
 </resources>

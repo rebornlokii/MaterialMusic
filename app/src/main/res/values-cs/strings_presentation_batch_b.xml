@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Přidat vlastní žánr</string>
 
-    <string name="presentation_batch_b_add_songs">Přidat skladby</string>
-
     <string name="presentation_batch_b_clear">Vymazat</string>
 
     <string name="presentation_batch_b_corner_radius_label">Zaoblení rohů</string>
@@ -31,16 +29,6 @@
     <string name="presentation_batch_b_date_today">Dnes</string>
 
     <string name="presentation_batch_b_date_yesterday">Včera</string>
-
-    <string name="presentation_batch_b_delete_playlist">Smazat playlist</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Opravdu chcete smazat tento playlist?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Smazat playlist?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Upravit playlist</string>
-
-    <string name="presentation_batch_b_export_playlist">Exportovat playlist</string>
 
     <string name="presentation_batch_b_genre_label_format">Žánr: %1$s</string>
 
@@ -56,21 +44,7 @@
 
     <string name="presentation_batch_b_new_genre">Nový žánr</string>
 
-    <string name="presentation_batch_b_new_name">Nový název</string>
-
-    <string name="presentation_batch_b_play_it">Přehrát</string>
-
     <string name="presentation_batch_b_play_latest">Přehrát nejnovější</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">Začněte klepnutím na „Přidat skladby“.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">V této složce nejsou žádné skladby.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Tomuto pravidlu zatím neodpovídá žádná skladba.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Tento playlist je prázdný.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Možnosti playlistu</string>
 
     <string name="presentation_batch_b_queue_recently_played">Nedávno přehrané</string>
 
@@ -86,15 +60,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Nedávno přehrané</string>
 
-    <string name="presentation_batch_b_remove_songs">Odebrat skladby</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Přejmenovat playlist</string>
-
     <string name="presentation_batch_b_reorder">Změnit pořadí</string>
-
-    <string name="presentation_batch_b_reorder_song">Přesunout skladbu</string>
-
-    <string name="presentation_batch_b_reorder_songs">Změnit pořadí skladeb</string>
 
     <string name="presentation_batch_b_search_songs_label">Hledat skladby</string>
 
@@ -103,8 +69,4 @@
     <string name="presentation_batch_b_select_all">Vybrat vše</string>
 
     <string name="presentation_batch_b_select_icon">Vybrat ikonu</string>
-
-    <string name="presentation_batch_b_set_default_transition">Nastavit výchozí přechod</string>
-
-    <string name="presentation_batch_b_sort_songs">Seřadit skladby</string>
 </resources>

@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ÁLBUMES</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Límite: %1$d álbumes por selección.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">La cola y reproducción respetan el orden de selección.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">seleccionados</string>
-
     <string name="presentation_batch_g_app_tagline">Reproductor de música</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Configurar</string>
@@ -634,16 +626,6 @@ La barra invertida (\) se puede usar para escapar los delimitadores de caractere
 
     <string name="presentation_batch_g_genre_sort_title_opt">Título</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Carátula del álbum para %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Más opciones para %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Reproduciendo</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Seleccionado</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Opciones de letras</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Estáticas</string>
@@ -685,24 +667,6 @@ La barra invertida (\) se puede usar para escapar los delimitadores de caractere
     <string name="presentation_batch_g_presets_saved_title">Preajustes guardados</string>
 
     <string name="presentation_batch_g_recently_played_title">Reproducido recientemente</string>
-
-    <string name="presentation_batch_g_selection_all">Todos</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Marcar la selección como favorita</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Más opciones</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Compartir la selección</string>
-
-    <string name="presentation_batch_g_selection_deselect">Deseleccionar</string>
-
-    <string name="presentation_batch_g_selection_n_songs">canciones seleccionadas</string>
-
-    <string name="presentation_batch_g_selection_one_song">canción seleccionada</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Reproducir</string>
 
     <string name="presentation_batch_g_sort_ascending">Ascendente</string>
 

@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d 张专辑</string>
-
-    <string name="presentation_batch_g_album_sel_limit">上限：单次最多选择 %1$d 张专辑。</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">加入队列并播放将严格遵循你的选中顺序。</string>
-
-    <string name="presentation_batch_g_album_sel_selected">已选择</string>
-
     <string name="presentation_batch_g_app_tagline">音乐播放器</string>
 
     <string name="presentation_batch_g_artist_cd_configure">配置</string>
@@ -634,16 +626,6 @@
 
     <string name="presentation_batch_g_genre_sort_title_opt">标题</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">%1$s 的专辑封面</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">%1$s 的更多选项</string>
-
-    <string name="presentation_batch_g_list_cd_playing">正在播放</string>
-
-    <string name="presentation_batch_g_list_cd_selected">已选择</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s · %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">歌词选项</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">静态歌词</string>
@@ -685,24 +667,6 @@
     <string name="presentation_batch_g_presets_saved_title">已保存预设</string>
 
     <string name="presentation_batch_g_recently_played_title">最近播放</string>
-
-    <string name="presentation_batch_g_selection_all">全选</string>
-
-    <string name="presentation_batch_g_selection_cd_like">收藏选中项</string>
-
-    <string name="presentation_batch_g_selection_cd_more">更多选项</string>
-
-    <string name="presentation_batch_g_selection_cd_share">分享选中项</string>
-
-    <string name="presentation_batch_g_selection_deselect">取消选择</string>
-
-    <string name="presentation_batch_g_selection_n_songs">已选择多首歌曲</string>
-
-    <string name="presentation_batch_g_selection_one_song">已选择 1 首歌曲</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">播放</string>
 
     <string name="presentation_batch_g_sort_ascending">升序</string>
 

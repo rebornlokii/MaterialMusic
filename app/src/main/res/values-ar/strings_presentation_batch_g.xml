@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ألبومات</string>
-
-    <string name="presentation_batch_g_album_sel_limit">الحد الأقصى: %1$d ألبومات لكل تحديد.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">ميزة (إضافة للقائمة وتشغيل) تحترم ترتيب تحديدك تماماً.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">محدد</string>
-
     <string name="presentation_batch_g_app_tagline">مشغل موسيقى</string>
 
     <string name="presentation_batch_g_artist_cd_configure">تكوين</string>
@@ -634,16 +626,6 @@
 
     <string name="presentation_batch_g_genre_sort_title_opt">العنوان</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">غلاف الألبوم لـ %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">خيارات إضافية لـ %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">جاري التشغيل</string>
-
-    <string name="presentation_batch_g_list_cd_selected">محدد</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">خيارات كلمات الأغاني</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">ثابتة</string>
@@ -685,24 +667,6 @@
     <string name="presentation_batch_g_presets_saved_title">التفضيلات المسبقة المحفوظة</string>
 
     <string name="presentation_batch_g_recently_played_title">المشغلة حديثاً</string>
-
-    <string name="presentation_batch_g_selection_all">الكل</string>
-
-    <string name="presentation_batch_g_selection_cd_like">إعجاب بالمحدد</string>
-
-    <string name="presentation_batch_g_selection_cd_more">خيارات إضافية</string>
-
-    <string name="presentation_batch_g_selection_cd_share">مشاركة المحدد</string>
-
-    <string name="presentation_batch_g_selection_deselect">إلغاء تحديد الكل</string>
-
-    <string name="presentation_batch_g_selection_n_songs">أغنية محددة</string>
-
-    <string name="presentation_batch_g_selection_one_song">أغنية محددة</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">تشغيل</string>
 
     <string name="presentation_batch_g_sort_ascending">تصاعدي</string>
 

@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Volume</string>
 
-    <string name="presentation_batch_d_max_albums_selection">Vous pouvez sélectionner jusqu\'à %1$d albums</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Ceci fusionnera %1$d listes de lecture sélectionnées en une seule.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Liste de lecture fusionnée</string>

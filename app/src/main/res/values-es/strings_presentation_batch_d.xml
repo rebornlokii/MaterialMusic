@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Volumen</string>
 
-    <string name="presentation_batch_d_max_albums_selection">Puedes seleccionar hasta %1$d álbumes</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Esto combinará %1$d listas seleccionadas en una sola.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Lista combinada</string>

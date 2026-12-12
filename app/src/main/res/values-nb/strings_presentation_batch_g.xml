@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBUM</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Grense: %1$d album per valg.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Kø og avspilling følger valgrekkefølgen din.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">valgt</string>
-
     <string name="presentation_batch_g_app_tagline">Musikkspiller</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Konfigurer</string>
@@ -634,16 +626,6 @@ Skråstrek bakover (\) kan brukes til å escape tegndelimitere.</string>
 
     <string name="presentation_batch_g_genre_sort_title_opt">Tittel</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Albumkunst for %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Flere alternativer for %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Spiller av</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Valgt</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Alternativer for tekst</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statisk</string>
@@ -685,24 +667,6 @@ Skråstrek bakover (\) kan brukes til å escape tegndelimitere.</string>
     <string name="presentation_batch_g_presets_saved_title">Lagrede forhåndsinnstillinger</string>
 
     <string name="presentation_batch_g_recently_played_title">Nylig spilt</string>
-
-    <string name="presentation_batch_g_selection_all">Alle</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Lik valgte</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Flere alternativer</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Del valgte</string>
-
-    <string name="presentation_batch_g_selection_deselect">Fjern valg</string>
-
-    <string name="presentation_batch_g_selection_n_songs">sanger valgt</string>
-
-    <string name="presentation_batch_g_selection_one_song">sang valgt</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Spill av</string>
 
     <string name="presentation_batch_g_sort_ascending">Stigende</string>
 

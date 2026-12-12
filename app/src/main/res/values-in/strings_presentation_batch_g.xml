@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBUM</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Batas: %1$d album per pilihan.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Antrekan + putar menghormati urutan pilihan Anda.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">terpilih</string>
-
     <string name="presentation_batch_g_app_tagline">Pemutar Musik</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Konfigurasikan</string>
@@ -634,16 +626,6 @@ Garis miring terbalik (\) dapat digunakan untuk meloloskan pemisah karakter.</st
 
     <string name="presentation_batch_g_genre_sort_title_opt">Judul</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Sampul album untuk %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Opsi lainnya untuk %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Memutar</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Terpilih</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Opsi lirik</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statis</string>
@@ -685,24 +667,6 @@ Garis miring terbalik (\) dapat digunakan untuk meloloskan pemisah karakter.</st
     <string name="presentation_batch_g_presets_saved_title">Preset Tersimpan</string>
 
     <string name="presentation_batch_g_recently_played_title">Baru Diputar</string>
-
-    <string name="presentation_batch_g_selection_all">Semua</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Sukai terpilih</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Opsi lainnya</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Bagikan terpilih</string>
-
-    <string name="presentation_batch_g_selection_deselect">Batal pilih</string>
-
-    <string name="presentation_batch_g_selection_n_songs">lagu terpilih</string>
-
-    <string name="presentation_batch_g_selection_one_song">lagu terpilih</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Putar</string>
 
     <string name="presentation_batch_g_sort_ascending">Menaik</string>
 

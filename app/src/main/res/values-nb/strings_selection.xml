@@ -4,6 +4,14 @@
 
     <string name="action_play_all">Spill alle</string>
 
+    <string name="album_sel_count">%1$d ALBUM</string>
+
+    <string name="album_sel_limit">Grense: %1$d album per valg.</string>
+
+    <string name="album_sel_queue_hint">Kø og avspilling følger valgrekkefølgen din.</string>
+
+    <string name="album_sel_selected">valgt</string>
+
     <string name="cd_add_all_to_queue">Legg alle i kø</string>
 
     <string name="cd_add_selected_albums_to_queue">Legg valgte album i kø</string>
@@ -28,6 +36,18 @@
 
     <string name="cd_unlike_all">Fjern liker-markering på alle</string>
 
+    <string name="list_cd_album_art_for">Albumkunst for %1$s</string>
+
+    <string name="list_cd_more_for_title">Flere alternativer for %1$s</string>
+
+    <string name="list_cd_playing">Spiller av</string>
+
+    <string name="list_cd_selected">Valgt</string>
+
+    <string name="list_song_artist_album">%1$s • %2$s</string>
+
+    <string name="max_albums_selection">Du kan velge opptil %1$d album</string>
+
     <string name="multi_selection_genres_count_upper">%1$d SJANGERE</string>
 
     <string name="multi_selection_genres_queue_hint">Utfør gruppehandlinger på alle sanger i disse sjangerne.</string>
@@ -37,4 +57,22 @@
     <string name="multi_selection_selected">valgt</string>
 
     <string name="multi_selection_songs_count_upper">%1$d SANGER</string>
+
+    <string name="selection_all">Alle</string>
+
+    <string name="selection_cd_like">Lik valgte</string>
+
+    <string name="selection_cd_more">Flere alternativer</string>
+
+    <string name="selection_cd_share">Del valgte</string>
+
+    <string name="selection_deselect">Fjern valg</string>
+
+    <string name="selection_n_songs">sanger valgt</string>
+
+    <string name="selection_one_song">sang valgt</string>
+
+    <string name="selection_overflow_count">+%1$d</string>
+
+    <string name="selection_play">Spill av</string>
 </resources>

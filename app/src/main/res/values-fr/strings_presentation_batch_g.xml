@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBUMS</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Limite : %1$d albums par sélection.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">La file d\'attente + lecture respecte l\'ordre de votre sélection.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">sélectionné(s)</string>
-
     <string name="presentation_batch_g_app_tagline">Lecteur de musique</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Configurer</string>
@@ -634,16 +626,6 @@ La barre oblique inverse (\) permet d\'échapper les délimiteurs de caractères
 
     <string name="presentation_batch_g_genre_sort_title_opt">Titre</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Pochette d\'album pour %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Plus d\'options pour %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">En cours de lecture</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Sélectionné</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Options des paroles</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statiques</string>
@@ -685,24 +667,6 @@ La barre oblique inverse (\) permet d\'échapper les délimiteurs de caractères
     <string name="presentation_batch_g_presets_saved_title">Préréglages enregistrés</string>
 
     <string name="presentation_batch_g_recently_played_title">Écoutés récemment</string>
-
-    <string name="presentation_batch_g_selection_all">Tout</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Aimer la sélection</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Plus d\'options</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Partager la sélection</string>
-
-    <string name="presentation_batch_g_selection_deselect">Désélectionner</string>
-
-    <string name="presentation_batch_g_selection_n_songs">titres sélectionnés</string>
-
-    <string name="presentation_batch_g_selection_one_song">titre sélectionné</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Lire</string>
 
     <string name="presentation_batch_g_sort_ascending">Croissant</string>
 

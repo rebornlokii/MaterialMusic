@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Ses</string>
 
-    <string name="presentation_batch_d_max_albums_selection">En fazla %1$d albüm seçebilirsiniz</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Bu işlem seçilen %1$d çalma listesini tek bir listede birleştirecektir.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Birleştirilmiş Çalma Listesi</string>

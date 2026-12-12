@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">音量</string>
 
-    <string name="presentation_batch_d_max_albums_selection">最多可选择 %1$d 个专辑</string>
-
     <string name="presentation_batch_d_merge_playlists_body">将会把选中的 %1$d 个歌单合并为一个。</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">合并后的歌单</string>

@@ -12,12 +12,6 @@
 
     <string name="presentation_batch_f_accuracy_summary_subtle">%1$d • Subtil</string>
 
-    <string name="presentation_batch_f_add_songs">Legg til sanger</string>
-
-    <string name="presentation_batch_f_adjust_cover_hint">Bruk gester for å finne den perfekte utsnittet</string>
-
-    <string name="presentation_batch_f_adjust_cover_title">Juster coverbildet</string>
-
     <string name="presentation_batch_f_album_art_quality_high_line">Høy (800px) – Beste kvalitet</string>
 
     <string name="presentation_batch_f_album_art_quality_low_line">Lav (256px) – Bedre ytelse</string>
@@ -28,21 +22,11 @@
 
     <string name="presentation_batch_f_apply">Bruk</string>
 
-    <string name="presentation_batch_f_auto_generated_collage">Autogenerert kollasj</string>
-
-    <string name="presentation_batch_f_background_color">Bakgrunnsfarge</string>
-
-    <string name="presentation_batch_f_cd_add_photo">Legg til bilde</string>
-
-    <string name="presentation_batch_f_cd_back_or_cancel">Tilbake eller Avbryt</string>
-
     <string name="presentation_batch_f_cd_close">Lukk</string>
 
     <string name="presentation_batch_f_cd_refresh_lyrics">Oppdater sangtekster</string>
 
     <string name="presentation_batch_f_cd_selected">Valgt</string>
-
-    <string name="presentation_batch_f_change">Endre</string>
 
     <string name="presentation_batch_f_color_accuracy_subtitle">0 beholder gjeldende innstilling. Høyere verdier holder seg nærmere albumkunstens dominerende fargetone.</string>
 
@@ -50,23 +34,7 @@
 
     <string name="presentation_batch_f_colors_title">Farger</string>
 
-    <string name="presentation_batch_f_corner_radius">Hjørneradius</string>
-
-    <string name="presentation_batch_f_create">Opprett</string>
-
-    <string name="presentation_batch_f_creation_mode_manual">Manuell</string>
-
-    <string name="presentation_batch_f_creation_mode_smart">Smart</string>
-
-    <string name="presentation_batch_f_curve">Kurve</string>
-
-    <string name="presentation_batch_f_done">Ferdig</string>
-
     <string name="presentation_batch_f_dot_space_suffix"> · %1$s</string>
-
-    <string name="presentation_batch_f_edit_cover_title">Rediger cover</string>
-
-    <string name="presentation_batch_f_edit_playlist">Rediger spilleliste</string>
 
     <string name="presentation_batch_f_exp_album_art_resolution">Albumkunst-oppløsning</string>
 
@@ -158,14 +126,6 @@
 
     <string name="presentation_batch_f_full_rescan">Full reskanning</string>
 
-    <string name="presentation_batch_f_icon_symbol">Ikonsymbol</string>
-
-    <string name="presentation_batch_f_new_playlist">Ny spilleliste</string>
-
-    <string name="presentation_batch_f_new_smart_playlist">Ny smart spilleliste</string>
-
-    <string name="presentation_batch_f_next">Neste</string>
-
     <string name="presentation_batch_f_palette_label_expressive">Expressive</string>
 
     <string name="presentation_batch_f_palette_label_fruit_salad">Fruit Salad</string>
@@ -188,12 +148,6 @@
 
     <string name="presentation_batch_f_percent">%1$d%%</string>
 
-    <string name="presentation_batch_f_pick_image">Velg bilde</string>
-
-    <string name="presentation_batch_f_playlist_name_label">Navn på spilleliste</string>
-
-    <string name="presentation_batch_f_playlist_name_placeholder">Min kule miks</string>
-
     <string name="presentation_batch_f_rebuild_database">Gjenoppbygg database</string>
 
     <string name="presentation_batch_f_refresh_library_subtitle">Skann hele biblioteket etter nye og endrede filer.</string>
@@ -205,40 +159,6 @@
     <string name="presentation_batch_f_refresh_lyrics_subtitle">Hent sangtekster automatisk for alle sanger med lrclib.</string>
 
     <string name="presentation_batch_f_refresh_lyrics_title">Oppdater sangtekster</string>
-
-    <string name="presentation_batch_f_remove">Fjern</string>
-
-    <string name="presentation_batch_f_rotation">Rotasjon</string>
-
-    <string name="presentation_batch_f_save">Lagre</string>
-
-    <string name="presentation_batch_f_scale">Skala</string>
-
-    <string name="presentation_batch_f_shape_parameters">Form-parametere</string>
-
-    <string name="presentation_batch_f_shape_style">Formstil</string>
-
-    <string name="presentation_batch_f_sides">Sider</string>
-
-    <string name="presentation_batch_f_smart_rule">Smart regel</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_subtitle">Favorittspor du ikke har spilt på en stund.</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_title">Glemte favoritter</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_subtitle">Nylig tillagte spor med få avspillinger.</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_title">Nye perler</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_subtitle">Sanger du har lyttet til nylig.</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_title">Nylig spilt</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_subtitle">Dine mest spilte spor.</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_title">Mest spilt</string>
-
-    <string name="presentation_batch_f_smoothness">Glatthet</string>
 
     <string name="presentation_batch_f_status_bullet_step">%1$s • %2$s</string>
 
@@ -261,12 +181,6 @@
     <string name="presentation_batch_f_sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
 
     <string name="presentation_batch_f_sync_progress_indeterminate">%1$s…</string>
-
-    <string name="presentation_batch_f_tab_default">Standard</string>
-
-    <string name="presentation_batch_f_tab_icon">Ikon</string>
-
-    <string name="presentation_batch_f_tab_image">Bilde</string>
 
     <string name="presentation_batch_f_unknown_short">\?</string>
 </resources>

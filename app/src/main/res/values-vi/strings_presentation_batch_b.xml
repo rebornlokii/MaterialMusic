@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Thêm thể loại tùy chỉnh</string>
 
-    <string name="presentation_batch_b_add_songs">Thêm bài hát</string>
-
     <string name="presentation_batch_b_clear">Xóa</string>
 
     <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
@@ -33,16 +31,6 @@
     <string name="presentation_batch_b_date_today">Hôm nay</string>
 
     <string name="presentation_batch_b_date_yesterday">Hôm qua</string>
-
-    <string name="presentation_batch_b_delete_playlist">Xóa danh sách phát</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Bạn có chắc chắn muốn xóa danh sách phát này?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Xóa danh sách phát?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Chỉnh sửa danh sách phát</string>
-
-    <string name="presentation_batch_b_export_playlist">Xuất danh sách phát</string>
 
     <string name="presentation_batch_b_genre_label_format">Thể loại: %1$s</string>
 
@@ -58,21 +46,7 @@
 
     <string name="presentation_batch_b_new_genre">Thể loại mới</string>
 
-    <string name="presentation_batch_b_new_name">Tên mới</string>
-
-    <string name="presentation_batch_b_play_it">Phát bài này</string>
-
     <string name="presentation_batch_b_play_latest">Phát gần đây nhất</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">Chạm vào \'Thêm bài hát\' để bắt đầu.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">Thư mục này không chứa bài hát nào.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Chưa có bài hát nào khớp với quy tắc thông minh này.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Danh sách phát này đang trống.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Tùy chọn danh sách phát</string>
 
     <string name="presentation_batch_b_queue_recently_played">Đã phát gần đây</string>
 
@@ -88,15 +62,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Đã phát gần đây</string>
 
-    <string name="presentation_batch_b_remove_songs">Xóa bài hát</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Đổi tên danh sách phát</string>
-
     <string name="presentation_batch_b_reorder">Sắp xếp lại</string>
-
-    <string name="presentation_batch_b_reorder_song">Sắp xếp lại bài hát</string>
-
-    <string name="presentation_batch_b_reorder_songs">Sắp xếp lại bài hát</string>
 
     <string name="presentation_batch_b_search_songs_label">Tìm bài hát</string>
 
@@ -106,11 +72,7 @@
 
     <string name="presentation_batch_b_select_icon">Chọn biểu tượng</string>
 
-    <string name="presentation_batch_b_set_default_transition">Đặt hiệu ứng chuyển bài mặc định</string>
-
     <plurals name="presentation_batch_b_songs_dot_duration">
         <item quantity="other">%1$d bài hát • %2$s</item>
     </plurals>
-
-    <string name="presentation_batch_b_sort_songs">Sắp xếp bài hát</string>
 </resources>

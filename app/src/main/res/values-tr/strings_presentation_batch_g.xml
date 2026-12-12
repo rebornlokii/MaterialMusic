@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBÜM</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Sınır: seçim başına %1$d albüm.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Kuyruğa ekle ve oynat, seçim sıranıza göre davranır.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">seçildi</string>
-
     <string name="presentation_batch_g_app_tagline">Müzik Çalar</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Yapılandır</string>
@@ -634,16 +626,6 @@ Karakter sınırlayıcıları etkisiz hale getirmek için ters eğik çizgi (\) 
 
     <string name="presentation_batch_g_genre_sort_title_opt">Başlık</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">%1$s için albüm kapağı</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">%1$s için daha fazla seçenek</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Playing</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Seçildi</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Şarkı sözü seçenekleri</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statik</string>
@@ -685,24 +667,6 @@ Karakter sınırlayıcıları etkisiz hale getirmek için ters eğik çizgi (\) 
     <string name="presentation_batch_g_presets_saved_title">Kaydedilen Ön Ayarlar</string>
 
     <string name="presentation_batch_g_recently_played_title">Son Çalınanlar</string>
-
-    <string name="presentation_batch_g_selection_all">Tümü</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Seçilenleri beğen</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Daha fazla seçenek</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Seçilenleri paylaş</string>
-
-    <string name="presentation_batch_g_selection_deselect">Seçimi kaldır</string>
-
-    <string name="presentation_batch_g_selection_n_songs">şarkı seçildi</string>
-
-    <string name="presentation_batch_g_selection_one_song">şarkı seçildi</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Oynat</string>
 
     <string name="presentation_batch_g_sort_ascending">Artan</string>
 

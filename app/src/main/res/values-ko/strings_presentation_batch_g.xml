@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">앨범 %1$d개</string>
-
-    <string name="presentation_batch_g_album_sel_limit">제한: 선택당 앨범 최대 %1$d개.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">대기열 추가 및 재생은 선택한 순서를 존중합니다.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">선택됨</string>
-
     <string name="presentation_batch_g_app_tagline">뮤직 플레이어</string>
 
     <string name="presentation_batch_g_artist_cd_configure">구성</string>
@@ -634,16 +626,6 @@
 
     <string name="presentation_batch_g_genre_sort_title_opt">제목</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">%1$s의 앨범 아트</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">%1$s의 더 많은 옵션</string>
-
-    <string name="presentation_batch_g_list_cd_playing">재생 중</string>
-
-    <string name="presentation_batch_g_list_cd_selected">선택됨</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">가사 옵션</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">정적</string>
@@ -685,24 +667,6 @@
     <string name="presentation_batch_g_presets_saved_title">저장된 프리셋</string>
 
     <string name="presentation_batch_g_recently_played_title">최근 재생한 곡</string>
-
-    <string name="presentation_batch_g_selection_all">전체</string>
-
-    <string name="presentation_batch_g_selection_cd_like">선택 항목 좋아요</string>
-
-    <string name="presentation_batch_g_selection_cd_more">추가 옵션</string>
-
-    <string name="presentation_batch_g_selection_cd_share">선택 항목 공유</string>
-
-    <string name="presentation_batch_g_selection_deselect">선택 해제</string>
-
-    <string name="presentation_batch_g_selection_n_songs">곡 선택됨</string>
-
-    <string name="presentation_batch_g_selection_one_song">곡 선택됨</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">재생</string>
 
     <string name="presentation_batch_g_sort_ascending">오름차순</string>
 

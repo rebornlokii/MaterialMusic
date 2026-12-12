@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBUM</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Limite: %1$d album per selezione.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Coda + riproduzione rispetta l\'ordine della tua selezione.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">selezionati</string>
-
     <string name="presentation_batch_g_app_tagline">Lettore musicale</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Configura</string>
@@ -634,16 +626,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
 
     <string name="presentation_batch_g_genre_sort_title_opt">Titolo</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Copertina album per %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Altre opzioni per %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">In riproduzione</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Selezionato</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Opzioni testi</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statico</string>
@@ -685,24 +667,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
     <string name="presentation_batch_g_presets_saved_title">Preset salvati</string>
 
     <string name="presentation_batch_g_recently_played_title">Riprodotte di recente</string>
-
-    <string name="presentation_batch_g_selection_all">Tutti</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Metti mi piace ai selezionati</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Altre opzioni</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Condividi selezionati</string>
-
-    <string name="presentation_batch_g_selection_deselect">Deseleziona</string>
-
-    <string name="presentation_batch_g_selection_n_songs">brani selezionati</string>
-
-    <string name="presentation_batch_g_selection_one_song">brano selezionato</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Riproduci</string>
 
     <string name="presentation_batch_g_sort_ascending">Crescente</string>
 

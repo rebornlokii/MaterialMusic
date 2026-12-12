@@ -12,12 +12,6 @@
 
     <string name="presentation_batch_f_accuracy_summary_subtle">%1$d • Jemná</string>
 
-    <string name="presentation_batch_f_add_songs">Pridať skladby</string>
-
-    <string name="presentation_batch_f_adjust_cover_hint">Priblížením dvoma prstami a posúvaním upravte výrez</string>
-
-    <string name="presentation_batch_f_adjust_cover_title">Upraviť výrez obalu</string>
-
     <string name="presentation_batch_f_album_art_quality_high_line">Vysoké (800 px) – najlepšia kvalita</string>
 
     <string name="presentation_batch_f_album_art_quality_low_line">Nízke (256 px) – vyšší výkon</string>
@@ -28,43 +22,17 @@
 
     <string name="presentation_batch_f_apply">Použiť</string>
 
-    <string name="presentation_batch_f_auto_generated_collage">Automaticky vytvorená koláž</string>
-
-    <string name="presentation_batch_f_background_color">Farba pozadia</string>
-
-    <string name="presentation_batch_f_cd_add_photo">Pridať fotografiu</string>
-
-    <string name="presentation_batch_f_cd_back_or_cancel">Späť alebo zrušiť</string>
-
     <string name="presentation_batch_f_cd_close">Zavrieť</string>
 
     <string name="presentation_batch_f_cd_refresh_lyrics">Obnoviť texty skladieb</string>
 
     <string name="presentation_batch_f_cd_selected">Vybrané</string>
 
-    <string name="presentation_batch_f_change">Zmeniť</string>
-
     <string name="presentation_batch_f_color_accuracy_subtitle">Hodnota 0 zachová aktuálne ladenie. Vyššie hodnoty sa viac priblížia prevládajúcemu odtieňu obalu.</string>
 
     <string name="presentation_batch_f_color_accuracy_title">Vernosť farieb</string>
 
     <string name="presentation_batch_f_colors_title">Farby</string>
-
-    <string name="presentation_batch_f_corner_radius">Zaoblenie rohov</string>
-
-    <string name="presentation_batch_f_create">Vytvoriť</string>
-
-    <string name="presentation_batch_f_creation_mode_manual">Ručne</string>
-
-    <string name="presentation_batch_f_creation_mode_smart">Inteligentne</string>
-
-    <string name="presentation_batch_f_curve">Zakrivenie</string>
-
-    <string name="presentation_batch_f_done">Hotovo</string>
-
-    <string name="presentation_batch_f_edit_cover_title">Upraviť obal</string>
-
-    <string name="presentation_batch_f_edit_playlist">Upraviť zoznam skladieb</string>
 
     <string name="presentation_batch_f_exp_album_art_resolution">Rozlíšenie obalov albumov</string>
 
@@ -156,14 +124,6 @@
 
     <string name="presentation_batch_f_full_rescan">Úplné prehľadanie</string>
 
-    <string name="presentation_batch_f_icon_symbol">Symbol ikony</string>
-
-    <string name="presentation_batch_f_new_playlist">Nový zoznam skladieb</string>
-
-    <string name="presentation_batch_f_new_smart_playlist">Nový inteligentný zoznam skladieb</string>
-
-    <string name="presentation_batch_f_next">Ďalej</string>
-
     <string name="presentation_batch_f_palette_label_expressive">Výrazné farby</string>
 
     <string name="presentation_batch_f_palette_label_fruit_salad">Ovocný šalát</string>
@@ -186,12 +146,6 @@
 
     <string name="presentation_batch_f_percent">%1$d %%</string>
 
-    <string name="presentation_batch_f_pick_image">Vybrať obrázok</string>
-
-    <string name="presentation_batch_f_playlist_name_label">Názov zoznamu skladieb</string>
-
-    <string name="presentation_batch_f_playlist_name_placeholder">Môj obľúbený mix</string>
-
     <string name="presentation_batch_f_rebuild_database">Vytvoriť databázu znova</string>
 
     <string name="presentation_batch_f_refresh_library_subtitle">Vyhľadať nové a zmenené súbory v celej knižnici.</string>
@@ -203,40 +157,6 @@
     <string name="presentation_batch_f_refresh_lyrics_subtitle">Automaticky vyhľadať texty všetkých skladieb cez LRCLIB.</string>
 
     <string name="presentation_batch_f_refresh_lyrics_title">Obnoviť texty skladieb</string>
-
-    <string name="presentation_batch_f_remove">Odstrániť</string>
-
-    <string name="presentation_batch_f_rotation">Otočenie</string>
-
-    <string name="presentation_batch_f_save">Uložiť</string>
-
-    <string name="presentation_batch_f_scale">Mierka</string>
-
-    <string name="presentation_batch_f_shape_parameters">Parametre tvaru</string>
-
-    <string name="presentation_batch_f_shape_style">Štýl tvaru</string>
-
-    <string name="presentation_batch_f_sides">Strany</string>
-
-    <string name="presentation_batch_f_smart_rule">Pravidlo výberu</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_subtitle">Obľúbené skladby, ktoré ste dlho nepočúvali.</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_title">Zabudnuté obľúbené</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_subtitle">Nedávno pridané skladby s malým počtom prehratí.</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_title">Nové objavy</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_subtitle">Skladby, ktoré ste počúvali naposledy.</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_title">Nedávno prehrané</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_subtitle">Skladby, ktoré počúvate najčastejšie.</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_title">Najhranejšie</string>
-
-    <string name="presentation_batch_f_smoothness">Plynulosť</string>
 
     <string name="presentation_batch_f_sync_phase_cleaning_cache">Čistí sa vyrovnávacia pamäť obalov albumov</string>
 
@@ -255,10 +175,4 @@
     <string name="presentation_batch_f_sync_phase_syncing_cloud">Synchronizujú sa cloudové zdroje</string>
 
     <string name="presentation_batch_f_sync_progress_detailed">%1$s • %2$d %% (%3$d/%4$d)</string>
-
-    <string name="presentation_batch_f_tab_default">Predvolené</string>
-
-    <string name="presentation_batch_f_tab_icon">Ikona</string>
-
-    <string name="presentation_batch_f_tab_image">Obrázok</string>
 </resources>

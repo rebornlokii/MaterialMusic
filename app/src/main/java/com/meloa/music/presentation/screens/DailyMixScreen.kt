@@ -110,7 +110,7 @@ fun DailyMixScreen(
     smartMixViewModel: SmartMixViewModel = hiltViewModel(),
 ) = traceSection("DailyMixScreen.Composition") {
     val dailyMixTitle = stringResource(R.string.presentation_batch_b_daily_mix_title)
-    val playItLabel = stringResource(R.string.presentation_batch_b_play_it)
+    val playItLabel = stringResource(R.string.play_it)
     val shuffleLabel = stringResource(R.string.shortcut_shuffle_short)
     val dailyMixSongs: ImmutableList<Song> by playerViewModel.dailyMixSongs.collectAsStateWithLifecycle()
     val currentSongId by remember { playerViewModel.stablePlayerState.map { it.currentSong?.id }.distinctUntilChanged() }.collectAsStateWithLifecycle(initialValue = null)

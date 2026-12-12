@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d АЛЬБОМОВ</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Лимит: %1$d альбомов за одно выделение.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Очередь + воспроизведение сохраняют порядок вашего выбора.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">выбрано</string>
-
     <string name="presentation_batch_g_app_tagline">Музыкальный плеер</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Настроить</string>
@@ -634,16 +626,6 @@
 
     <string name="presentation_batch_g_genre_sort_title_opt">Название</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Обложка альбома: %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Дополнительные параметры: %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Воспроизведение</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Выбрано</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Параметры текста песни</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Статический</string>
@@ -685,24 +667,6 @@
     <string name="presentation_batch_g_presets_saved_title">Сохранённые пресеты</string>
 
     <string name="presentation_batch_g_recently_played_title">Недавно прослушанные</string>
-
-    <string name="presentation_batch_g_selection_all">Все</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Лайкнуть</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Дополнительные параметры</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Поделиться</string>
-
-    <string name="presentation_batch_g_selection_deselect">Снять выбор</string>
-
-    <string name="presentation_batch_g_selection_n_songs">песен выбрано</string>
-
-    <string name="presentation_batch_g_selection_one_song">песня выбрана</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Воспроизвести</string>
 
     <string name="presentation_batch_g_sort_ascending">По возрастанию</string>
 

@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">볼륨</string>
 
-    <string name="presentation_batch_d_max_albums_selection">최대 %1$d개의 앨범을 선택할 수 있습니다</string>
-
     <string name="presentation_batch_d_merge_playlists_body">선택한 %1$d개의 플레이리스트를 하나로 병합합니다.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">병합된 플레이리스트</string>

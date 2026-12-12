@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Ajouter un genre personnalisé</string>
 
-    <string name="presentation_batch_b_add_songs">Ajouter des chansons</string>
-
     <string name="presentation_batch_b_clear">Effacer</string>
 
     <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
@@ -33,16 +31,6 @@
     <string name="presentation_batch_b_date_today">Aujourd\'hui</string>
 
     <string name="presentation_batch_b_date_yesterday">Hier</string>
-
-    <string name="presentation_batch_b_delete_playlist">Supprimer la liste de lecture</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Êtes-vous sûr de vouloir supprimer cette liste de lecture ?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Supprimer la liste de lecture ?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Modifier la liste de lecture</string>
-
-    <string name="presentation_batch_b_export_playlist">Exporter la liste de lecture</string>
 
     <string name="presentation_batch_b_genre_label_format">Genre : %1$s</string>
 
@@ -58,21 +46,7 @@
 
     <string name="presentation_batch_b_new_genre">Nouveau genre</string>
 
-    <string name="presentation_batch_b_new_name">Nouveau nom</string>
-
-    <string name="presentation_batch_b_play_it">Lancer</string>
-
     <string name="presentation_batch_b_play_latest">Lire le dernier</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">Appuyez sur « Ajouter des chansons » pour commencer.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">Ce dossier ne contient pas de chansons.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Aucune chanson ne correspond encore à cette règle intelligente.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Cette liste de lecture est vide.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Options de la liste de lecture</string>
 
     <string name="presentation_batch_b_queue_recently_played">Écouté récemment</string>
 
@@ -88,15 +62,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Écouté récemment</string>
 
-    <string name="presentation_batch_b_remove_songs">Retirer des chansons</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Renommer la liste de lecture</string>
-
     <string name="presentation_batch_b_reorder">Réorganiser</string>
-
-    <string name="presentation_batch_b_reorder_song">Réorganiser la chanson</string>
-
-    <string name="presentation_batch_b_reorder_songs">Réorganiser les chansons</string>
 
     <string name="presentation_batch_b_search_songs_label">Rechercher des chansons</string>
 
@@ -106,12 +72,8 @@
 
     <string name="presentation_batch_b_select_icon">Sélectionner l\'icône</string>
 
-    <string name="presentation_batch_b_set_default_transition">Définir la transition par défaut</string>
-
     <plurals name="presentation_batch_b_songs_dot_duration">
         <item quantity="one">%1$d chanson • %2$s</item>
         <item quantity="other">%1$d chansons • %2$s</item>
     </plurals>
-
-    <string name="presentation_batch_b_sort_songs">Trier les chansons</string>
 </resources>

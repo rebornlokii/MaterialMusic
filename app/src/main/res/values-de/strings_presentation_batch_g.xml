@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBEN</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Limit: %1$d Alben pro Auswahl.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Queue + Abspielen beachtet die Auswahlreihenfolge.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">ausgewählt</string>
-
     <string name="presentation_batch_g_app_tagline">Musikplayer</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Konfigurieren</string>
@@ -634,16 +626,6 @@ Mit einem Backslash (\) lassen sich Zeichen-Trennzeichen maskieren.</string>
 
     <string name="presentation_batch_g_genre_sort_title_opt">Titel</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Cover für %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Weitere Optionen für %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Spielt</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Ausgewählt</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Lyrics-Optionen</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statisch</string>
@@ -685,24 +667,6 @@ Mit einem Backslash (\) lassen sich Zeichen-Trennzeichen maskieren.</string>
     <string name="presentation_batch_g_presets_saved_title">Gespeicherte Presets</string>
 
     <string name="presentation_batch_g_recently_played_title">Zuletzt gespielt</string>
-
-    <string name="presentation_batch_g_selection_all">Alle</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Ausgewählte liken</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Weitere Optionen</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Ausgewählte teilen</string>
-
-    <string name="presentation_batch_g_selection_deselect">Abwählen</string>
-
-    <string name="presentation_batch_g_selection_n_songs">Songs ausgewählt</string>
-
-    <string name="presentation_batch_g_selection_one_song">Song ausgewählt</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Abspielen</string>
 
     <string name="presentation_batch_g_sort_ascending">Aufsteigend</string>
 

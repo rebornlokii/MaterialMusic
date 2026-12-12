@@ -12,12 +12,6 @@
 
     <string name="presentation_batch_f_accuracy_summary_subtle">%1$d • Halus</string>
 
-    <string name="presentation_batch_f_add_songs">Tambah Lagu</string>
-
-    <string name="presentation_batch_f_adjust_cover_hint">Cubit dan geser untuk menyesuaikan framing</string>
-
-    <string name="presentation_batch_f_adjust_cover_title">Sesuaikan sampul album Anda</string>
-
     <string name="presentation_batch_f_album_art_quality_high_line">Tinggi (800px) - Kualitas terbaik</string>
 
     <string name="presentation_batch_f_album_art_quality_low_line">Rendah (256px) - Performa lebih baik</string>
@@ -28,21 +22,11 @@
 
     <string name="presentation_batch_f_apply">Terapkan</string>
 
-    <string name="presentation_batch_f_auto_generated_collage">Kolase yang dibuat otomatis</string>
-
-    <string name="presentation_batch_f_background_color">Warna Latar Belakang</string>
-
-    <string name="presentation_batch_f_cd_add_photo">Tambah Foto</string>
-
-    <string name="presentation_batch_f_cd_back_or_cancel">Kembali atau Batal</string>
-
     <string name="presentation_batch_f_cd_close">Tutup</string>
 
     <string name="presentation_batch_f_cd_refresh_lyrics">Segarkan lirik</string>
 
     <string name="presentation_batch_f_cd_selected">Terpilih</string>
-
-    <string name="presentation_batch_f_change">Ubah</string>
 
     <string name="presentation_batch_f_color_accuracy_subtitle">0 mempertahankan penyetelan saat ini. Nilai yang lebih tinggi tetap lebih dekat dengan rona dominan seni album.</string>
 
@@ -50,23 +34,7 @@
 
     <string name="presentation_batch_f_colors_title">Warna</string>
 
-    <string name="presentation_batch_f_corner_radius">Radius Sudut</string>
-
-    <string name="presentation_batch_f_create">Buat</string>
-
-    <string name="presentation_batch_f_creation_mode_manual">Manual</string>
-
-    <string name="presentation_batch_f_creation_mode_smart">Pintar</string>
-
-    <string name="presentation_batch_f_curve">Kurva</string>
-
-    <string name="presentation_batch_f_done">Selesai</string>
-
     <string name="presentation_batch_f_dot_space_suffix"> · %1$s</string>
-
-    <string name="presentation_batch_f_edit_cover_title">Edit Sampul</string>
-
-    <string name="presentation_batch_f_edit_playlist">Edit Playlist</string>
 
     <string name="presentation_batch_f_exp_album_art_resolution">Resolusi Sampul Album</string>
 
@@ -158,14 +126,6 @@
 
     <string name="presentation_batch_f_full_rescan">Pindai Ulang Penuh</string>
 
-    <string name="presentation_batch_f_icon_symbol">Simbol Ikon</string>
-
-    <string name="presentation_batch_f_new_playlist">Playlist baru</string>
-
-    <string name="presentation_batch_f_new_smart_playlist">Playlist pintar baru</string>
-
-    <string name="presentation_batch_f_next">Berikutnya</string>
-
     <string name="presentation_batch_f_palette_label_expressive">Expressive</string>
 
     <string name="presentation_batch_f_palette_label_fruit_salad">Fruit Salad</string>
@@ -188,12 +148,6 @@
 
     <string name="presentation_batch_f_percent">%1$d%%</string>
 
-    <string name="presentation_batch_f_pick_image">Pilih Gambar</string>
-
-    <string name="presentation_batch_f_playlist_name_label">Nama Playlist</string>
-
-    <string name="presentation_batch_f_playlist_name_placeholder">Campuran hebat saya</string>
-
     <string name="presentation_batch_f_rebuild_database">Bangun Ulang Database</string>
 
     <string name="presentation_batch_f_refresh_library_subtitle">Pindai seluruh pustaka untuk file baru dan yang dimodifikasi.</string>
@@ -205,40 +159,6 @@
     <string name="presentation_batch_f_refresh_lyrics_subtitle">Ambil lirik secara otomatis untuk semua lagu menggunakan lrclib.</string>
 
     <string name="presentation_batch_f_refresh_lyrics_title">Segarkan Lirik</string>
-
-    <string name="presentation_batch_f_remove">Hapus</string>
-
-    <string name="presentation_batch_f_rotation">Rotasi</string>
-
-    <string name="presentation_batch_f_save">Simpan</string>
-
-    <string name="presentation_batch_f_scale">Skala</string>
-
-    <string name="presentation_batch_f_shape_parameters">Parameter bentuk</string>
-
-    <string name="presentation_batch_f_shape_style">Gaya Bentuk</string>
-
-    <string name="presentation_batch_f_sides">Sisi</string>
-
-    <string name="presentation_batch_f_smart_rule">Aturan Pintar</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_subtitle">Trek favorit yang sudah lama tidak Anda putar.</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_title">Favorit yang Terlupakan</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_subtitle">Trek yang baru ditambahkan dengan jumlah putaran rendah.</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_title">Permata Baru</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_subtitle">Lagu yang paling baru-baru ini Anda dengarkan.</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_title">Baru-baru Ini Diputar</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_subtitle">Trek Anda yang paling sering diputar.</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_title">Paling Sering Diputar</string>
-
-    <string name="presentation_batch_f_smoothness">Kehalusan</string>
 
     <string name="presentation_batch_f_status_bullet_step">%1$s • %2$s</string>
 
@@ -261,12 +181,6 @@
     <string name="presentation_batch_f_sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
 
     <string name="presentation_batch_f_sync_progress_indeterminate">%1$s…</string>
-
-    <string name="presentation_batch_f_tab_default">Default</string>
-
-    <string name="presentation_batch_f_tab_icon">Ikon</string>
-
-    <string name="presentation_batch_f_tab_image">Gambar</string>
 
     <string name="presentation_batch_f_unknown_short">\?</string>
 </resources>

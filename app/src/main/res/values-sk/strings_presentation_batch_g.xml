@@ -128,14 +128,6 @@
 
     <string name="device_capabilities_storage_unavailable_count">Nečitateľné súbory: %1$d</string>
 
-    <string name="presentation_batch_g_album_sel_count">ALBUMY: %1$d</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Maximálny počet albumov na výber: %1$d.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Pri pridaní do frontu a prehrávaní sa zachová poradie výberu.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">vybrané</string>
-
     <string name="presentation_batch_g_app_tagline">Hudobný prehrávač</string>
 
     <string name="presentation_batch_g_artist_cd_configure">Nastaviť</string>
@@ -614,14 +606,6 @@
 
     <string name="presentation_batch_g_genre_sort_title_opt">Názov</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Obal albumu %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">Ďalšie možnosti pre %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Prehráva sa</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Vybrané</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Možnosti textu skladby</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Bez časovania</string>
@@ -663,22 +647,6 @@
     <string name="presentation_batch_g_presets_saved_title">Uložené predvoľby</string>
 
     <string name="presentation_batch_g_recently_played_title">Nedávno prehrané</string>
-
-    <string name="presentation_batch_g_selection_all">Všetko</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Pridať vybrané do obľúbených</string>
-
-    <string name="presentation_batch_g_selection_cd_more">Ďalšie možnosti</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Zdieľať vybrané</string>
-
-    <string name="presentation_batch_g_selection_deselect">Zrušiť výber</string>
-
-    <string name="presentation_batch_g_selection_n_songs">Vybrané skladby</string>
-
-    <string name="presentation_batch_g_selection_one_song">Vybraná skladba</string>
-
-    <string name="presentation_batch_g_selection_play">Prehrať</string>
 
     <string name="presentation_batch_g_sort_ascending">Vzostupne</string>
 

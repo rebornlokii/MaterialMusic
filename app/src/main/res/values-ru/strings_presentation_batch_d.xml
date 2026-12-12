@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Громкость</string>
 
-    <string name="presentation_batch_d_max_albums_selection">Можно выбрать не более %1$d альбомов</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Это объединит %1$d выбранных плейлистов в один.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Объединённый плейлист</string>

@@ -104,8 +104,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Âm lượng</string>
 
-    <string name="presentation_batch_d_max_albums_selection">Bạn có thể chọn tối đa %1$d album</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Thao tác này sẽ hợp nhất %1$d danh sách phát đã chọn thành một.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Danh sách phát hợp nhất</string>

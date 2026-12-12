@@ -4,6 +4,14 @@
 
     <string name="action_play_all">Putar semua</string>
 
+    <string name="album_sel_count">%1$d ALBUM</string>
+
+    <string name="album_sel_limit">Batas: %1$d album per pilihan.</string>
+
+    <string name="album_sel_queue_hint">Antrekan + putar menghormati urutan pilihan Anda.</string>
+
+    <string name="album_sel_selected">terpilih</string>
+
     <string name="cd_add_all_to_queue">Tambahkan semua ke antrean</string>
 
     <string name="cd_add_selected_albums_to_queue">Tambahkan album terpilih ke antrean</string>
@@ -28,6 +36,18 @@
 
     <string name="cd_unlike_all">Batal sukai semua</string>
 
+    <string name="list_cd_album_art_for">Sampul album untuk %1$s</string>
+
+    <string name="list_cd_more_for_title">Opsi lainnya untuk %1$s</string>
+
+    <string name="list_cd_playing">Memutar</string>
+
+    <string name="list_cd_selected">Terpilih</string>
+
+    <string name="list_song_artist_album">%1$s • %2$s</string>
+
+    <string name="max_albums_selection">Anda dapat memilih hingga %1$d album</string>
+
     <string name="multi_selection_genres_count_upper">%1$d GENRE</string>
 
     <string name="multi_selection_genres_queue_hint">Lakukan operasi batch pada semua lagu dalam genre ini.</string>
@@ -37,4 +57,22 @@
     <string name="multi_selection_selected">terpilih</string>
 
     <string name="multi_selection_songs_count_upper">%1$d LAGU</string>
+
+    <string name="selection_all">Semua</string>
+
+    <string name="selection_cd_like">Sukai terpilih</string>
+
+    <string name="selection_cd_more">Opsi lainnya</string>
+
+    <string name="selection_cd_share">Bagikan terpilih</string>
+
+    <string name="selection_deselect">Batal pilih</string>
+
+    <string name="selection_n_songs">lagu terpilih</string>
+
+    <string name="selection_one_song">lagu terpilih</string>
+
+    <string name="selection_overflow_count">+%1$d</string>
+
+    <string name="selection_play">Putar</string>
 </resources>

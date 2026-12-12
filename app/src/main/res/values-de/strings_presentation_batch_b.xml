@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Eigenes Genre hinzufügen</string>
 
-    <string name="presentation_batch_b_add_songs">Songs hinzufügen</string>
-
     <string name="presentation_batch_b_clear">Löschen</string>
 
     <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
@@ -33,16 +31,6 @@
     <string name="presentation_batch_b_date_today">Heute</string>
 
     <string name="presentation_batch_b_date_yesterday">Gestern</string>
-
-    <string name="presentation_batch_b_delete_playlist">Playlist loeschen</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Diese Playlist wirklich löschen?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Playlist löschen?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Playlist bearbeiten</string>
-
-    <string name="presentation_batch_b_export_playlist">Playlist exportieren</string>
 
     <string name="presentation_batch_b_genre_label_format">Genre: %1$s</string>
 
@@ -58,21 +46,7 @@
 
     <string name="presentation_batch_b_new_genre">Neues Genre</string>
 
-    <string name="presentation_batch_b_new_name">Neuer Name</string>
-
-    <string name="presentation_batch_b_play_it">Abspielen</string>
-
     <string name="presentation_batch_b_play_latest">Neueste abspielen</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">\"Songs hinzufügen\" antippen, um zu beginnen.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">Dieser Ordner enthält keine Songs.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Noch passen keine Songs zu dieser Smart-Regel.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Diese Playlist ist leer.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Playlist-Optionen</string>
 
     <string name="presentation_batch_b_queue_recently_played">Zuletzt gespielt</string>
 
@@ -88,15 +62,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Zuletzt gespielt</string>
 
-    <string name="presentation_batch_b_remove_songs">Songs entfernen</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Playlist umbenennen</string>
-
     <string name="presentation_batch_b_reorder">Sortieren</string>
-
-    <string name="presentation_batch_b_reorder_song">Song verschieben</string>
-
-    <string name="presentation_batch_b_reorder_songs">Songs neu anordnen</string>
 
     <string name="presentation_batch_b_search_songs_label">Songs suchen</string>
 
@@ -106,12 +72,8 @@
 
     <string name="presentation_batch_b_select_icon">Icon auswählen</string>
 
-    <string name="presentation_batch_b_set_default_transition">Standardübergang festlegen</string>
-
     <plurals name="presentation_batch_b_songs_dot_duration">
         <item quantity="one">%1$d Song • %2$s</item>
         <item quantity="other">%1$d Songs • %2$s</item>
     </plurals>
-
-    <string name="presentation_batch_b_sort_songs">Songs sortieren</string>
 </resources>

@@ -100,8 +100,6 @@
 
     <string name="presentation_batch_d_mashup_volume">Hlasitost</string>
 
-    <string name="presentation_batch_d_max_albums_selection">Můžete vybrat nejvýše %1$d alb</string>
-
     <string name="presentation_batch_d_merge_playlists_body">Vybrané playlisty (%1$d) se sloučí do jednoho.</string>
 
     <string name="presentation_batch_d_merge_playlists_placeholder">Sloučený playlist</string>

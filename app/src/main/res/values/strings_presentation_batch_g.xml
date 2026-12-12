@@ -130,14 +130,6 @@
 
     <string name="device_capabilities_unknown_short">--</string>
 
-    <string name="presentation_batch_g_album_sel_count">%1$d ALBUMS</string>
-
-    <string name="presentation_batch_g_album_sel_limit">Limit: %1$d albums per selection.</string>
-
-    <string name="presentation_batch_g_album_sel_queue_hint">Queue + play respects your selection order.</string>
-
-    <string name="presentation_batch_g_album_sel_selected">selected</string>
-
     <string name="presentation_batch_g_app_name" translatable="false">Meloa</string>
 
     <string name="presentation_batch_g_app_tagline">Music Player</string>
@@ -636,16 +628,6 @@ Backslash (\) can be used to escape character delimiters.</string>
 
     <string name="presentation_batch_g_genre_sort_title_opt">Title</string>
 
-    <string name="presentation_batch_g_list_cd_album_art_for">Album art for %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_more_for_title">More options for %1$s</string>
-
-    <string name="presentation_batch_g_list_cd_playing">Playing</string>
-
-    <string name="presentation_batch_g_list_cd_selected">Selected</string>
-
-    <string name="presentation_batch_g_list_song_artist_album">%1$s • %2$s</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Lyrics options</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Static</string>
@@ -687,24 +669,6 @@ Backslash (\) can be used to escape character delimiters.</string>
     <string name="presentation_batch_g_presets_saved_title">Saved Presets</string>
 
     <string name="presentation_batch_g_recently_played_title">Recently Played</string>
-
-    <string name="presentation_batch_g_selection_all">All</string>
-
-    <string name="presentation_batch_g_selection_cd_like">Like selected</string>
-
-    <string name="presentation_batch_g_selection_cd_more">More options</string>
-
-    <string name="presentation_batch_g_selection_cd_share">Share selected</string>
-
-    <string name="presentation_batch_g_selection_deselect">Deselect</string>
-
-    <string name="presentation_batch_g_selection_n_songs">songs selected</string>
-
-    <string name="presentation_batch_g_selection_one_song">song selected</string>
-
-    <string name="presentation_batch_g_selection_overflow_count">+%1$d</string>
-
-    <string name="presentation_batch_g_selection_play">Play</string>
 
     <string name="presentation_batch_g_sort_ascending">Ascending</string>
 

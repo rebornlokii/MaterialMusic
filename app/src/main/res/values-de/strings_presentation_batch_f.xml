@@ -12,12 +12,6 @@
 
     <string name="presentation_batch_f_accuracy_summary_subtle">%1$d • Subtil</string>
 
-    <string name="presentation_batch_f_add_songs">Songs hinzufügen</string>
-
-    <string name="presentation_batch_f_adjust_cover_hint">Nutze Gesten zum Zoomen und Verschieben</string>
-
-    <string name="presentation_batch_f_adjust_cover_title">Cover-Bild anpassen</string>
-
     <string name="presentation_batch_f_album_art_quality_high_line">Hoch (800px) – Beste Qualität</string>
 
     <string name="presentation_batch_f_album_art_quality_low_line">Niedrig (256px) – Bessere Performance</string>
@@ -28,21 +22,11 @@
 
     <string name="presentation_batch_f_apply">Anwenden</string>
 
-    <string name="presentation_batch_f_auto_generated_collage">Automatisch generierte Collage</string>
-
-    <string name="presentation_batch_f_background_color">Hintergrundfarbe</string>
-
-    <string name="presentation_batch_f_cd_add_photo">Foto hinzufügen</string>
-
-    <string name="presentation_batch_f_cd_back_or_cancel">Zurück oder Abbrechen</string>
-
     <string name="presentation_batch_f_cd_close">Schließen</string>
 
     <string name="presentation_batch_f_cd_refresh_lyrics">Lyrics aktualisieren</string>
 
     <string name="presentation_batch_f_cd_selected">Ausgewählt</string>
-
-    <string name="presentation_batch_f_change">Ändern</string>
 
     <string name="presentation_batch_f_color_accuracy_subtitle">0 = aktuelle Einstellung. Höhere Werte = näher am dominanten Cover-Farbton.</string>
 
@@ -50,23 +34,7 @@
 
     <string name="presentation_batch_f_colors_title">Farben</string>
 
-    <string name="presentation_batch_f_corner_radius">Eckenradius</string>
-
-    <string name="presentation_batch_f_create">Erstellen</string>
-
-    <string name="presentation_batch_f_creation_mode_manual">Manuell</string>
-
-    <string name="presentation_batch_f_creation_mode_smart">Smart</string>
-
-    <string name="presentation_batch_f_curve">Kurve</string>
-
-    <string name="presentation_batch_f_done">Fertig</string>
-
     <string name="presentation_batch_f_dot_space_suffix"> · %1$s</string>
-
-    <string name="presentation_batch_f_edit_cover_title">Cover bearbeiten</string>
-
-    <string name="presentation_batch_f_edit_playlist">Playlist bearbeiten</string>
 
     <string name="presentation_batch_f_exp_album_art_resolution">Cover-Auflösung</string>
 
@@ -158,14 +126,6 @@
 
     <string name="presentation_batch_f_full_rescan">Vollständiger Rescan</string>
 
-    <string name="presentation_batch_f_icon_symbol">Icon-Symbol</string>
-
-    <string name="presentation_batch_f_new_playlist">Neue Playlist</string>
-
-    <string name="presentation_batch_f_new_smart_playlist">Neue Smart-Playlist</string>
-
-    <string name="presentation_batch_f_next">Weiter</string>
-
     <string name="presentation_batch_f_palette_label_expressive">Expressive</string>
 
     <string name="presentation_batch_f_palette_label_fruit_salad">Fruit Salad</string>
@@ -188,12 +148,6 @@
 
     <string name="presentation_batch_f_percent">%1$d%%</string>
 
-    <string name="presentation_batch_f_pick_image">Bild auswählen</string>
-
-    <string name="presentation_batch_f_playlist_name_label">Playlist-Name</string>
-
-    <string name="presentation_batch_f_playlist_name_placeholder">Mein toller Mix</string>
-
     <string name="presentation_batch_f_rebuild_database">Datenbank neu aufbauen</string>
 
     <string name="presentation_batch_f_refresh_library_subtitle">Bibliothek auf neue und geänderte Dateien scannen.</string>
@@ -205,40 +159,6 @@
     <string name="presentation_batch_f_refresh_lyrics_subtitle">Lyrics für alle Songs automatisch über lrclib laden.</string>
 
     <string name="presentation_batch_f_refresh_lyrics_title">Lyrics aktualisieren</string>
-
-    <string name="presentation_batch_f_remove">Entfernen</string>
-
-    <string name="presentation_batch_f_rotation">Rotation</string>
-
-    <string name="presentation_batch_f_save">Speichern</string>
-
-    <string name="presentation_batch_f_scale">Skalierung</string>
-
-    <string name="presentation_batch_f_shape_parameters">Formparameter</string>
-
-    <string name="presentation_batch_f_shape_style">Formstil</string>
-
-    <string name="presentation_batch_f_sides">Seiten</string>
-
-    <string name="presentation_batch_f_smart_rule">Smart-Regel</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_subtitle">Lieblingstitel, die du schon länger nicht mehr gespielt hast.</string>
-
-    <string name="presentation_batch_f_smart_rule_forgotten_favorites_title">Vergessene Favoriten</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_subtitle">Kürzlich hinzugefügte Titel mit wenig Wiedergaben.</string>
-
-    <string name="presentation_batch_f_smart_rule_new_gems_title">Neue Perlen</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_subtitle">Songs, die du zuletzt gehört hast.</string>
-
-    <string name="presentation_batch_f_smart_rule_recently_played_title">Zuletzt gespielt</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_subtitle">Deine am häufigsten gespielten Titel.</string>
-
-    <string name="presentation_batch_f_smart_rule_top_played_title">Meistgespielt</string>
-
-    <string name="presentation_batch_f_smoothness">Glätte</string>
 
     <string name="presentation_batch_f_status_bullet_step">%1$s • %2$s</string>
 
@@ -261,12 +181,6 @@
     <string name="presentation_batch_f_sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
 
     <string name="presentation_batch_f_sync_progress_indeterminate">%1$s…</string>
-
-    <string name="presentation_batch_f_tab_default">Standard</string>
-
-    <string name="presentation_batch_f_tab_icon">Icon</string>
-
-    <string name="presentation_batch_f_tab_image">Bild</string>
 
     <string name="presentation_batch_f_unknown_short">\?</string>
 </resources>

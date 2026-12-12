@@ -237,7 +237,7 @@ fun SearchScreen(
 
     val showMaxAlbumsToast: () -> Unit = {
         playerViewModel.sendToast(
-            context.getString(R.string.presentation_batch_d_max_albums_selection, MAX_ALBUM_MULTI_SELECTION)
+            context.getString(R.string.max_albums_selection, MAX_ALBUM_MULTI_SELECTION)
         )
     }
     val toggleAlbumSelection: (Album) -> Unit = { album ->

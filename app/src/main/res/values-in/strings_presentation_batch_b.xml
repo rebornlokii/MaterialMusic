@@ -20,8 +20,6 @@
 
     <string name="presentation_batch_b_add_custom_genre_title">Tambah Genre Kustom</string>
 
-    <string name="presentation_batch_b_add_songs">Tambah lagu</string>
-
     <string name="presentation_batch_b_clear">Bersihkan</string>
 
     <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
@@ -33,16 +31,6 @@
     <string name="presentation_batch_b_date_today">Hari ini</string>
 
     <string name="presentation_batch_b_date_yesterday">Kemarin</string>
-
-    <string name="presentation_batch_b_delete_playlist">Hapus playlist</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_body">Apakah Anda yakin ingin menghapus playlist ini?</string>
-
-    <string name="presentation_batch_b_delete_playlist_confirm_title">Hapus playlist?</string>
-
-    <string name="presentation_batch_b_edit_playlist">Edit playlist</string>
-
-    <string name="presentation_batch_b_export_playlist">Ekspor Playlist</string>
 
     <string name="presentation_batch_b_genre_label_format">Genre: %1$s</string>
 
@@ -58,21 +46,7 @@
 
     <string name="presentation_batch_b_new_genre">Genre Baru</string>
 
-    <string name="presentation_batch_b_new_name">Nama baru</string>
-
-    <string name="presentation_batch_b_play_it">Putar</string>
-
     <string name="presentation_batch_b_play_latest">Putar terbaru</string>
-
-    <string name="presentation_batch_b_playlist_empty_add_hint">Ketuk \'Tambah Lagu\' untuk memulai.</string>
-
-    <string name="presentation_batch_b_playlist_empty_folder_body">Folder ini tidak berisi lagu.</string>
-
-    <string name="presentation_batch_b_playlist_empty_smart_body">Belum ada lagu yang cocok dengan aturan pintar ini.</string>
-
-    <string name="presentation_batch_b_playlist_empty_title">Playlist ini kosong.</string>
-
-    <string name="presentation_batch_b_playlist_options_title">Opsi playlist</string>
 
     <string name="presentation_batch_b_queue_recently_played">Baru-baru Ini Diputar</string>
 
@@ -88,15 +62,7 @@
 
     <string name="presentation_batch_b_recently_played_title">Baru-baru Ini Diputar</string>
 
-    <string name="presentation_batch_b_remove_songs">Hapus lagu</string>
-
-    <string name="presentation_batch_b_rename_playlist_dialog_title">Ubah Nama Playlist</string>
-
     <string name="presentation_batch_b_reorder">Urutkan ulang</string>
-
-    <string name="presentation_batch_b_reorder_song">Urutkan ulang lagu</string>
-
-    <string name="presentation_batch_b_reorder_songs">Urutkan ulang lagu</string>
 
     <string name="presentation_batch_b_search_songs_label">Cari lagu</string>
 
@@ -106,12 +72,8 @@
 
     <string name="presentation_batch_b_select_icon">Pilih Ikon</string>
 
-    <string name="presentation_batch_b_set_default_transition">Atur transisi default</string>
-
     <plurals name="presentation_batch_b_songs_dot_duration">
         <item quantity="one">%1$d lagu • %2$s</item>
         <item quantity="other">%1$d lagu • %2$s</item>
     </plurals>
-
-    <string name="presentation_batch_b_sort_songs">Urutkan Lagu</string>
 </resources>
