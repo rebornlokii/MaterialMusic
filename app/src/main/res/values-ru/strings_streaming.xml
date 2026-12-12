@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Не удалось синхронизировать избранное с Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Двусторонняя синхронизация понравившихся треков с избранным Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Избранное синхронизировано с Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Синхронизация избранного</string>
+</resources>

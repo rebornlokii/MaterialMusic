@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="other">Apakah Anda yakin ingin menghapus %d playlist?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="other">Hapus %d playlist?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Mengekspor %1$d playlist ke %2$s</item>
+        <item quantity="other">Mengekspor %1$d playlist ke %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d lagu ditambahkan ke favorit</item>
+        <item quantity="other">%d lagu ditambahkan ke favorit</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d lagu ditambahkan ke antrean</item>
+        <item quantity="other">%d lagu ditambahkan ke antrean</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d lagu dihapus dari favorit</item>
+        <item quantity="other">%d lagu dihapus dari favorit</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d lagu akan diputar berikutnya</item>
+        <item quantity="other">%d lagu akan diputar berikutnya</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Gagal mengekspor: %1$s</string>
+
+    <string name="playlist_none_to_export">Tidak ada playlist untuk diekspor</string>
+
+    <string name="playlist_none_to_share">Tidak ada playlist untuk dibagikan</string>
+
+    <string name="playlist_not_found">Playlist tidak ditemukan.</string>
+
+    <string name="playlist_restored_toast">Daftar putar dipulihkan</string>
+
+    <string name="playlist_share_chooser_title">Bagikan playlist</string>
+
+    <string name="playlist_share_failed">Gagal berbagi: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Membagikan %d playlist</item>
+        <item quantity="other">Membagikan %d playlist</item>
+    </plurals>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Text skladby se nepodařilo stáhnout</string>
+
+    <string name="failed_to_search_for_lyrics">Text skladby se nepodařilo vyhledat</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Vždy nabídne výběr místo automatického použití první shody</string>
+
+    <string name="fetch_lyrics_show_options_title">Zobrazit možnosti výběru textu</string>
+
+    <string name="found_n_matches_format">Počet nalezených shod: %d</string>
+
+    <string name="loading_lyrics">Načítání textu skladby…</string>
+
+    <string name="local_lrc_already_available">Místní soubor s textem (.lrc) byl nalezen. Vyhledávání na internetu bylo přeskočeno.</string>
+
+    <string name="lyrics">Text skladby</string>
+
+    <string name="lyrics_already_available">Text je už k dispozici. Vyhledávání na internetu bylo přeskočeno.</string>
+
+    <string name="lyrics_custom_search_hint">Text skladby se nepodařilo najít automaticky. Zkuste upravit název nebo interpreta a spustit ruční hledání.</string>
+
+    <string name="lyrics_embedded_already_available">Skladba už obsahuje vložený text. Vyhledávání na internetu bylo přeskočeno.</string>
+
+    <string name="lyrics_fetch_timeout">Vypršel časový limit připojení. Zkontrolujte připojení k internetu.</string>
+
+    <string name="lyrics_network_error">Chyba sítě. Zkontrolujte připojení k internetu.</string>
+
+    <string name="lyrics_not_found">Text skladby se nenašel</string>
+
+    <string name="lyrics_provided_by">Zdroj textu:</string>
+
+    <string name="lyrics_remote_disabled">Online texty skladeb jsou v nastavení vypnuté.</string>
+
+    <string name="lyrics_save_failed">Text skladby se nepodařilo uložit</string>
+
+    <string name="lyrics_saved_successfully">Text skladby byl uložen</string>
+
+    <string name="lyrics_server_error">Chyba serveru (kód %d). Zkuste to později.</string>
+
+    <string name="no_lyrics_to_save">Není k dispozici žádný text k uložení</string>
+
+    <string name="reset_imported_lyrics">Odstranit importované texty skladeb</string>
+
+    <string name="save_lyrics_dialog_message">Vyberte verzi, kterou chcete uložit:</string>
+
+    <string name="save_lyrics_dialog_title">Uložit text skladby</string>
+
+    <string name="save_plain_lyrics">Prostý (jen text)</string>
+
+    <string name="save_synced_lyrics">Synchronizovaný (s časovými značkami)</string>
+
+    <string name="search_lyrics_online_prompt">Chcete vyhledat text skladby na internetu?</string>
+
+    <string name="searched_for_x_format">Hledaný výraz: „%s“</string>
+
+    <string name="searching_lyrics">Vyhledávání textu skladby…</string>
+</resources>

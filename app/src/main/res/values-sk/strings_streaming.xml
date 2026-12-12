@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Nepodarilo sa synchronizovať obľúbené s Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Obojsmerná synchronizácia obľúbených skladieb s Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Obľúbené synchronizované s Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Synchronizovať obľúbené</string>
+</resources>

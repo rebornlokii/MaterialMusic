@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Êtes-vous sûr de vouloir supprimer %d liste de lecture ?</item>
+        <item quantity="many">Êtes-vous sûr de vouloir supprimer %d listes de lecture ?</item>
+        <item quantity="other">Êtes-vous sûr de vouloir supprimer %d listes de lecture ?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Supprimer %d liste de lecture ?</item>
+        <item quantity="many">Supprimer %d listes de lecture ?</item>
+        <item quantity="other">Supprimer %d listes de lecture ?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Exporté %1$d playlist vers %2$s</item>
+        <item quantity="other">Exporté %1$d playlists vers %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d chanson ajoutée aux favoris</item>
+        <item quantity="other">%d chansons ajoutées aux favoris</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d chanson ajoutée à la file d\'attente</item>
+        <item quantity="other">%d chansons ajoutées à la file d\'attente</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d chanson retirée des favoris</item>
+        <item quantity="other">%d chansons retirées des favoris</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d chanson sera lue ensuite</item>
+        <item quantity="other">%d chansons seront lues ensuite</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Export failed: %1$s</string>
+
+    <string name="playlist_none_to_export">Aucune playlist à exporter</string>
+
+    <string name="playlist_none_to_share">Aucune playlist à partager</string>
+
+    <string name="playlist_not_found">Liste de lecture non trouvée.</string>
+
+    <string name="playlist_restored_toast">Playlist restaurée</string>
+
+    <string name="playlist_share_chooser_title">Partager les playlists</string>
+
+    <string name="playlist_share_failed">Échec du partage : %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Partage de %d playlist</item>
+        <item quantity="other">Partage de %d playlists</item>
+    </plurals>
+</resources>

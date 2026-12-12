@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">ID album tidak ditemukan</string>
+
+    <string name="album_not_found">Album tidak ditemukan</string>
+
+    <string name="artist_id_not_found">ID artis tidak ditemukan</string>
+
+    <string name="could_not_find_artist">Tidak dapat menemukan artis</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Hapus %d lagu?</item>
+        <item quantity="other">Hapus %d lagu?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Lagu-lagu ini akan dihapus secara permanen dari perangkat Anda dan tidak dapat dipulihkan.</string>
+
+    <string name="disc_number_header">Disc %d</string>
+
+    <string name="error_loading_album">Kesalahan memuat data album: %s</string>
+
+    <string name="error_loading_artist">Kesalahan memuat data artis: %s</string>
+
+    <string name="invalid_album_id">ID album tidak valid</string>
+
+    <string name="invalid_artist_id">ID artis tidak valid</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d file dihapus</item>
+        <item quantity="other">%d file dihapus</item>
+    </plurals>
+
+    <string name="no_valid_songs">Tidak ditemukan lagu yang valid untuk diputar</string>
+
+    <string name="unknown_album">Album tidak dikenal</string>
+
+    <string name="unknown_artist">Artis tidak dikenal</string>
+
+    <string name="unknown_song_title">Trek tidak dikenal</string>
+</resources>

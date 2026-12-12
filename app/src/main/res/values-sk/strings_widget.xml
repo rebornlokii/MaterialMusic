@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="glance_widget_description">Miniaplikácia sa prispôsobí dostupnému priestoru</string>
+
+    <string name="widget_bar_4x1_desc">Kompaktný panel prehrávača</string>
+
+    <string name="widget_control_4x2_desc">Úplné ovládanie vrátane náhodného prehrávania a opakovania</string>
+
+    <string name="widget_grid_2x2_desc">Jednoduchý štvorcový prehrávač</string>
+</resources>

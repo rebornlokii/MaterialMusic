@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Bản sao lưu không hợp lệ: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Đang chuẩn bị sao lưu…</string>
+
+    <string name="backup_progress_preparing_restore">Đang chuẩn bị khôi phục…</string>
+
+    <string name="backup_progress_starting_backup_task">Đang bắt đầu sao lưu…</string>
+
+    <string name="backup_progress_starting_task">Đang bắt đầu sao lưu…</string>
+
+    <string name="data_exported_successfully">Đã xuất dữ liệu thành công</string>
+
+    <string name="data_restored_successfully">Đã khôi phục dữ liệu thành công</string>
+
+    <string name="export_failed_format">Xuất dữ liệu thất bại: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Khôi phục hoàn tất nhưng có một số vấn đề</string>
+
+    <string name="restore_completed_success">Khôi phục dữ liệu thành công</string>
+
+    <string name="restore_could_not_complete">Không thể hoàn tất khôi phục: %1$s</string>
+
+    <string name="restore_failed_format">Khôi phục thất bại: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Đã khôi phục, lỗi một số mục: %1$s</string>
+</resources>

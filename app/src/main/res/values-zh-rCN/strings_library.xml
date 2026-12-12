@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">未找到该专辑ID</string>
+
+    <string name="album_not_found">未找到专辑</string>
+
+    <string name="artist_id_not_found">未找到该歌手ID</string>
+
+    <string name="could_not_find_artist">找不到该歌手</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="other">确定删除 %d 首歌曲？</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">这些歌曲将从设备永久删除，无法恢复！</string>
+
+    <string name="disc_number_header">第 %d 碟</string>
+
+    <string name="error_loading_album">加载专辑数据出错：%s</string>
+
+    <string name="error_loading_artist">加载歌手数据出错：%s</string>
+
+    <string name="invalid_album_id">无效的专辑ID</string>
+
+    <string name="invalid_artist_id">无效的歌手ID</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="other">已删除 %d 个文件</item>
+    </plurals>
+
+    <string name="no_valid_songs">没有可播放的歌曲</string>
+
+    <string name="unknown_album">未知专辑</string>
+
+    <string name="unknown_artist">未知歌手</string>
+
+    <string name="unknown_song_title">未知曲目</string>
+</resources>

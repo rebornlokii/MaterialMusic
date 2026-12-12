@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">Albüm kimliği bulunamadı</string>
+
+    <string name="album_not_found">Albüm bulunamadı</string>
+
+    <string name="artist_id_not_found">Sanatçı kimliği bulunamadı</string>
+
+    <string name="could_not_find_artist">Sanatçı bulunamadı</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">%d şarkı silinsin mi?</item>
+        <item quantity="other">%d şarkı silinsin mi?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Bu şarkılar cihazınızdan kalıcı olarak silinecektir ve geri getirilemez.</string>
+
+    <string name="disc_number_header">Disk %d</string>
+
+    <string name="error_loading_album">Albüm verileri yüklenirken hata oluştu: %s</string>
+
+    <string name="error_loading_artist">Sanatçı verileri yüklenirken hata oluştu: %s</string>
+
+    <string name="invalid_album_id">Geçersiz albüm kimliği</string>
+
+    <string name="invalid_artist_id">Geçersiz sanatçı kimliği</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d dosya silindi</item>
+        <item quantity="other">%d dosya silindi</item>
+    </plurals>
+
+    <string name="no_valid_songs">Oynatılacak geçerli şarkı bulunamadı</string>
+
+    <string name="unknown_album">Bilinmeyen albüm</string>
+
+    <string name="unknown_artist">Bilinmeyen sanatçı</string>
+
+    <string name="unknown_song_title">Bilinmeyen parça</string>
+</resources>

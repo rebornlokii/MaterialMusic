@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Gagal mengambil lirik dari server</string>
+
+    <string name="failed_to_search_for_lyrics">Gagal mencari lirik</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Selalu buka pemilih alih-alih menerapkan kecocokan pertama secara otomatis</string>
+
+    <string name="fetch_lyrics_show_options_title">Tampilkan opsi lirik</string>
+
+    <string name="found_n_matches_format">Ditemukan %d kecocokan</string>
+
+    <string name="loading_lyrics">Memuat lirik…</string>
+
+    <string name="local_lrc_already_available">Lirik lokal (.lrc) sudah ditemukan. Pengambilan online dilewati.</string>
+
+    <string name="lyrics">Lirik</string>
+
+    <string name="lyrics_already_available">Lirik sudah tersedia. Pengambilan online dilewati.</string>
+
+    <string name="lyrics_custom_search_hint">Kami tidak dapat menemukan lirik secara otomatis. Anda dapat mengedit judul atau artis dan mencoba mencari secara manual.</string>
+
+    <string name="lyrics_embedded_already_available">Lirik yang tertanam sudah ditemukan. Pengambilan online dilewati.</string>
+
+    <string name="lyrics_fetch_timeout">Koneksi habis waktu. Silakan periksa koneksi internet Anda.</string>
+
+    <string name="lyrics_network_error">Kesalahan jaringan. Silakan periksa koneksi internet Anda.</string>
+
+    <string name="lyrics_not_found">Lirik tidak ditemukan</string>
+
+    <string name="lyrics_provided_by">Lirik disediakan oleh</string>
+
+    <string name="lyrics_remote_disabled">Lirik online dinonaktifkan di pengaturan.</string>
+
+    <string name="lyrics_save_failed">Gagal menyimpan lirik</string>
+
+    <string name="lyrics_saved_successfully">Lirik berhasil disimpan</string>
+
+    <string name="lyrics_server_error">Kesalahan server (kode %d). Silakan coba lagi nanti.</string>
+
+    <string name="no_lyrics_to_save">Tidak ada lirik yang tersedia untuk disimpan</string>
+
+    <string name="reset_imported_lyrics">Reset lirik yang diimpor</string>
+
+    <string name="save_lyrics_dialog_message">Pilih versi yang ingin disimpan:</string>
+
+    <string name="save_lyrics_dialog_title">Simpan Lirik</string>
+
+    <string name="save_plain_lyrics">Biasa (hanya teks)</string>
+
+    <string name="save_synced_lyrics">Synced (dengan timestamp)</string>
+
+    <string name="search_lyrics_online_prompt">Apakah Anda ingin mencari lirik secara online?</string>
+
+    <string name="searched_for_x_format">Mencari \"%s\"</string>
+
+    <string name="searching_lyrics">Mencari lirik…</string>
+</resources>

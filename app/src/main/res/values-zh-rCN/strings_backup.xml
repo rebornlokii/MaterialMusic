@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">备份文件无效：%1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">版本 %1$d</string>
+
+    <string name="backup_progress_preparing_backup">正在准备备份</string>
+
+    <string name="backup_progress_preparing_restore">正在准备恢复</string>
+
+    <string name="backup_progress_starting_backup_task">开始备份任务</string>
+
+    <string name="backup_progress_starting_task">开始恢复任务</string>
+
+    <string name="data_exported_successfully">数据导出成功</string>
+
+    <string name="data_restored_successfully">数据恢复成功</string>
+
+    <string name="export_failed_format">导出失败：%1$s</string>
+
+    <string name="restore_completed_partial_issues">恢复完成，但存在部分未解决问题</string>
+
+    <string name="restore_completed_success">备份恢复成功</string>
+
+    <string name="restore_could_not_complete">无法完成恢复：%1$s</string>
+
+    <string name="restore_failed_format">恢复失败：%1$s</string>
+
+    <string name="restore_partial_unresolved_format">恢复完成，部分项目处理失败：%1$s</string>
+</resources>

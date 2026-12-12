@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Gagal menyinkronkan favorit dengan Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Sinkronisasi dua arah lagu yang disukai dengan favorit Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Favorit disinkronkan dengan Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Sinkronkan favorit</string>
+</resources>

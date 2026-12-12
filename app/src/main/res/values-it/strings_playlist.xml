@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Sei sicuro di voler eliminare %d playlist?</item>
+        <item quantity="many">Sei sicuro di voler eliminare %d playlist?</item>
+        <item quantity="other">Sei sicuro di voler eliminare %d playlist?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Eliminare %d playlist?</item>
+        <item quantity="many">Eliminare %d playlist?</item>
+        <item quantity="other">Eliminare %d playlist?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Esportata %1$d playlist in %2$s</item>
+        <item quantity="other">Esportate %1$d playlist in %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d brano aggiunto ai preferiti</item>
+        <item quantity="other">%d brani aggiunti ai preferiti</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d brano aggiunto alla coda</item>
+        <item quantity="other">%d brani aggiunti alla coda</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d brano rimosso dai preferiti</item>
+        <item quantity="other">%d brani rimossi dai preferiti</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d brano sarà riprodotto dopo</item>
+        <item quantity="other">%d brani saranno riprodotti dopo</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Esportazione non riuscita: %1$s</string>
+
+    <string name="playlist_none_to_export">Nessuna playlist da esportare</string>
+
+    <string name="playlist_none_to_share">Nessuna playlist da condividere</string>
+
+    <string name="playlist_not_found">Playlist non trovata.</string>
+
+    <string name="playlist_restored_toast">Playlist ripristinata</string>
+
+    <string name="playlist_share_chooser_title">Condividi playlist</string>
+
+    <string name="playlist_share_failed">Condivisione non riuscita: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Condivisione di %d playlist in corso</item>
+        <item quantity="other">Condivisione di %d playlist in corso</item>
+    </plurals>
+</resources>

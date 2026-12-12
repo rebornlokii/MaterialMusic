@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Backup non valido: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Preparazione del backup</string>
+
+    <string name="backup_progress_preparing_restore">Preparazione del ripristino</string>
+
+    <string name="backup_progress_starting_backup_task">Avvio del processo di backup.</string>
+
+    <string name="backup_progress_starting_task">Avvio del processo di ripristino.</string>
+
+    <string name="data_exported_successfully">Dati esportati correttamente</string>
+
+    <string name="data_restored_successfully">Dati ripristinati correttamente</string>
+
+    <string name="export_failed_format">Esportazione non riuscita: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Ripristino completato con alcuni problemi non risolti.</string>
+
+    <string name="restore_completed_success">Backup ripristinato correttamente</string>
+
+    <string name="restore_could_not_complete">Impossibile completare il ripristino: %1$s</string>
+
+    <string name="restore_failed_format">Ripristino non riuscito: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Ripristino completato con problemi non risolti. Errore: %1$s</string>
+</resources>

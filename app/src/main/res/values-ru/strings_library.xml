@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">ID альбома не найден</string>
+
+    <string name="album_not_found">Альбом не найден</string>
+
+    <string name="artist_id_not_found">ID исполнителя не найден</string>
+
+    <string name="could_not_find_artist">Не удалось найти исполнителя</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Удалить %d трек?</item>
+        <item quantity="few">Удалить %d трека?</item>
+        <item quantity="many">Удалить %d треков?</item>
+        <item quantity="other">Удалить %d треков?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Эти треки будут безвозвратно удалены с устройства и не могут быть восстановлены.</string>
+
+    <string name="disc_number_header">Диск %d</string>
+
+    <string name="error_loading_album">Ошибка загрузки данных альбома: %s</string>
+
+    <string name="error_loading_artist">Ошибка загрузки данных исполнителя: %s</string>
+
+    <string name="invalid_album_id">Недопустимый ID альбома</string>
+
+    <string name="invalid_artist_id">Недопустимый ID исполнителя</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d файл удалён</item>
+        <item quantity="few">%d файла удалено</item>
+        <item quantity="many">%d файлов удалено</item>
+        <item quantity="other">%d файлов удалено</item>
+    </plurals>
+
+    <string name="no_valid_songs">Не найдено доступных для воспроизведения треков</string>
+
+    <string name="unknown_album">Неизвестный альбом</string>
+
+    <string name="unknown_artist">Неизвестный исполнитель</string>
+
+    <string name="unknown_song_title">Неизвестный трек</string>
+</resources>

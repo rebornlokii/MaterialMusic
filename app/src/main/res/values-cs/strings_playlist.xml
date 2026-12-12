@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Opravdu chcete smazat %d playlist?</item>
+        <item quantity="few">Opravdu chcete smazat %d playlisty?</item>
+        <item quantity="many">Opravdu chcete smazat %d playlistu?</item>
+        <item quantity="other">Opravdu chcete smazat %d playlistů?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Smazat %d playlist?</item>
+        <item quantity="few">Smazat %d playlisty?</item>
+        <item quantity="many">Smazat %d playlistu?</item>
+        <item quantity="other">Smazat %d playlistů?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Do %2$s byl exportován %1$d playlist</item>
+        <item quantity="few">Do %2$s byly exportovány %1$d playlisty</item>
+        <item quantity="many">Do %2$s bylo exportováno %1$d playlistu</item>
+        <item quantity="other">Do %2$s bylo exportováno %1$d playlistů</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d skladba byla přidána do oblíbených</item>
+        <item quantity="few">%d skladby byly přidány do oblíbených</item>
+        <item quantity="many">%d skladby bylo přidáno do oblíbených</item>
+        <item quantity="other">%d skladeb bylo přidáno do oblíbených</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">Do fronty byla přidána %d skladba</item>
+        <item quantity="few">Do fronty byly přidány %d skladby</item>
+        <item quantity="many">Do fronty bylo přidáno %d skladby</item>
+        <item quantity="other">Do fronty bylo přidáno %d skladeb</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d skladba byla odebrána z oblíbených</item>
+        <item quantity="few">%d skladby byly odebrány z oblíbených</item>
+        <item quantity="many">%d skladby bylo odebráno z oblíbených</item>
+        <item quantity="other">%d skladeb bylo odebráno z oblíbených</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">Jako další se přehraje %d skladba</item>
+        <item quantity="few">Jako další se přehrají %d skladby</item>
+        <item quantity="many">Jako další se přehraje %d skladby</item>
+        <item quantity="other">Jako další se přehraje %d skladeb</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Export se nezdařil: %1$s</string>
+
+    <string name="playlist_none_to_export">Žádné playlisty k exportu</string>
+
+    <string name="playlist_none_to_share">Žádné playlisty ke sdílení</string>
+
+    <string name="playlist_not_found">Playlist se nenašel.</string>
+
+    <string name="playlist_restored_toast">Playlist byl obnoven</string>
+
+    <string name="playlist_share_chooser_title">Sdílet playlisty</string>
+
+    <string name="playlist_share_failed">Sdílení se nezdařilo: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Sdílení %d playlistu</item>
+        <item quantity="few">Sdílení %d playlistů</item>
+        <item quantity="many">Sdílení %d playlistu</item>
+        <item quantity="other">Sdílení %d playlistů</item>
+    </plurals>
+</resources>

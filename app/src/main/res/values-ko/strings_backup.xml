@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">유효하지 않은 백업: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">백업 준비 중</string>
+
+    <string name="backup_progress_preparing_restore">복구 준비 중</string>
+
+    <string name="backup_progress_starting_backup_task">백업 작업 시작 중.</string>
+
+    <string name="backup_progress_starting_task">복구 작업 시작 중.</string>
+
+    <string name="data_exported_successfully">데이터를 성공적으로 내보냈습니다</string>
+
+    <string name="data_restored_successfully">데이터가 성공적으로 복구되었습니다</string>
+
+    <string name="export_failed_format">내보내기 실패: %1$s</string>
+
+    <string name="restore_completed_partial_issues">미해결된 일부 문제가 있지만 복구가 완료되었습니다.</string>
+
+    <string name="restore_completed_success">백업이 성공적으로 복구되었습니다</string>
+
+    <string name="restore_could_not_complete">복구를 완료할 수 없음: %1$s</string>
+
+    <string name="restore_failed_format">복구 실패: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">미해결 문제가 있는 상태로 복구가 완료되었습니다. 실패: %1$s</string>
+</resources>

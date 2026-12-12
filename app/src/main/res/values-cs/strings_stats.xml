@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="stats_active_days_count">
+        <item quantity="one">%d aktivní den</item>
+        <item quantity="few">%d aktivní dny</item>
+        <item quantity="many">%d aktivního dne</item>
+        <item quantity="other">%d aktivních dnů</item>
+    </plurals>
+
+    <plurals name="stats_artists_count">
+        <item quantity="one">%d interpret</item>
+        <item quantity="few">%d interpreti</item>
+        <item quantity="many">%d interpreta</item>
+        <item quantity="other">%d interpretů</item>
+    </plurals>
+
+    <plurals name="stats_days_count">
+        <item quantity="one">%d den</item>
+        <item quantity="few">%d dny</item>
+        <item quantity="many">%d dne</item>
+        <item quantity="other">%d dnů</item>
+    </plurals>
+
+    <plurals name="stats_plays_count">
+        <item quantity="one">%d přehrání</item>
+        <item quantity="few">%d přehrání</item>
+        <item quantity="many">%d přehrání</item>
+        <item quantity="other">%d přehrání</item>
+    </plurals>
+
+    <plurals name="stats_sessions_count">
+        <item quantity="one">%d relace</item>
+        <item quantity="few">%d relace</item>
+        <item quantity="many">%d relace</item>
+        <item quantity="other">%d relací</item>
+    </plurals>
+
+    <plurals name="stats_tracks_count">
+        <item quantity="one">%d skladba</item>
+        <item quantity="few">%d skladby</item>
+        <item quantity="many">%d skladby</item>
+        <item quantity="other">%d skladeb</item>
+    </plurals>
+</resources>

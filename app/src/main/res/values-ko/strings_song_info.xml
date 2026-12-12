@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="song_info_label_path">경로</string>
+
+    <string name="song_info_label_provider">제공업체</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Er du sikker på at du vil slette %d spilleliste?</item>
+        <item quantity="other">Er du sikker på at du vil slette %d spillelister?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Slett %d spilleliste?</item>
+        <item quantity="other">Slett %d spillelister?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Eksporterte %1$d spilleliste til %2$s</item>
+        <item quantity="other">Eksporterte %1$d spillelister til %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d sang lagt til i favoritter</item>
+        <item quantity="other">%d sanger lagt til i favoritter</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d sang lagt til i kø</item>
+        <item quantity="other">%d sanger lagt til i kø</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d sang fjernet fra favoritter</item>
+        <item quantity="other">%d sanger fjernet fra favoritter</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d sang spilles neste</item>
+        <item quantity="other">%d sanger spilles neste</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Eksport mislyktes: %1$s</string>
+
+    <string name="playlist_none_to_export">Ingen spillelister å eksportere</string>
+
+    <string name="playlist_none_to_share">Ingen spillelister å dele</string>
+
+    <string name="playlist_not_found">Spilleliste ikke funnet.</string>
+
+    <string name="playlist_restored_toast">Spilleliste gjenopprettet</string>
+
+    <string name="playlist_share_chooser_title">Del spillelister</string>
+
+    <string name="playlist_share_failed">Deling mislyktes: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Deler %d spilleliste</item>
+        <item quantity="other">Deler %d spillelister</item>
+    </plurals>
+</resources>

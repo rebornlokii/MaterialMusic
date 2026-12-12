@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Không thể lấy lời bài hát từ máy chủ từ xa</string>
+
+    <string name="failed_to_search_for_lyrics">Không thể tìm kiếm lời bài hát</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Chọn nguồn tải lời bài hát</string>
+
+    <string name="fetch_lyrics_show_options_title">Tùy chọn lời bài hát</string>
+
+    <string name="found_n_matches_format">Tìm thấy %d kết quả phù hợp</string>
+
+    <string name="loading_lyrics">Đang tải lời bài hát…</string>
+
+    <string name="local_lrc_already_available">Đã tìm thấy tệp LRC cục bộ. Bỏ qua tìm kiếm trực tuyến.</string>
+
+    <string name="lyrics">Lời bài hát</string>
+
+    <string name="lyrics_already_available">Lời bài hát đã có sẵn. Đã bỏ qua tìm kiếm trực tuyến.</string>
+
+    <string name="lyrics_custom_search_hint">Không thể tự động tìm lời bài hát. Bạn có thể chỉnh sửa tiêu đề hoặc nghệ sĩ để tìm thủ công.</string>
+
+    <string name="lyrics_embedded_already_available">Đã tìm thấy lời bài hát nhúng. Bỏ qua tìm kiếm trực tuyến.</string>
+
+    <string name="lyrics_fetch_timeout">Hết thời gian kết nối. Vui lòng kiểm tra kết nối mạng của bạn.</string>
+
+    <string name="lyrics_network_error">Lỗi mạng. Vui lòng kiểm tra kết nối Internet của bạn.</string>
+
+    <string name="lyrics_not_found">Không tìm thấy lời bài hát</string>
+
+    <string name="lyrics_provided_by">Lời bài hát cung cấp bởi</string>
+
+    <string name="lyrics_remote_disabled">Lời bài hát trực tuyến đã bị tắt trong cài đặt.</string>
+
+    <string name="lyrics_save_failed">Không thể lưu lời bài hát</string>
+
+    <string name="lyrics_saved_successfully">Đã lưu lời bài hát thành công</string>
+
+    <string name="lyrics_server_error">Lỗi máy chủ (mã %d). Vui lòng thử lại sau.</string>
+
+    <string name="no_lyrics_to_save">Không có lời bài hát nào để lưu</string>
+
+    <string name="reset_imported_lyrics">Đặt lại lời bài hát đã nhập</string>
+
+    <string name="save_lyrics_dialog_message">Chọn định dạng lưu lời bài hát.</string>
+
+    <string name="save_lyrics_dialog_title">Lưu lời bài hát</string>
+
+    <string name="save_plain_lyrics">Lưu lời bài hát dạng văn bản (.txt)</string>
+
+    <string name="save_synced_lyrics">Lưu lời bài hát đã đồng bộ (.lrc)</string>
+
+    <string name="search_lyrics_online_prompt">Bạn có muốn tìm kiếm lời bài hát trực tuyến không?</string>
+
+    <string name="searched_for_x_format">Đã tìm kiếm "%s"</string>
+
+    <string name="searching_lyrics">Đang tìm kiếm lời bài hát…</string>
+</resources>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">لم يتم العثور على معرف الألبوم</string>
+
+    <string name="album_not_found">لم يتم العثور على الألبوم</string>
+
+    <string name="artist_id_not_found">لم يتم العثور على معرف الفنان</string>
+
+    <string name="could_not_find_artist">تعذر العثور على الفنان</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="zero">هل تريد حذف الملفات؟</item>
+        <item quantity="one">هل تريد حذف أغنية واحدة؟</item>
+        <item quantity="two">هل تريد حذف أغنيتين؟</item>
+        <item quantity="few">هل تريد حذف %d أغانٍ؟</item>
+        <item quantity="many">هل تريد حذف %d أغنية؟</item>
+        <item quantity="other">هل تريد حذف %d أغنية؟</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">سيتم حذف هذه الأغاني نهائياً من جهازك ولا يمكن استعادتها.</string>
+
+    <string name="disc_number_header">القرص %d</string>
+
+    <string name="error_loading_album">خطأ أثناء تحميل بيانات الألبوم: %s</string>
+
+    <string name="error_loading_artist">خطأ أثناء تحميل بيانات الفنان: %s</string>
+
+    <string name="invalid_album_id">معرف الألبوم غير صالح</string>
+
+    <string name="invalid_artist_id">معرف الفنان غير صالح</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="zero">لم يتم حذف أي ملف</item>
+        <item quantity="one">تم حذف ملف واحد</item>
+        <item quantity="two">تم حذف ملفين</item>
+        <item quantity="few">تم حذف %d ملفات</item>
+        <item quantity="many">تم حذف %d ملفاً</item>
+        <item quantity="other">تم حذف %d ملفاً</item>
+    </plurals>
+
+    <string name="no_valid_songs">لم يتم العثور على أغانٍ صالحة للتشغيل</string>
+
+    <string name="unknown_album">ألبوم مجهول</string>
+
+    <string name="unknown_artist">فنان مجهول</string>
+
+    <string name="unknown_song_title">مسار مجهول</string>
+</resources>

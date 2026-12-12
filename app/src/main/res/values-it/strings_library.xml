@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">ID album non trovato</string>
+
+    <string name="album_not_found">Album non trovato</string>
+
+    <string name="artist_id_not_found">ID artista non trovato</string>
+
+    <string name="could_not_find_artist">Impossibile trovare l\'artista</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Eliminare %d brano?</item>
+        <item quantity="other">Eliminare %d brani?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Questi brani verranno eliminati in modo permanente dal tuo dispositivo e non potranno essere recuperati.</string>
+
+    <string name="disc_number_header">Disco %d</string>
+
+    <string name="error_loading_album">Errore durante il caricamento dei dati dell\'album: %s</string>
+
+    <string name="error_loading_artist">Errore durante il caricamento dei dati dell\'artista: %s</string>
+
+    <string name="invalid_album_id">ID album non valido</string>
+
+    <string name="invalid_artist_id">ID artista non valido</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d file eliminato</item>
+        <item quantity="other">%d file eliminati</item>
+    </plurals>
+
+    <string name="no_valid_songs">Nessun brano valido trovato da riprodurre</string>
+
+    <string name="unknown_album">Album sconosciuto</string>
+
+    <string name="unknown_artist">Artista sconosciuto</string>
+
+    <string name="unknown_song_title">Traccia sconosciuta</string>
+</resources>

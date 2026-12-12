@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">Album ID not found</string>
+
+    <string name="album_not_found">Album not found</string>
+
+    <string name="artist_id_not_found">Artist ID not found</string>
+
+    <string name="could_not_find_artist">Could not find the artist</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Delete %d song?</item>
+        <item quantity="other">Delete %d songs?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">These songs will be permanently deleted from your device and cannot be recovered.</string>
+
+    <string name="disc_number_header">Disc %d</string>
+
+    <string name="error_loading_album">Error loading album data: %s</string>
+
+    <string name="error_loading_artist">Error loading artist data: %s</string>
+
+    <string name="invalid_album_id">Invalid album ID</string>
+
+    <string name="invalid_artist_id">Invalid artist ID</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d file deleted</item>
+        <item quantity="other">%d files deleted</item>
+    </plurals>
+
+    <string name="no_valid_songs">No valid songs found to play</string>
+
+    <string name="unknown_album">Unknown album</string>
+
+    <string name="unknown_artist">Unknown artist</string>
+
+    <string name="unknown_song_title">Unknown track</string>
+</resources>

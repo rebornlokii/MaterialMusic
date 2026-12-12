@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Не удалось загрузить текст песни из сети</string>
+
+    <string name="failed_to_search_for_lyrics">Не удалось найти текст песни</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Всегда открывать список вариантов вместо автоматического выбора первого совпадения</string>
+
+    <string name="fetch_lyrics_show_options_title">Показывать варианты текста</string>
+
+    <string name="found_n_matches_format">Найдено совпадений: %d</string>
+
+    <string name="loading_lyrics">Загрузка текста песни…</string>
+
+    <string name="local_lrc_already_available">Локальный файл текста (.lrc) уже найден. Онлайн-поиск пропущен.</string>
+
+    <string name="lyrics">Текст песни</string>
+
+    <string name="lyrics_already_available">Текст песни уже доступен. Онлайн-поиск пропущен.</string>
+
+    <string name="lyrics_custom_search_hint">Не удалось автоматически найти текст песни. Вы можете изменить название трека или исполнителя и выполнить поиск вручную.</string>
+
+    <string name="lyrics_embedded_already_available">Встроенный текст песни уже найден. Онлайн-поиск пропущен.</string>
+
+    <string name="lyrics_fetch_timeout">Время ожидания истекло. Проверьте подключение к интернету.</string>
+
+    <string name="lyrics_network_error">Ошибка сети. Проверьте подключение к интернету.</string>
+
+    <string name="lyrics_not_found">Текст песни не найден</string>
+
+    <string name="lyrics_provided_by">Текст предоставлен</string>
+
+    <string name="lyrics_remote_disabled">Онлайн-поиск текстов отключён в настройках.</string>
+
+    <string name="lyrics_save_failed">Не удалось сохранить текст песни</string>
+
+    <string name="lyrics_saved_successfully">Текст песни успешно сохранён</string>
+
+    <string name="lyrics_server_error">Ошибка сервера (код %d). Повторите попытку позже.</string>
+
+    <string name="no_lyrics_to_save">Нет текста песни для сохранения</string>
+
+    <string name="reset_imported_lyrics">Сбросить импортированный текст</string>
+
+    <string name="save_lyrics_dialog_message">Выберите версию для сохранения:</string>
+
+    <string name="save_lyrics_dialog_title">Сохранить текст песни</string>
+
+    <string name="save_plain_lyrics">Обычный текст</string>
+
+    <string name="save_synced_lyrics">Синхронизированный (с таймкодами)</string>
+
+    <string name="search_lyrics_online_prompt">Хотите выполнить поиск текста песни в интернете?</string>
+
+    <string name="searched_for_x_format">Искали \"%s\"</string>
+
+    <string name="searching_lyrics">Поиск текста песни…</string>
+</resources>

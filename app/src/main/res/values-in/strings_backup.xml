@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Cadangan tidak valid: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Mempersiapkan cadangan</string>
+
+    <string name="backup_progress_preparing_restore">Mempersiapkan pemulihan</string>
+
+    <string name="backup_progress_starting_backup_task">Memulai tugas pencadangan.</string>
+
+    <string name="backup_progress_starting_task">Memulai tugas pemulihan.</string>
+
+    <string name="data_exported_successfully">Data berhasil diekspor</string>
+
+    <string name="data_restored_successfully">Data berhasil dipulihkan</string>
+
+    <string name="export_failed_format">Gagal mengekspor: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Pemulihan selesai dengan beberapa masalah yang belum terselesaikan.</string>
+
+    <string name="restore_completed_success">Cadangan berhasil dipulihkan</string>
+
+    <string name="restore_could_not_complete">Pemulihan tidak dapat diselesaikan: %1$s</string>
+
+    <string name="restore_failed_format">Pemulihan gagal: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Pemulihan selesai dengan masalah yang belum terselesaikan. Gagal: %1$s</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recently_added_play_cd">播放最近添加的歌曲</string>
+
+    <string name="home_recently_added_title">最近添加</string>
+
+    <string name="home_your_mix_queue_name">为你推荐</string>
+
+    <string name="home_your_mix_subtitle">为你准备的今日精选</string>
+</resources>

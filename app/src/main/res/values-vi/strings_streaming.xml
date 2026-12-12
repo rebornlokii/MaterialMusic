@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Không thể đồng bộ mục yêu thích với Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Đồng bộ hai chiều bài hát đã thích với mục yêu thích trên Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Đã đồng bộ mục yêu thích với Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Đồng bộ mục yêu thích</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">%d Playlist wirklich löschen?</item>
+        <item quantity="other">%d Playlists wirklich löschen?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">%d Playlist löschen?</item>
+        <item quantity="other">%d Playlists löschen?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">%1$d Playlist nach %2$s exportiert</item>
+        <item quantity="other">%1$d Playlists nach %2$s exportiert</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d Song zu Favoriten hinzugefügt</item>
+        <item quantity="other">%d Songs zu Favoriten hinzugefügt</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d Song zur Queue hinzugefügt</item>
+        <item quantity="other">%d Songs zur Queue hinzugefügt</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d Song aus Favoriten entfernt</item>
+        <item quantity="other">%d Songs aus Favoriten entfernt</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d Song wird als nächstes gespielt</item>
+        <item quantity="other">%d Songs werden als nächstes gespielt</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Export fehlgeschlagen: %1$s</string>
+
+    <string name="playlist_none_to_export">Keine Playlists zum Exportieren</string>
+
+    <string name="playlist_none_to_share">Keine Playlists zum Teilen</string>
+
+    <string name="playlist_not_found">Playlist nicht gefunden.</string>
+
+    <string name="playlist_restored_toast">Playlist wiederhergestellt</string>
+
+    <string name="playlist_share_chooser_title">Playlists teilen</string>
+
+    <string name="playlist_share_failed">Teilen fehlgeschlagen: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">%d Playlist wird geteilt</item>
+        <item quantity="other">%d Playlists werden geteilt</item>
+    </plurals>
+</resources>

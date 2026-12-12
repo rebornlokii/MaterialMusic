@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Вы уверены, что хотите удалить %d плейлист?</item>
+        <item quantity="few">Вы уверены, что хотите удалить %d плейлиста?</item>
+        <item quantity="many">Вы уверены, что хотите удалить %d плейлистов?</item>
+        <item quantity="other">Вы уверены, что хотите удалить %d плейлиста?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Удалить %d плейлист?</item>
+        <item quantity="few">Удалить %d плейлиста?</item>
+        <item quantity="many">Удалить %d плейлистов?</item>
+        <item quantity="other">Удалить %d плейлиста?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Экспортирован %1$d плейлист в %2$s</item>
+        <item quantity="few">Экспортировано %1$d плейлиста в %2$s</item>
+        <item quantity="many">Экспортировано %1$d плейлистов в %2$s</item>
+        <item quantity="other">Экспортировано %1$d плейлистов в %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d трек добавлен в избранное</item>
+        <item quantity="few">%d трека добавлено в избранное</item>
+        <item quantity="many">%d треков добавлено в избранное</item>
+        <item quantity="other">%d треков добавлено в избранное</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d трек добавлен в очередь</item>
+        <item quantity="few">%d трека добавлено в очередь</item>
+        <item quantity="many">%d треков добавлено в очередь</item>
+        <item quantity="other">%d треков добавлено в очередь</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d трек удалён из избранного</item>
+        <item quantity="few">%d трека удалено из избранного</item>
+        <item quantity="many">%d треков удалено из избранного</item>
+        <item quantity="other">%d треков удалено из избранного</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">%d трек будет воспроизведён следующим</item>
+        <item quantity="few">%d трека будут воспроизведены следующими</item>
+        <item quantity="many">%d треков будут воспроизведены следующими</item>
+        <item quantity="other">%d треков будут воспроизведены следующими</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Ошибка экспорта: %1$s</string>
+
+    <string name="playlist_none_to_export">Нет плейлистов для экспорта</string>
+
+    <string name="playlist_none_to_share">Нет плейлистов для отправки</string>
+
+    <string name="playlist_not_found">Плейлист не найден.</string>
+
+    <string name="playlist_restored_toast">Плейлист восстановлен</string>
+
+    <string name="playlist_share_chooser_title">Поделиться плейлистами</string>
+
+    <string name="playlist_share_failed">Ошибка отправки: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Отправка %d плейлиста</item>
+        <item quantity="few">Отправка %d плейлистов</item>
+        <item quantity="many">Отправка %d плейлистов</item>
+        <item quantity="other">Отправка %d плейлистов</item>
+    </plurals>
+</resources>

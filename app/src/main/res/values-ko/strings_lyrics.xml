@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">원격 서버에서 가사를 가져오지 못했습니다</string>
+
+    <string name="failed_to_search_for_lyrics">가사 검색 실패</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">첫 번째 검색 결과를 자동으로 적용하는 대신 항상 선택 창 열기</string>
+
+    <string name="fetch_lyrics_show_options_title">가사 옵션 표시</string>
+
+    <string name="found_n_matches_format">%d개의 검색 결과 발견</string>
+
+    <string name="loading_lyrics">가사 불러오는 중…</string>
+
+    <string name="local_lrc_already_available">로컬(.lrc) 가사가 이미 있습니다. 온라인 가져오기를 건너뜁니다.</string>
+
+    <string name="lyrics">가사</string>
+
+    <string name="lyrics_already_available">가사가 이미 있습니다. 온라인 가져오기를 건너뜁니다.</string>
+
+    <string name="lyrics_custom_search_hint">가사를 자동으로 찾을 수 없습니다. 제목이나 아티스트를 수정하여 수동으로 검색해 보세요.</string>
+
+    <string name="lyrics_embedded_already_available">내장된 가사가 이미 있습니다. 온라인 가져오기를 건너뜁니다.</string>
+
+    <string name="lyrics_fetch_timeout">연결 시간이 초과되었습니다. 인터넷 연결을 확인해 주세요.</string>
+
+    <string name="lyrics_network_error">네트워크 오류가 발생했습니다. 인터넷 연결을 확인해 주세요.</string>
+
+    <string name="lyrics_not_found">가사를 찾을 수 없음</string>
+
+    <string name="lyrics_provided_by">가사 제공:</string>
+
+    <string name="lyrics_remote_disabled">설정에서 온라인 가사가 비활성화되어 있습니다.</string>
+
+    <string name="lyrics_save_failed">가사 저장 실패</string>
+
+    <string name="lyrics_saved_successfully">가사가 성공적으로 저장되었습니다</string>
+
+    <string name="lyrics_server_error">서버 오류(코드 %d)가 발생했습니다. 나중에 다시 시도해 주세요.</string>
+
+    <string name="no_lyrics_to_save">저장할 가사가 없습니다</string>
+
+    <string name="reset_imported_lyrics">가져온 가사 초기화</string>
+
+    <string name="save_lyrics_dialog_message">저장할 버전을 선택하세요:</string>
+
+    <string name="save_lyrics_dialog_title">가사 저장</string>
+
+    <string name="save_plain_lyrics">일반(텍스트만)</string>
+
+    <string name="save_synced_lyrics">동기화됨(타임스탬프 포함)</string>
+
+    <string name="search_lyrics_online_prompt">온라인에서 가사를 검색하시겠습니까?</string>
+
+    <string name="searched_for_x_format">\"%s\" 검색 결과</string>
+
+    <string name="searching_lyrics">가사 검색 중…</string>
+</resources>

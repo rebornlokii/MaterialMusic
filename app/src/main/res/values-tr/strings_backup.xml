@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Geçersiz yedek: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Yedekleme hazırlanıyor</string>
+
+    <string name="backup_progress_preparing_restore">Geri yükleme hazırlanıyor</string>
+
+    <string name="backup_progress_starting_backup_task">Yedekleme görevi başlatılıyor.</string>
+
+    <string name="backup_progress_starting_task">Geri yükleme görevi başlatılıyor.</string>
+
+    <string name="data_exported_successfully">Veriler başarıyla dışa aktarıldı</string>
+
+    <string name="data_restored_successfully">Veriler başarıyla geri yüklendi</string>
+
+    <string name="export_failed_format">Dışa aktarma başarısız oldu: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Geri yükleme bazı çözülmemiş sorunlarla tamamlandı.</string>
+
+    <string name="restore_completed_success">Yedekleme başarıyla geri yüklendi</string>
+
+    <string name="restore_could_not_complete">Geri yükleme tamamlanamadı: %1$s</string>
+
+    <string name="restore_failed_format">Geri yükleme başarısız oldu: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Geri yükleme çözülmemiş sorunlarla tamamlandı. Başarısız olanlar: %1$s</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_background_sync_cache">Cover-Cache wird bereinigt…</string>
+
+    <string name="library_background_sync_cloud">Cloud-Quellen werden synchronisiert…</string>
+
+    <string name="library_background_sync_lyrics">Lyrics werden gescannt…</string>
+
+    <string name="sync_complete">Sync abgeschlossen</string>
+
+    <string name="sync_failed_toast">Bibliotheks-Sync fehlgeschlagen. Zum Aktualisieren nach unten ziehen und nochmal versuchen.</string>
+
+    <string name="sync_files_progress">%1$d von %2$d Dateien</string>
+
+    <string name="sync_in_progress">Bibliothek wird synchronisiert…</string>
+
+    <string name="sync_pending">Warten…</string>
+
+    <string name="sync_preparing_library">Bibliothek wird vorbereitet…</string>
+
+    <string name="sync_processing">Dateien werden verarbeitet…</string>
+
+    <string name="sync_scanned_count">%1$d von %2$d Songs gescannt</string>
+
+    <string name="sync_scanning">Musikdateien werden gescannt…</string>
+
+    <string name="syncing_library">Bibliothek wird synchronisiert…</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Copia de seguridad no válida: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Preparando copia de seguridad</string>
+
+    <string name="backup_progress_preparing_restore">Preparando restauración</string>
+
+    <string name="backup_progress_starting_backup_task">Iniciando tarea de copia de seguridad.</string>
+
+    <string name="backup_progress_starting_task">Iniciando tarea de restauración.</string>
+
+    <string name="data_exported_successfully">Datos exportados correctamente</string>
+
+    <string name="data_restored_successfully">Datos restaurados correctamente</string>
+
+    <string name="export_failed_format">Error al exportar: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Restauración completada con algunos problemas sin resolver.</string>
+
+    <string name="restore_completed_success">Copia de seguridad restaurada correctamente</string>
+
+    <string name="restore_could_not_complete">No se pudo completar la restauración: %1$s</string>
+
+    <string name="restore_failed_format">Error al restaurar: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Restauración completada con problemas sin resolver. Error: %1$s</string>
+</resources>

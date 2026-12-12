@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_background_sync_cache">Rydder albumkunst-cache…</string>
+
+    <string name="library_background_sync_cloud">Synkroniserer skykilder…</string>
+
+    <string name="library_background_sync_lyrics">Skanner sangtekster…</string>
+
+    <string name="sync_complete">Synkronisering fullført</string>
+
+    <string name="sync_failed_toast">Biblioteksynkronisering mislyktes. Dra ned for å oppdatere og prøv igjen.</string>
+
+    <string name="sync_files_progress">%1$d av %2$d filer</string>
+
+    <string name="sync_in_progress">Synkroniserer bibliotek…</string>
+
+    <string name="sync_pending">Venter…</string>
+
+    <string name="sync_preparing_library">Forbereder biblioteket ditt…</string>
+
+    <string name="sync_processing">Behandler filer…</string>
+
+    <string name="sync_scanned_count">Skannet %1$d av %2$d sanger</string>
+
+    <string name="sync_scanning">Skanner musikkfiler…</string>
+
+    <string name="syncing_library">Synkroniserer bibliotek…</string>
+</resources>

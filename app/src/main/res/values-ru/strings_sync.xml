@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_background_sync_cache">Очистка кэша обложек альбомов…</string>
+
+    <string name="library_background_sync_cloud">Синхронизация облачных источников…</string>
+
+    <string name="library_background_sync_lyrics">Сканирование текстов песен…</string>
+
+    <string name="sync_complete">Синхронизация завершена</string>
+
+    <string name="sync_failed_toast">Не удалось синхронизировать медиатеку. Потяните вниз, чтобы обновить и повторить попытку.</string>
+
+    <string name="sync_files_progress">%1$d из %2$d файлов</string>
+
+    <string name="sync_in_progress">Синхронизация библиотеки…</string>
+
+    <string name="sync_pending">Ожидание…</string>
+
+    <string name="sync_preparing_library">Подготовка медиатеки…</string>
+
+    <string name="sync_processing">Обработка файлов…</string>
+
+    <string name="sync_scanned_count">Просканировано %1$d из %2$d треков</string>
+
+    <string name="sync_scanning">Сканирование музыкальных файлов…</string>
+
+    <string name="syncing_library">Синхронизация библиотеки…</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recently_added_play_cd">تشغيل الأغاني المضافة مؤخراً</string>
+
+    <string name="home_recently_added_title">أُضيف مؤخراً</string>
+
+    <string name="home_your_mix_queue_name">المزيج الخاص بك</string>
+
+    <string name="home_your_mix_subtitle">مزيج اليوم المختار لك</string>
+</resources>

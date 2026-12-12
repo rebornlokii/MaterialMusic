@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="other">你确定要删除这 %d 个歌单吗？</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="other">确定删除 %d 个歌单？</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="other">已将 %1$d 个歌单导出至 %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="other">%d 首歌曲已加入收藏</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="other">%d 首歌曲已添加到播放队列</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="other">%d 首歌曲已取消收藏</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="other">接下来播放 %d 首歌曲</item>
+    </plurals>
+
+    <string name="playlist_export_failed">导出失败：%1$s</string>
+
+    <string name="playlist_none_to_export">没有可导出的播放列表</string>
+
+    <string name="playlist_none_to_share">没有可分享的播放列表</string>
+
+    <string name="playlist_not_found">未找到播放列表。</string>
+
+    <string name="playlist_restored_toast">播放列表已恢复</string>
+
+    <string name="playlist_share_chooser_title">分享播放列表</string>
+
+    <string name="playlist_share_failed">分享失败：%1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="other">正在分享 %d 个歌单</item>
+    </plurals>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Text skladby sa nepodarilo načítať zo servera</string>
+
+    <string name="failed_to_search_for_lyrics">Text skladby sa nepodarilo vyhľadať</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Vždy zobraziť výber namiesto automatického použitia prvej zhody</string>
+
+    <string name="fetch_lyrics_show_options_title">Zobraziť možnosti textu</string>
+
+    <string name="found_n_matches_format">Počet nájdených zhôd: %d</string>
+
+    <string name="loading_lyrics">Načítava sa text skladby…</string>
+
+    <string name="local_lrc_already_available">Miestny súbor s textom (.lrc) sa už našiel. Vyhľadávanie na internete sa preskočilo.</string>
+
+    <string name="lyrics">Text skladby</string>
+
+    <string name="lyrics_already_available">Text skladby už je k dispozícii. Vyhľadávanie na internete sa preskočilo.</string>
+
+    <string name="lyrics_custom_search_hint">Text sa nepodarilo nájsť automaticky. Upravte názov skladby alebo interpreta a skúste ho vyhľadať ručne.</string>
+
+    <string name="lyrics_embedded_already_available">V súbore už je vložený text skladby. Vyhľadávanie na internete sa preskočilo.</string>
+
+    <string name="lyrics_fetch_timeout">Čas na pripojenie vypršal. Skontrolujte pripojenie k internetu.</string>
+
+    <string name="lyrics_network_error">Chyba siete. Skontrolujte pripojenie k internetu.</string>
+
+    <string name="lyrics_not_found">Text skladby sa nenašiel</string>
+
+    <string name="lyrics_provided_by">Zdroj textu skladby:</string>
+
+    <string name="lyrics_remote_disabled">Vyhľadávanie textov na internete je v nastaveniach vypnuté.</string>
+
+    <string name="lyrics_save_failed">Text skladby sa nepodarilo uložiť</string>
+
+    <string name="lyrics_saved_successfully">Text skladby je uložený</string>
+
+    <string name="lyrics_server_error">Chyba servera (kód %d). Skúste to znova neskôr.</string>
+
+    <string name="no_lyrics_to_save">Nie je k dispozícii žiadny text na uloženie</string>
+
+    <string name="reset_imported_lyrics">Odstrániť importovaný text</string>
+
+    <string name="save_lyrics_dialog_message">Vyberte verziu na uloženie:</string>
+
+    <string name="save_lyrics_dialog_title">Uložiť text skladby</string>
+
+    <string name="save_plain_lyrics">Obyčajný text (bez časových značiek)</string>
+
+    <string name="save_synced_lyrics">Synchronizovaný text (s časovými značkami)</string>
+
+    <string name="search_lyrics_online_prompt">Chcete vyhľadať text skladby na internete?</string>
+
+    <string name="searched_for_x_format">Hľadaný výraz: „%s“</string>
+
+    <string name="searching_lyrics">Vyhľadáva sa text skladby…</string>
+</resources>

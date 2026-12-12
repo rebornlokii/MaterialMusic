@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">فشل جلب كلمات الأغنية من الخادم</string>
+
+    <string name="failed_to_search_for_lyrics">فشل البحث عن كلمات الأغنية</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">فتح أداة الاختيار دائماً بدلاً من التطبيق التلقائي لأول تطابق</string>
+
+    <string name="fetch_lyrics_show_options_title">إظهار خيارات كلمات الأغنية</string>
+
+    <string name="found_n_matches_format">تم العثور على %d من التطابقات</string>
+
+    <string name="loading_lyrics">جاري تحميل كلمات الأغنية…</string>
+
+    <string name="local_lrc_already_available">ملف الكلمات المحلي (.lrc) موجود بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
+
+    <string name="lyrics">كلمات الأغنية</string>
+
+    <string name="lyrics_already_available">كلمات الأغنية متوفرة بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
+
+    <string name="lyrics_custom_search_hint">لم نتمكن من العثور على كلمات الأغنية تلقائياً. يمكنك تعديل العنوان أو اسم الفنان والمحاولة بالبحث يدوياً.</string>
+
+    <string name="lyrics_embedded_already_available">الكلمات المضمنة موجودة بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
+
+    <string name="lyrics_fetch_timeout">انتهت مهلة الاتصال. يرجى التحقق من اتصالك بالإنترنت.</string>
+
+    <string name="lyrics_network_error">خطأ في الشبكة. يرجى التحقق من اتصالك بالإنترنت.</string>
+
+    <string name="lyrics_not_found">لم يتم العثور على كلمات الأغنية</string>
+
+    <string name="lyrics_provided_by">الكلمات مقدمة من</string>
+
+    <string name="lyrics_remote_disabled">كلمات الأغاني عبر الإنترنت معطلة في الإعدادات.</string>
+
+    <string name="lyrics_save_failed">فشل حفظ كلمات الأغنية</string>
+
+    <string name="lyrics_saved_successfully">تم حفظ كلمات الأغنية بنجاح</string>
+
+    <string name="lyrics_server_error">خطأ في الخادم (رمز %d). يرجى المحاولة مرة أخرى لاحقاً.</string>
+
+    <string name="no_lyrics_to_save">لا توجد كلمات أغنية متاحة لحفظها</string>
+
+    <string name="reset_imported_lyrics">إعادة تعيين الكلمات المستوردة</string>
+
+    <string name="save_lyrics_dialog_message">اختر النسخة المراد حفظها:</string>
+
+    <string name="save_lyrics_dialog_title">حفظ كلمات الأغنية</string>
+
+    <string name="save_plain_lyrics">عادية (نص فقط)</string>
+
+    <string name="save_synced_lyrics">مزامنة (مع الطوابع الزمنية)</string>
+
+    <string name="search_lyrics_online_prompt">هل تود البحث عن كلمات الأغنية عبر الإنترنت؟</string>
+
+    <string name="searched_for_x_format">تم البحث عن \"%s\"</string>
+
+    <string name="searching_lyrics">جاري البحث عن كلمات الأغنية…</string>
+</resources>

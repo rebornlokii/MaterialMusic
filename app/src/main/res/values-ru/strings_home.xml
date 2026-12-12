@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recently_added_play_cd">Воспроизвести недавно добавленные треки</string>
+
+    <string name="home_recently_added_title">Недавно добавленные</string>
+
+    <string name="home_your_mix_queue_name">Ваш микс</string>
+
+    <string name="home_your_mix_subtitle">Микс дня для вас</string>
+</resources>

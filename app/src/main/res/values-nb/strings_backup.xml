@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Ugyldig sikkerhetskopi: %1$s</string>
+
+    <string name="backup_manifest_device_line">%1$s %2$s</string>
+
+    <string name="backup_manifest_schema_v">v%1$d</string>
+
+    <string name="backup_progress_preparing_backup">Forbereder sikkerhetskopi</string>
+
+    <string name="backup_progress_preparing_restore">Forbereder gjenoppretting</string>
+
+    <string name="backup_progress_starting_backup_task">Starter sikkerhetskopieringsoppgave.</string>
+
+    <string name="backup_progress_starting_task">Starter gjenopprettingsoppgave.</string>
+
+    <string name="data_exported_successfully">Data eksportert</string>
+
+    <string name="data_restored_successfully">Data gjenopprettet</string>
+
+    <string name="export_failed_format">Eksport mislyktes: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Gjenoppretting fullført med noen uløste problemer.</string>
+
+    <string name="restore_completed_success">Sikkerhetskopi gjenopprettet</string>
+
+    <string name="restore_could_not_complete">Gjenoppretting kunne ikke fullføres: %1$s</string>
+
+    <string name="restore_failed_format">Gjenoppretting mislyktes: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Gjenoppretting fullført med uløste problemer. Mislyktes: %1$s</string>
+</resources>

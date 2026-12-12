@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_invalid_format">Neplatná záloha: %1$s</string>
+
+    <string name="backup_progress_preparing_backup">Příprava zálohy</string>
+
+    <string name="backup_progress_preparing_restore">Příprava obnovení</string>
+
+    <string name="backup_progress_starting_backup_task">Spouštění zálohování.</string>
+
+    <string name="backup_progress_starting_task">Spouštění obnovení.</string>
+
+    <string name="data_exported_successfully">Data byla exportována</string>
+
+    <string name="data_restored_successfully">Data byla obnovena</string>
+
+    <string name="export_failed_format">Export se nezdařil: %1$s</string>
+
+    <string name="restore_completed_partial_issues">Obnovení je hotové, ale některé problémy se nepodařilo vyřešit.</string>
+
+    <string name="restore_completed_success">Záloha byla úspěšně obnovena</string>
+
+    <string name="restore_could_not_complete">Obnovení se nepodařilo dokončit: %1$s</string>
+
+    <string name="restore_failed_format">Obnovení se nezdařilo: %1$s</string>
+
+    <string name="restore_partial_unresolved_format">Obnovení je hotové, ale některé položky selhaly: %1$s</string>
+</resources>

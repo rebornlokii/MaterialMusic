@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">ID alba se nenašlo</string>
+
+    <string name="album_not_found">Album se nenašlo</string>
+
+    <string name="artist_id_not_found">ID interpreta se nenašlo</string>
+
+    <string name="could_not_find_artist">Interpret se nenašel</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Smazat %d skladbu?</item>
+        <item quantity="few">Smazat %d skladby?</item>
+        <item quantity="many">Smazat %d skladby?</item>
+        <item quantity="other">Smazat %d skladeb?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Tyto skladby budou trvale smazány ze zařízení a nebude možné je obnovit.</string>
+
+    <string name="disc_number_header">Disk %d</string>
+
+    <string name="error_loading_album">Chyba při načítání alba: %s</string>
+
+    <string name="error_loading_artist">Chyba při načítání interpreta: %s</string>
+
+    <string name="invalid_album_id">Neplatné ID alba</string>
+
+    <string name="invalid_artist_id">Neplatné ID interpreta</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d soubor byl smazán</item>
+        <item quantity="few">%d soubory byly smazány</item>
+        <item quantity="many">%d souboru bylo smazáno</item>
+        <item quantity="other">%d souborů bylo smazáno</item>
+    </plurals>
+
+    <string name="no_valid_songs">Nenašly se žádné skladby k přehrání</string>
+
+    <string name="unknown_album">Neznámé album</string>
+
+    <string name="unknown_artist">Neznámý interpret</string>
+
+    <string name="unknown_song_title">Neznámá skladba</string>
+</resources>

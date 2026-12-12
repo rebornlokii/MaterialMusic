@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Error al obtener letras de forma remota</string>
+
+    <string name="failed_to_search_for_lyrics">Error al buscar letras</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Abrir siempre el selector en lugar de aplicar automáticamente la primera coincidencia</string>
+
+    <string name="fetch_lyrics_show_options_title">Mostrar opciones de letras</string>
+
+    <string name="found_n_matches_format">Se encontraron %d coincidencias</string>
+
+    <string name="loading_lyrics">Cargando letras…</string>
+
+    <string name="local_lrc_already_available">Letras locales (.lrc) ya encontradas. Omitiendo búsqueda en línea.</string>
+
+    <string name="lyrics">Letras</string>
+
+    <string name="lyrics_already_available">Letras ya disponibles. Omitiendo búsqueda en línea.</string>
+
+    <string name="lyrics_custom_search_hint">No pudimos encontrar las letras automáticamente. Puedes editar el título o el artista e intentar buscar manualmente.</string>
+
+    <string name="lyrics_embedded_already_available">Letras incrustadas ya encontradas. Omitiendo búsqueda en línea.</string>
+
+    <string name="lyrics_fetch_timeout">Se agotó el tiempo de conexión. Comprueba tu conexión a internet.</string>
+
+    <string name="lyrics_network_error">Error de red. Comprueba tu conexión a internet.</string>
+
+    <string name="lyrics_not_found">Letras no encontradas</string>
+
+    <string name="lyrics_provided_by">Letras proporcionadas por</string>
+
+    <string name="lyrics_remote_disabled">Las letras en línea están desactivadas en los ajustes.</string>
+
+    <string name="lyrics_save_failed">Error al guardar las letras</string>
+
+    <string name="lyrics_saved_successfully">Letras guardadas correctamente</string>
+
+    <string name="lyrics_server_error">Error del servidor (código %d). Inténtalo de nuevo más tarde.</string>
+
+    <string name="no_lyrics_to_save">No hay letras disponibles para guardar</string>
+
+    <string name="reset_imported_lyrics">Restablecer letras importadas</string>
+
+    <string name="save_lyrics_dialog_message">Elige qué versión guardar:</string>
+
+    <string name="save_lyrics_dialog_title">Guardar letras</string>
+
+    <string name="save_plain_lyrics">Plana (solo texto)</string>
+
+    <string name="save_synced_lyrics">Sincronizada (con marcas de tiempo)</string>
+
+    <string name="search_lyrics_online_prompt">¿Te gustaría buscar letras en línea?</string>
+
+    <string name="searched_for_x_format">Se buscó \"%s\"</string>
+
+    <string name="searching_lyrics">Buscando letras…</string>
+</resources>

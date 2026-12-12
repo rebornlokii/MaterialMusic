@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">Album-ID ikke funnet</string>
+
+    <string name="album_not_found">Album ikke funnet</string>
+
+    <string name="artist_id_not_found">Artist-ID ikke funnet</string>
+
+    <string name="could_not_find_artist">Kunne ikke finne artisten</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Slett %d sang?</item>
+        <item quantity="other">Slett %d sanger?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Disse sangene vil bli permanent slettet fra enheten din og kan ikke gjenopprettes.</string>
+
+    <string name="disc_number_header">Disk %d</string>
+
+    <string name="error_loading_album">Feil ved lasting av albumdata: %s</string>
+
+    <string name="error_loading_artist">Feil ved lasting av artistdata: %s</string>
+
+    <string name="invalid_album_id">Ugyldig album-ID</string>
+
+    <string name="invalid_artist_id">Ugyldig artist-ID</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d fil slettet</item>
+        <item quantity="other">%d filer slettet</item>
+    </plurals>
+
+    <string name="no_valid_songs">Ingen gyldige sanger funnet å spille av</string>
+
+    <string name="unknown_album">Ukjent album</string>
+
+    <string name="unknown_artist">Ukjent artist</string>
+
+    <string name="unknown_song_title">Ukjent spor</string>
+</resources>

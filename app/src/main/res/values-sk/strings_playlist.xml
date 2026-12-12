@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">Naozaj chcete odstrániť %d zoznam skladieb?</item>
+        <item quantity="few">Naozaj chcete odstrániť %d zoznamy skladieb?</item>
+        <item quantity="many">Naozaj chcete odstrániť %d zoznamu skladieb?</item>
+        <item quantity="other">Naozaj chcete odstrániť %d zoznamov skladieb?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">Odstrániť %d zoznam skladieb?</item>
+        <item quantity="few">Odstrániť %d zoznamy skladieb?</item>
+        <item quantity="many">Odstrániť %d zoznamu skladieb?</item>
+        <item quantity="other">Odstrániť %d zoznamov skladieb?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">Exportoval sa %1$d zoznam skladieb do %2$s</item>
+        <item quantity="few">Exportovali sa %1$d zoznamy skladieb do %2$s</item>
+        <item quantity="many">Exportovalo sa %1$d zoznamu skladieb do %2$s</item>
+        <item quantity="other">Exportovalo sa %1$d zoznamov skladieb do %2$s</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">Do obľúbených sa pridala %d skladba</item>
+        <item quantity="few">Do obľúbených sa pridali %d skladby</item>
+        <item quantity="many">Do obľúbených sa pridalo %d skladby</item>
+        <item quantity="other">Do obľúbených sa pridalo %d skladieb</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">Do frontu sa pridala %d skladba</item>
+        <item quantity="few">Do frontu sa pridali %d skladby</item>
+        <item quantity="many">Do frontu sa pridalo %d skladby</item>
+        <item quantity="other">Do frontu sa pridalo %d skladieb</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">Z obľúbených sa odstránila %d skladba</item>
+        <item quantity="few">Z obľúbených sa odstránili %d skladby</item>
+        <item quantity="many">Z obľúbených sa odstránilo %d skladby</item>
+        <item quantity="other">Z obľúbených sa odstránilo %d skladieb</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">Nasleduje %d skladba</item>
+        <item quantity="few">Nasledujú %d skladby</item>
+        <item quantity="many">Nasleduje %d skladby</item>
+        <item quantity="other">Nasleduje %d skladieb</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Export zlyhal: %1$s</string>
+
+    <string name="playlist_none_to_export">Nie sú k dispozícii žiadne zoznamy na export</string>
+
+    <string name="playlist_none_to_share">Nie sú k dispozícii žiadne zoznamy na zdieľanie</string>
+
+    <string name="playlist_not_found">Zoznam skladieb sa nenašiel.</string>
+
+    <string name="playlist_restored_toast">Zoznam skladieb bol obnovený</string>
+
+    <string name="playlist_share_chooser_title">Zdieľať zoznamy skladieb</string>
+
+    <string name="playlist_share_failed">Zdieľanie zlyhalo: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">Zdieľa sa %d zoznam skladieb</item>
+        <item quantity="few">Zdieľajú sa %d zoznamy skladieb</item>
+        <item quantity="many">Zdieľa sa %d zoznamu skladieb</item>
+        <item quantity="other">Zdieľa sa %d zoznamov skladieb</item>
+    </plurals>
+</resources>

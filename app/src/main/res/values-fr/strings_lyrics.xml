@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Échec de la récupération des paroles en ligne</string>
+
+    <string name="failed_to_search_for_lyrics">Échec de la recherche de paroles</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Toujours ouvrir le sélecteur au lieu d\'appliquer automatiquement le premier résultat</string>
+
+    <string name="fetch_lyrics_show_options_title">Afficher les options de paroles</string>
+
+    <string name="found_n_matches_format">Found %d match(es)</string>
+
+    <string name="loading_lyrics">Chargement des paroles…</string>
+
+    <string name="local_lrc_already_available">Paroles locales (.lrc) déjà trouvées. Recherche en ligne ignorée.</string>
+
+    <string name="lyrics">Paroles</string>
+
+    <string name="lyrics_already_available">Paroles déjà disponibles. Recherche en ligne ignorée.</string>
+
+    <string name="lyrics_custom_search_hint">Nous n\'avons pas pu trouver les paroles automatiquement. Vous pouvez modifier le titre ou l\'artiste et essayer de rechercher manuellement.</string>
+
+    <string name="lyrics_embedded_already_available">Paroles intégrées déjà trouvées. Recherche en ligne ignorée.</string>
+
+    <string name="lyrics_fetch_timeout">Délai de connexion dépassé. Veuillez vérifier votre connexion Internet.</string>
+
+    <string name="lyrics_network_error">Erreur réseau. Veuillez vérifier votre connexion Internet.</string>
+
+    <string name="lyrics_not_found">Paroles non trouvées</string>
+
+    <string name="lyrics_provided_by">Paroles fournies par</string>
+
+    <string name="lyrics_remote_disabled">Les paroles en ligne sont désactivées dans les paramètres.</string>
+
+    <string name="lyrics_save_failed">Échec de l\'enregistrement des paroles</string>
+
+    <string name="lyrics_saved_successfully">Paroles enregistrées avec succès</string>
+
+    <string name="lyrics_server_error">Erreur serveur (code %d). Veuillez réessayer plus tard.</string>
+
+    <string name="no_lyrics_to_save">Aucune parole disponible à enregistrer</string>
+
+    <string name="reset_imported_lyrics">Réinitialiser les paroles importées</string>
+
+    <string name="save_lyrics_dialog_message">Choisissez la version à enregistrer :</string>
+
+    <string name="save_lyrics_dialog_title">Enregistrer les paroles</string>
+
+    <string name="save_plain_lyrics">Simples (texte brut)</string>
+
+    <string name="save_synced_lyrics">Synchronisées (avec repères temporels)</string>
+
+    <string name="search_lyrics_online_prompt">Souhaitez-vous rechercher des paroles en ligne ?</string>
+
+    <string name="searched_for_x_format">Recherche de \"%s\"</string>
+
+    <string name="searching_lyrics">Recherche des paroles…</string>
+</resources>

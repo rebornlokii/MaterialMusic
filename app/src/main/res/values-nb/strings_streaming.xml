@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Kunne ikke synkronisere favoritter med Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Toveis synkronisering av likte sanger med Jellyfin-favoritter</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Favoritter synkronisert med Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Synkroniser favoritter</string>
+</resources>

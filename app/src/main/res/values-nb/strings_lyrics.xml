@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failed_to_fetch_lyrics_from_remote">Kunne ikke hente sangtekster fra serveren</string>
+
+    <string name="failed_to_search_for_lyrics">Kunne ikke søke etter sangtekster</string>
+
+    <string name="fetch_lyrics_show_options_subtitle">Åpne alltid velgeren i stedet for å bruke første treff automatisk</string>
+
+    <string name="fetch_lyrics_show_options_title">Vis alternativer for sangtekst</string>
+
+    <string name="found_n_matches_format">Fant %d treff</string>
+
+    <string name="loading_lyrics">Laster sangtekster…</string>
+
+    <string name="local_lrc_already_available">Lokale (.lrc) sangtekster allerede funnet. Hoppet over netthenting.</string>
+
+    <string name="lyrics">Sangtekster</string>
+
+    <string name="lyrics_already_available">Sangtekster allerede tilgjengelig. Hoppet over netthenting.</string>
+
+    <string name="lyrics_custom_search_hint">Vi fant ikke sangtekster automatisk. Du kan redigere tittel eller artist og prøve å søke manuelt.</string>
+
+    <string name="lyrics_embedded_already_available">Innebygde sangtekster allerede funnet. Hoppet over netthenting.</string>
+
+    <string name="lyrics_fetch_timeout">Tilkoblingen ble tidsavbrutt. Vennligst sjekk internettforbindelsen din.</string>
+
+    <string name="lyrics_network_error">Nettverksfeil. Vennligst sjekk internettforbindelsen din.</string>
+
+    <string name="lyrics_not_found">Sangtekster ikke funnet</string>
+
+    <string name="lyrics_provided_by">Sangtekster levert av</string>
+
+    <string name="lyrics_remote_disabled">Sangtekster fra nett er slått av i innstillingene.</string>
+
+    <string name="lyrics_save_failed">Kunne ikke lagre sangtekster</string>
+
+    <string name="lyrics_saved_successfully">Sangtekster lagret</string>
+
+    <string name="lyrics_server_error">Serverfeil (kode %d). Vennligst prøv igjen senere.</string>
+
+    <string name="no_lyrics_to_save">Ingen sangtekster tilgjengelig å lagre</string>
+
+    <string name="reset_imported_lyrics">Nullstill importerte sangtekster</string>
+
+    <string name="save_lyrics_dialog_message">Velg versjon som skal lagres:</string>
+
+    <string name="save_lyrics_dialog_title">Lagre sangtekster</string>
+
+    <string name="save_plain_lyrics">Vanlig (kun tekst)</string>
+
+    <string name="save_synced_lyrics">Synkronisert (med tidsstempler)</string>
+
+    <string name="search_lyrics_online_prompt">Vil du søke etter sangtekster på nettet?</string>
+
+    <string name="searched_for_x_format">Søkte etter \"%s\"</string>
+
+    <string name="searching_lyrics">Søker etter sangtekster…</string>
+</resources>

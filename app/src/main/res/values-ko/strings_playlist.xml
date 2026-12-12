@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="other">플레이리스트 %d개를 정말 삭제하시겠습니까?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="other">플레이리스트 %d개를 삭제하시겠습니까?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="other">플레이리스트 %1$d개를 %2$s(으)로 내보냈습니다</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="other">곡 %d개가 즐겨찾기에 추가되었습니다</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="other">곡 %d개가 대기열에 추가되었습니다</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="other">곡 %d개가 즐겨찾기에서 제거되었습니다</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="other">곡 %d개가 다음에 재생됩니다</item>
+    </plurals>
+
+    <string name="playlist_export_failed">내보내기 실패: %1$s</string>
+
+    <string name="playlist_none_to_export">내보낼 플레이리스트가 없습니다</string>
+
+    <string name="playlist_none_to_share">공유할 플레이리스트가 없습니다</string>
+
+    <string name="playlist_not_found">플레이리스트를 찾을 수 없습니다.</string>
+
+    <string name="playlist_restored_toast">플레이리스트 복원됨</string>
+
+    <string name="playlist_share_chooser_title">플레이리스트 공유</string>
+
+    <string name="playlist_share_failed">공유 실패: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="other">플레이리스트 %d개 공유 중</item>
+    </plurals>
+</resources>

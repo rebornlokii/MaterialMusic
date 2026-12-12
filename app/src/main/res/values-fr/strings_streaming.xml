@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dash_jellyfin_sync_favorites_failed">Impossible de synchroniser les favoris avec Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_subtitle">Synchronisation bidirectionnelle des titres aimés avec les favoris Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_synced">Favoris synchronisés avec Jellyfin</string>
+
+    <string name="dash_jellyfin_sync_favorites_title">Synchroniser les favoris</string>
+</resources>

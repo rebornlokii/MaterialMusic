@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">ID d\'album non trouvé</string>
+
+    <string name="album_not_found">Album non trouvé</string>
+
+    <string name="artist_id_not_found">ID d\'artiste non trouvé</string>
+
+    <string name="could_not_find_artist">Impossible de trouver l\'artiste</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Supprimer %d chanson ?</item>
+        <item quantity="other">Supprimer %d chansons ?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Ces chansons seront définitivement supprimées de votre appareil et ne pourront pas être récupérées.</string>
+
+    <string name="disc_number_header">Disque %d</string>
+
+    <string name="error_loading_album">Erreur lors du chargement des données de l\'album : %s</string>
+
+    <string name="error_loading_artist">Erreur lors du chargement des données de l\'artiste : %s</string>
+
+    <string name="invalid_album_id">ID d\'album non valide</string>
+
+    <string name="invalid_artist_id">ID d\'artiste non valide</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">%d fichier supprimé</item>
+        <item quantity="other">%d fichiers supprimés</item>
+    </plurals>
+
+    <string name="no_valid_songs">Aucune chanson valide trouvée à lire</string>
+
+    <string name="unknown_album">Album inconnu</string>
+
+    <string name="unknown_artist">Artiste inconnu</string>
+
+    <string name="unknown_song_title">Piste inconnue</string>
+</resources>

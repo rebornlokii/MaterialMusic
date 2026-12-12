@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="album_id_not_found">Identifikátor albumu sa nenašiel</string>
+
+    <string name="album_not_found">Album sa nenašiel</string>
+
+    <string name="artist_id_not_found">Identifikátor interpreta sa nenašiel</string>
+
+    <string name="could_not_find_artist">Interpreta sa nepodarilo nájsť</string>
+
+    <plurals name="delete_songs_confirmation_title">
+        <item quantity="one">Odstrániť %d skladbu?</item>
+        <item quantity="few">Odstrániť %d skladby?</item>
+        <item quantity="many">Odstrániť %d skladby?</item>
+        <item quantity="other">Odstrániť %d skladieb?</item>
+    </plurals>
+
+    <string name="delete_songs_permanent_message">Tieto skladby sa natrvalo odstránia zo zariadenia a nebude možné ich obnoviť.</string>
+
+    <string name="disc_number_header">Disk %d</string>
+
+    <string name="error_loading_album">Chyba pri načítaní údajov o albume: %s</string>
+
+    <string name="error_loading_artist">Chyba pri načítaní údajov o interpretovi: %s</string>
+
+    <string name="invalid_album_id">Neplatný identifikátor albumu</string>
+
+    <string name="invalid_artist_id">Neplatný identifikátor interpreta</string>
+
+    <plurals name="n_files_deleted">
+        <item quantity="one">Odstránil sa %d súbor</item>
+        <item quantity="few">Odstránili sa %d súbory</item>
+        <item quantity="many">Odstránilo sa %d súboru</item>
+        <item quantity="other">Odstránilo sa %d súborov</item>
+    </plurals>
+
+    <string name="no_valid_songs">Nenašli sa žiadne skladby na prehratie</string>
+
+    <string name="unknown_album">Neznámy album</string>
+
+    <string name="unknown_artist">Neznámy interpret</string>
+
+    <string name="unknown_song_title">Neznáma skladba</string>
+</resources>

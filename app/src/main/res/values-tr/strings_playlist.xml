@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="delete_playlists_confirmation_body">
+        <item quantity="one">%d çalma listesini silmek istediğinizden emin misiniz?</item>
+        <item quantity="other">%d çalma listesini silmek istediğinizden emin misiniz?</item>
+    </plurals>
+
+    <plurals name="delete_playlists_confirmation_title">
+        <item quantity="one">%d çalma listesi silinsin mi?</item>
+        <item quantity="other">%d çalma listesi silinsin mi?</item>
+    </plurals>
+
+    <plurals name="exported_playlists_message">
+        <item quantity="one">%1$d çalma listesi %2$s konumuna dışa aktarıldı</item>
+        <item quantity="other">%1$d çalma listesi %2$s konumuna dışa aktarıldı</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_favorites">
+        <item quantity="one">%d şarkı favorilere eklendi</item>
+        <item quantity="other">%d şarkı favorilere eklendi</item>
+    </plurals>
+
+    <plurals name="n_songs_added_to_queue">
+        <item quantity="one">%d şarkı sıraya eklendi</item>
+        <item quantity="other">%d şarkı sıraya eklendi</item>
+    </plurals>
+
+    <plurals name="n_songs_removed_from_favorites">
+        <item quantity="one">%d şarkı favorilerden çıkarıldı</item>
+        <item quantity="other">%d şarkı favorilerden çıkarıldı</item>
+    </plurals>
+
+    <plurals name="n_songs_will_play_next">
+        <item quantity="one">Sırada %d şarkı oynatılacak</item>
+        <item quantity="other">Sırada %d şarkı oynatılacak</item>
+    </plurals>
+
+    <string name="playlist_export_failed">Dışa aktarma başarısız oldu: %1$s</string>
+
+    <string name="playlist_none_to_export">Dışa aktarılacak çalma listesi yok</string>
+
+    <string name="playlist_none_to_share">Paylaşılacak çalma listesi yok</string>
+
+    <string name="playlist_not_found">Çalma listesi bulunamadı.</string>
+
+    <string name="playlist_restored_toast">Çalma listesi geri yüklendi</string>
+
+    <string name="playlist_share_chooser_title">Çalma listelerini paylaş</string>
+
+    <string name="playlist_share_failed">Paylaşım başarısız oldu: %1$s</string>
+
+    <plurals name="sharing_playlists_message">
+        <item quantity="one">%d çalma listesi paylaşılıyor</item>
+        <item quantity="other">%d çalma listesi paylaşılıyor</item>
+    </plurals>
+</resources>

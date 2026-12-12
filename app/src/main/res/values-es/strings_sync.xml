@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_background_sync_cache">Limpiando caché de portadas…</string>
+
+    <string name="library_background_sync_cloud">Sincronizando fuentes en la nube…</string>
+
+    <string name="library_background_sync_lyrics">Buscando letras…</string>
+
+    <string name="sync_complete">Sincronización completada</string>
+
+    <string name="sync_failed_toast">Error al sincronizar la biblioteca. Desliza hacia abajo para actualizar e inténtalo de nuevo.</string>
+
+    <string name="sync_files_progress">%1$d de %2$d archivos</string>
+
+    <string name="sync_in_progress">Sincronizando biblioteca…</string>
+
+    <string name="sync_pending">Esperando…</string>
+
+    <string name="sync_preparing_library">Preparando tu biblioteca…</string>
+
+    <string name="sync_processing">Procesando archivos…</string>
+
+    <string name="sync_scanned_count">%1$d de %2$d canciones escaneadas</string>
+
+    <string name="sync_scanning">Escaneando archivos de música…</string>
+
+    <string name="syncing_library">Sincronizando biblioteca…</string>
+</resources>

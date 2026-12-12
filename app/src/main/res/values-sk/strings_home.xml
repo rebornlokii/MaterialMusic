@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recently_added_play_cd">Prehrať nedávno pridané skladby</string>
+
+    <string name="home_recently_added_title">Nedávno pridané</string>
+
+    <string name="home_your_mix_queue_name">Váš mix</string>
+
+    <string name="home_your_mix_subtitle">Dnešný mix pre vás</string>
+</resources>
