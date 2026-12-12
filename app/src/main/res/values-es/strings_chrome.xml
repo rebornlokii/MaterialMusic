@@ -29,6 +29,14 @@
 
     <string name="mini_player_preparing_playback">Preparando la reproducción…</string>
 
+    <string name="player_cd_cloud_stream">Transmisión en la nube</string>
+
+    <string name="player_cd_collapse">Minimizar reproductor</string>
+
+    <string name="player_cd_lyrics">Letras</string>
+
+    <string name="player_cd_queue">Cola</string>
+
     <string name="queue_name_all_songs_shuffled">Todas las canciones (aleatorio)</string>
 
     <string name="queue_name_liked_songs">Canciones que me gustan</string>

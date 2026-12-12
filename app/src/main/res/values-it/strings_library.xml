@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">ID artista non trovato</string>
 
+    <string name="cd_artist">Artista</string>
+
     <string name="cd_artist_format">Artista: %1$s</string>
+
+    <string name="cd_folder">Cartella</string>
 
     <string name="cd_generic_artist">Artista generico</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Riproduzione casuale album</string>
 
     <string name="cd_toggle_grid_list">Alterna vista griglia/elenco</string>
+
+    <string name="cloud_only">Solo cloud</string>
+
+    <string name="cloud_sources_heading">Cloud</string>
 
     <string name="could_not_find_artist">Impossibile trovare l\'artista</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disco %d</string>
 
+    <string name="edit_library_tabs_cd">Modifica</string>
+
     <string name="error_loading_album">Errore durante il caricamento dei dati dell\'album: %s</string>
 
     <string name="error_loading_artist">Errore durante il caricamento dei dati dell\'artista: %s</string>
 
+    <string name="folder_name_fallback">Cartella</string>
+
     <string name="invalid_album_id">ID album non valido</string>
 
     <string name="invalid_artist_id">ID artista non valido</string>
+
+    <string name="library_tabs_sheet_subtitle">Passa direttamente a qualsiasi scheda o riordinala.</string>
+
+    <string name="library_tabs_sheet_title">Schede libreria</string>
+
+    <string name="library_title">Libreria</string>
+
+    <string name="merge_playlists_body">Questo unirà %1$d playlist selezionate in una sola.</string>
+
+    <string name="merge_playlists_placeholder">Playlist unita</string>
+
+    <string name="merge_playlists_prompt">Inserisci un nome per la playlist unita:</string>
+
+    <string name="merge_playlists_title">Unisci playlist</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d file eliminato</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">Nessun brano valido trovato da riprodurre</string>
 
+    <string name="playlist_view">Visualizzazione playlist</string>
+
+    <string name="reorder_tabs_cd">Riordina schede</string>
+
     <string name="reorder_tabs_hidden_title">Schede nascoste</string>
 
     <string name="reorder_tabs_hide_action">Nascondi scheda</string>
+
+    <string name="reorder_tabs_label">Riordina schede</string>
 
     <string name="reorder_tabs_reordering">Riordinamento schede…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Schede visibili</string>
 
+    <string name="sd_card_unavailable">La scheda SD non è disponibile al momento.</string>
+
+    <string name="storage_internal">Interna</string>
+
+    <string name="storage_sd_card">Scheda SD</string>
+
+    <string name="switch_is_on">Interruttore attivo</string>
+
     <string name="unknown_album">Album sconosciuto</string>
 
     <string name="unknown_artist">Artista sconosciuto</string>
 
     <string name="unknown_song_title">Traccia sconosciuta</string>
+
+    <string name="view_section_layout">Layout</string>
+
+    <string name="view_section_view">Visualizzazione</string>
 </resources>

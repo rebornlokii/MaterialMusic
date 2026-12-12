@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">لم يتم العثور على معرف الفنان</string>
 
+    <string name="cd_artist">الفنان</string>
+
     <string name="cd_artist_format">الفنان: %1$s</string>
+
+    <string name="cd_folder">مجلد</string>
 
     <string name="cd_generic_artist">فنان عام</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">تشغيل الألبوم عشوائياً</string>
 
     <string name="cd_toggle_grid_list">تبديل عرض الشبكة/القائمة</string>
+
+    <string name="cloud_only">سحابي فقط</string>
+
+    <string name="cloud_sources_heading">سحابي</string>
 
     <string name="could_not_find_artist">تعذر العثور على الفنان</string>
 
@@ -67,13 +75,31 @@
 
     <string name="disc_number_header">القرص %d</string>
 
+    <string name="edit_library_tabs_cd">تعديل</string>
+
     <string name="error_loading_album">خطأ أثناء تحميل بيانات الألبوم: %s</string>
 
     <string name="error_loading_artist">خطأ أثناء تحميل بيانات الفنان: %s</string>
 
+    <string name="folder_name_fallback">مجلد</string>
+
     <string name="invalid_album_id">معرف الألبوم غير صالح</string>
 
     <string name="invalid_artist_id">معرف الفنان غير صالح</string>
+
+    <string name="library_tabs_sheet_subtitle">الانتقال مباشرة إلى أي علامة تبويب أو إعادة ترتيبها.</string>
+
+    <string name="library_tabs_sheet_title">علامات تبويب المكتبة</string>
+
+    <string name="library_title">المكتبة</string>
+
+    <string name="merge_playlists_body">سيؤدي هذا إلى دمج %1$d من قوائم التشغيل المحددة في قائمة واحدة.</string>
+
+    <string name="merge_playlists_placeholder">قائمة تشغيل مدمجة</string>
+
+    <string name="merge_playlists_prompt">أدخل اسماً لقائمة التشغيل المدمجة:</string>
+
+    <string name="merge_playlists_title">دمج قوائم التشغيل</string>
 
     <plurals name="n_files_deleted">
         <item quantity="zero">لم يتم حذف أي ملف</item>
@@ -86,9 +112,15 @@
 
     <string name="no_valid_songs">لم يتم العثور على أغانٍ صالحة للتشغيل</string>
 
+    <string name="playlist_view">عرض قوائم التشغيل</string>
+
+    <string name="reorder_tabs_cd">إعادة ترتيب علامات التبويب</string>
+
     <string name="reorder_tabs_hidden_title">علامات التبويب المخفية</string>
 
     <string name="reorder_tabs_hide_action">إخفاء علامة التبويب</string>
+
+    <string name="reorder_tabs_label">إعادة ترتيب علامات التبويب</string>
 
     <string name="reorder_tabs_reordering">جاري إعادة ترتيب علامات التبويب…</string>
 
@@ -102,9 +134,21 @@
 
     <string name="reorder_tabs_visible_title">علامات التبويب المرئية</string>
 
+    <string name="sd_card_unavailable">بطاقة SD غير متاحة حالياً.</string>
+
+    <string name="storage_internal">الذاكرة الداخلية</string>
+
+    <string name="storage_sd_card">بطاقة SD</string>
+
+    <string name="switch_is_on">المفتاح مفعل</string>
+
     <string name="unknown_album">ألبوم مجهول</string>
 
     <string name="unknown_artist">فنان مجهول</string>
 
     <string name="unknown_song_title">مسار مجهول</string>
+
+    <string name="view_section_layout">التخطيط</string>
+
+    <string name="view_section_view">عرض</string>
 </resources>

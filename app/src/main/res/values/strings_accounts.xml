@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Available services</string>
 
+    <string name="accounts_connect_service">Connect %1$s</string>
+
+    <string name="accounts_linked_services">Linked Services</string>
+
     <string name="accounts_listenbrainz_connect">Connect</string>
 
     <string name="accounts_listenbrainz_connect_failed">Couldn\'t connect. Check your token and server URL, then try again.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Connect ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">User token</string>
+
+    <string name="accounts_logging_out">Logging out…</string>
+
+    <string name="accounts_no_linked_body">Connect a provider to manage it from this screen.</string>
+
+    <string name="accounts_no_linked_title">No linked accounts yet</string>
+
+    <string name="accounts_open_service">Open Service</string>
+
+    <string name="accounts_status_connected">Connected</string>
 
     <string name="accounts_unable_open_screen">Unable to open this screen right now.</string>
 </resources>

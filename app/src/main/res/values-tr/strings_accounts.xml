@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Kullanılabilir hizmetler</string>
 
+    <string name="accounts_connect_service">%1$s Bağla</string>
+
+    <string name="accounts_linked_services">Bağlantılı Hizmetler</string>
+
     <string name="accounts_listenbrainz_connect">Bağlan</string>
 
     <string name="accounts_listenbrainz_connect_failed">Bağlanılamadı. Jetonunuzu ve sunucu URL\'sini kontrol edip tekrar deneyin.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">ListenBrainz\'e Bağlan</string>
 
     <string name="accounts_listenbrainz_token_hint">Kullanıcı jetonu</string>
+
+    <string name="accounts_logging_out">Oturum kapatılıyor…</string>
+
+    <string name="accounts_no_linked_body">Bu ekrandan yönetmek için bir sağlayıcı bağlayın.</string>
+
+    <string name="accounts_no_linked_title">Henüz bağlantılı hesap yok</string>
+
+    <string name="accounts_open_service">Hizmeti Aç</string>
+
+    <string name="accounts_status_connected">Bağlandı</string>
 
     <string name="accounts_unable_open_screen">Bu ekran şu anda açılamıyor.</string>
 </resources>

@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Dostupné služby</string>
 
+    <string name="accounts_connect_service">Připojit %1$s</string>
+
+    <string name="accounts_linked_services">Propojené služby</string>
+
     <string name="accounts_listenbrainz_connect">Připojit</string>
 
     <string name="accounts_listenbrainz_connect_failed">Připojení se nezdařilo. Zkontrolujte token a adresu serveru a zkuste to znovu.</string>
@@ -41,6 +45,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Připojit ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Uživatelský token</string>
+
+    <string name="accounts_logging_out">Odhlašování…</string>
+
+    <string name="accounts_no_linked_body">Připojte poskytovatele a spravujte ho odsud.</string>
+
+    <string name="accounts_no_linked_title">Zatím nejsou propojené žádné účty</string>
+
+    <string name="accounts_open_service">Otevřít službu</string>
+
+    <string name="accounts_status_connected">Připojeno</string>
 
     <string name="accounts_unable_open_screen">Tuto obrazovku teď nelze otevřít.</string>
 </resources>

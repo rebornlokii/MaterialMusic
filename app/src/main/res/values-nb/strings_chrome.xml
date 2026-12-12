@@ -29,6 +29,14 @@
 
     <string name="mini_player_preparing_playback">Forbereder avspilling…</string>
 
+    <string name="player_cd_cloud_stream">Skystrøm</string>
+
+    <string name="player_cd_collapse">Minimer spiller</string>
+
+    <string name="player_cd_lyrics">Sangtekster</string>
+
+    <string name="player_cd_queue">Kø</string>
+
     <string name="queue_name_all_songs_shuffled">Alle sanger (blandet)</string>
 
     <string name="queue_name_liked_songs">Likte sanger</string>

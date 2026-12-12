@@ -8,7 +8,11 @@
 
     <string name="artist_id_not_found">Identifikátor interpreta sa nenašiel</string>
 
+    <string name="cd_artist">Interpret</string>
+
     <string name="cd_artist_format">Interpret: %1$s</string>
+
+    <string name="cd_folder">Priečinok</string>
 
     <string name="cd_generic_artist">Ilustračný obrázok interpreta</string>
 
@@ -21,6 +25,10 @@
     <string name="cd_shuffle_play_album">Prehrať album náhodne</string>
 
     <string name="cd_toggle_grid_list">Prepnúť medzi mriežkou a zoznamom</string>
+
+    <string name="cloud_only">Len z cloudu</string>
+
+    <string name="cloud_sources_heading">Cloudové zdroje</string>
 
     <string name="could_not_find_artist">Interpreta sa nepodarilo nájsť</string>
 
@@ -59,13 +67,31 @@
 
     <string name="disc_number_header">Disk %d</string>
 
+    <string name="edit_library_tabs_cd">Upraviť</string>
+
     <string name="error_loading_album">Chyba pri načítaní údajov o albume: %s</string>
 
     <string name="error_loading_artist">Chyba pri načítaní údajov o interpretovi: %s</string>
 
+    <string name="folder_name_fallback">Priečinok</string>
+
     <string name="invalid_album_id">Neplatný identifikátor albumu</string>
 
     <string name="invalid_artist_id">Neplatný identifikátor interpreta</string>
+
+    <string name="library_tabs_sheet_subtitle">Prejdite priamo na ľubovoľnú kartu alebo zmeňte ich poradie.</string>
+
+    <string name="library_tabs_sheet_title">Karty knižnice</string>
+
+    <string name="library_title">Knižnica</string>
+
+    <string name="merge_playlists_body">Vybrané zoznamy skladieb sa zlúčia do jedného (počet: %1$d).</string>
+
+    <string name="merge_playlists_placeholder">Zlúčený zoznam skladieb</string>
+
+    <string name="merge_playlists_prompt">Zadajte názov zlúčeného zoznamu skladieb:</string>
+
+    <string name="merge_playlists_title">Zlúčiť zoznamy skladieb</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">Odstránil sa %d súbor</item>
@@ -76,9 +102,15 @@
 
     <string name="no_valid_songs">Nenašli sa žiadne skladby na prehratie</string>
 
+    <string name="playlist_view">Zobrazenie zoznamov skladieb</string>
+
+    <string name="reorder_tabs_cd">Zmeniť poradie kariet</string>
+
     <string name="reorder_tabs_hidden_title">Skryté karty</string>
 
     <string name="reorder_tabs_hide_action">Skryť kartu</string>
+
+    <string name="reorder_tabs_label">Zmeniť poradie kariet</string>
 
     <string name="reorder_tabs_reordering">Upravuje sa poradie kariet…</string>
 
@@ -92,9 +124,21 @@
 
     <string name="reorder_tabs_visible_title">Viditeľné karty</string>
 
+    <string name="sd_card_unavailable">Karta SD momentálne nie je dostupná.</string>
+
+    <string name="storage_internal">Interné úložisko</string>
+
+    <string name="storage_sd_card">Karta SD</string>
+
+    <string name="switch_is_on">Prepínač je zapnutý</string>
+
     <string name="unknown_album">Neznámy album</string>
 
     <string name="unknown_artist">Neznámy interpret</string>
 
     <string name="unknown_song_title">Neznáma skladba</string>
+
+    <string name="view_section_layout">Rozloženie</string>
+
+    <string name="view_section_view">Zobrazenie</string>
 </resources>

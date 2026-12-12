@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">Artist ID not found</string>
 
+    <string name="cd_artist">Artist</string>
+
     <string name="cd_artist_format">Artist: %1$s</string>
+
+    <string name="cd_folder">Folder</string>
 
     <string name="cd_generic_artist">Generic artist</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Shuffle play album</string>
 
     <string name="cd_toggle_grid_list">Toggle grid/list view</string>
+
+    <string name="cloud_only">Cloud Only</string>
+
+    <string name="cloud_sources_heading">Cloud</string>
 
     <string name="could_not_find_artist">Could not find the artist</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disc %d</string>
 
+    <string name="edit_library_tabs_cd">Edit</string>
+
     <string name="error_loading_album">Error loading album data: %s</string>
 
     <string name="error_loading_artist">Error loading artist data: %s</string>
 
+    <string name="folder_name_fallback">Folder</string>
+
     <string name="invalid_album_id">Invalid album ID</string>
 
     <string name="invalid_artist_id">Invalid artist ID</string>
+
+    <string name="library_tabs_sheet_subtitle">Jump directly to any tab or reorder them.</string>
+
+    <string name="library_tabs_sheet_title">Library tabs</string>
+
+    <string name="library_title">Library</string>
+
+    <string name="merge_playlists_body">This will merge %1$d selected playlists into one.</string>
+
+    <string name="merge_playlists_placeholder">Merged Playlist</string>
+
+    <string name="merge_playlists_prompt">Enter a name for the merged playlist:</string>
+
+    <string name="merge_playlists_title">Merge Playlists</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d file deleted</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">No valid songs found to play</string>
 
+    <string name="playlist_view">Playlist View</string>
+
+    <string name="reorder_tabs_cd">Reorder tabs</string>
+
     <string name="reorder_tabs_hidden_title">Hidden tabs</string>
 
     <string name="reorder_tabs_hide_action">Hide tab</string>
+
+    <string name="reorder_tabs_label">Reorder tabs</string>
 
     <string name="reorder_tabs_reordering">Reordering tabs…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Visible tabs</string>
 
+    <string name="sd_card_unavailable">SD card is not available right now.</string>
+
+    <string name="storage_internal">Internal</string>
+
+    <string name="storage_sd_card">SD Card</string>
+
+    <string name="switch_is_on">Switch is on</string>
+
     <string name="unknown_album">Unknown album</string>
 
     <string name="unknown_artist">Unknown artist</string>
 
     <string name="unknown_song_title">Unknown track</string>
+
+    <string name="view_section_layout">Layout</string>
+
+    <string name="view_section_view">View</string>
 </resources>

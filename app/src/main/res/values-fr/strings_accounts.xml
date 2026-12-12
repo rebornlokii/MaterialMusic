@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Services disponibles</string>
 
+    <string name="accounts_connect_service">Connecter %1$s</string>
+
+    <string name="accounts_linked_services">Services associés</string>
+
     <string name="accounts_listenbrainz_connect">Se connecter</string>
 
     <string name="accounts_listenbrainz_connect_failed">Connexion impossible. Vérifiez votre jeton et l\'URL du serveur, puis réessayez.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Connecter ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Jeton utilisateur</string>
+
+    <string name="accounts_logging_out">Déconnexion…</string>
+
+    <string name="accounts_no_linked_body">Connectez un fournisseur pour le gérer depuis cet écran.</string>
+
+    <string name="accounts_no_linked_title">Aucun compte associé pour le moment</string>
+
+    <string name="accounts_open_service">Ouvrir le service</string>
+
+    <string name="accounts_status_connected">Connecté</string>
 
     <string name="accounts_unable_open_screen">Impossible d\'ouvrir cet écran pour le moment.</string>
 </resources>

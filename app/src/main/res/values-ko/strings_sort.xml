@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sort_ascending">오름차순</string>
+
+    <string name="sort_by">정렬 기준</string>
+
+    <string name="sort_descending">내림차순</string>
+
     <string name="sort_method_album">앨범</string>
 
     <!-- Sort method labels for the songs inside a folder -->
@@ -31,4 +37,10 @@
     <string name="sort_method_subfolder_count">하위 폴더 수</string>
 
     <string name="sort_method_title">제목</string>
+
+    <string name="sort_order">순서</string>
+
+    <string name="sort_original_order">원래 순서</string>
+
+    <string name="sort_source">소스</string>
 </resources>

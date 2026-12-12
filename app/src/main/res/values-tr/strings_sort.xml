@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sort_ascending">Artan</string>
+
+    <string name="sort_by">Sıralama Kriteri</string>
+
+    <string name="sort_descending">Azalan</string>
+
     <string name="sort_method_album">Albüm</string>
 
     <!-- Sort method labels for the songs inside a folder -->
@@ -31,4 +37,10 @@
     <string name="sort_method_subfolder_count">Alt Klasör Sayısı</string>
 
     <string name="sort_method_title">Başlık</string>
+
+    <string name="sort_order">Sıralama</string>
+
+    <string name="sort_original_order">Orijinal Sıra</string>
+
+    <string name="sort_source">Kaynak</string>
 </resources>

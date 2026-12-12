@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sort_ascending">تصاعدي</string>
+
+    <string name="sort_by">فرز حسب</string>
+
+    <string name="sort_descending">تنازلي</string>
+
     <string name="sort_method_album">الألبوم</string>
 
     <!-- Sort method labels for the songs inside a folder -->
@@ -31,4 +37,10 @@
     <string name="sort_method_subfolder_count">عدد المجلدات الفرعية</string>
 
     <string name="sort_method_title">العنوان</string>
+
+    <string name="sort_order">الترتيب</string>
+
+    <string name="sort_original_order">الترتيب الأصلي</string>
+
+    <string name="sort_source">المصدر</string>
 </resources>

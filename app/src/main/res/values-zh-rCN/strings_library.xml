@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">未找到该歌手ID</string>
 
+    <string name="cd_artist">艺术家</string>
+
     <string name="cd_artist_format">艺术家：%1$s</string>
+
+    <string name="cd_folder">文件夹</string>
 
     <string name="cd_generic_artist">未知艺术家</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">随机播放专辑</string>
 
     <string name="cd_toggle_grid_list">切换网格/列表视图</string>
+
+    <string name="cloud_only">仅云端</string>
+
+    <string name="cloud_sources_heading">云端</string>
 
     <string name="could_not_find_artist">找不到该歌手</string>
 
@@ -62,13 +70,31 @@
 
     <string name="disc_number_header">第 %d 碟</string>
 
+    <string name="edit_library_tabs_cd">编辑</string>
+
     <string name="error_loading_album">加载专辑数据出错：%s</string>
 
     <string name="error_loading_artist">加载歌手数据出错：%s</string>
 
+    <string name="folder_name_fallback">文件夹</string>
+
     <string name="invalid_album_id">无效的专辑ID</string>
 
     <string name="invalid_artist_id">无效的歌手ID</string>
+
+    <string name="library_tabs_sheet_subtitle">快速跳转至任意标签，或是调整标签顺序。</string>
+
+    <string name="library_tabs_sheet_title">音乐库标签</string>
+
+    <string name="library_title">音乐库</string>
+
+    <string name="merge_playlists_body">将会把选中的 %1$d 个歌单合并为一个。</string>
+
+    <string name="merge_playlists_placeholder">合并后的歌单</string>
+
+    <string name="merge_playlists_prompt">输入合并后歌单的名称：</string>
+
+    <string name="merge_playlists_title">合并歌单</string>
 
     <plurals name="n_files_deleted">
         <item quantity="other">已删除 %d 个文件</item>
@@ -76,9 +102,15 @@
 
     <string name="no_valid_songs">没有可播放的歌曲</string>
 
+    <string name="playlist_view">歌单视图</string>
+
+    <string name="reorder_tabs_cd">调整标签顺序</string>
+
     <string name="reorder_tabs_hidden_title">已隐藏的标签</string>
 
     <string name="reorder_tabs_hide_action">隐藏标签</string>
+
+    <string name="reorder_tabs_label">调整标签顺序</string>
 
     <string name="reorder_tabs_reordering">正在调整标签顺序…</string>
 
@@ -92,9 +124,21 @@
 
     <string name="reorder_tabs_visible_title">已显示的标签</string>
 
+    <string name="sd_card_unavailable">SD卡当前不可用。</string>
+
+    <string name="storage_internal">内置存储</string>
+
+    <string name="storage_sd_card">SD卡</string>
+
+    <string name="switch_is_on">开关已开启</string>
+
     <string name="unknown_album">未知专辑</string>
 
     <string name="unknown_artist">未知歌手</string>
 
     <string name="unknown_song_title">未知曲目</string>
+
+    <string name="view_section_layout">布局</string>
+
+    <string name="view_section_view">视图</string>
 </resources>

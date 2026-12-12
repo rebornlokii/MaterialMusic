@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Tilgjengelige tjenester</string>
 
+    <string name="accounts_connect_service">Koble til %1$s</string>
+
+    <string name="accounts_linked_services">Tilknyttede tjenester</string>
+
     <string name="accounts_listenbrainz_connect">Koble til</string>
 
     <string name="accounts_listenbrainz_connect_failed">Kunne ikke koble til. Sjekk tokenet og server-URL-en, og prøv igjen.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Koble til ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Brukertoken</string>
+
+    <string name="accounts_logging_out">Logger ut…</string>
+
+    <string name="accounts_no_linked_body">Koble til en leverandør for å administrere den fra denne skjermen.</string>
+
+    <string name="accounts_no_linked_title">Ingen tilkoblede kontoer ennå</string>
+
+    <string name="accounts_open_service">Åpne tjeneste</string>
+
+    <string name="accounts_status_connected">Tilkoblet</string>
 
     <string name="accounts_unable_open_screen">Kan ikke åpne denne skjermen akkurat nå.</string>
 </resources>

@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">ID artis tidak ditemukan</string>
 
+    <string name="cd_artist">Artis</string>
+
     <string name="cd_artist_format">Artis: %1$s</string>
+
+    <string name="cd_folder">Folder</string>
 
     <string name="cd_generic_artist">Artis umum</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Putar acak album</string>
 
     <string name="cd_toggle_grid_list">Alihkan tampilan kisi/daftar</string>
+
+    <string name="cloud_only">Hanya Cloud</string>
+
+    <string name="cloud_sources_heading">Cloud</string>
 
     <string name="could_not_find_artist">Tidak dapat menemukan artis</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disc %d</string>
 
+    <string name="edit_library_tabs_cd">Edit</string>
+
     <string name="error_loading_album">Kesalahan memuat data album: %s</string>
 
     <string name="error_loading_artist">Kesalahan memuat data artis: %s</string>
 
+    <string name="folder_name_fallback">Folder</string>
+
     <string name="invalid_album_id">ID album tidak valid</string>
 
     <string name="invalid_artist_id">ID artis tidak valid</string>
+
+    <string name="library_tabs_sheet_subtitle">Lompat langsung ke tab mana pun atau urutkan ulang.</string>
+
+    <string name="library_tabs_sheet_title">Tab pustaka</string>
+
+    <string name="library_title">Pustaka</string>
+
+    <string name="merge_playlists_body">Ini akan menggabungkan %1$d playlist terpilih menjadi satu.</string>
+
+    <string name="merge_playlists_placeholder">Playlist Gabungan</string>
+
+    <string name="merge_playlists_prompt">Masukkan nama untuk playlist gabungan:</string>
+
+    <string name="merge_playlists_title">Gabungkan Playlist</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d file dihapus</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">Tidak ditemukan lagu yang valid untuk diputar</string>
 
+    <string name="playlist_view">Tampilan Playlist</string>
+
+    <string name="reorder_tabs_cd">Urutkan ulang tab</string>
+
     <string name="reorder_tabs_hidden_title">Tab tersembunyi</string>
 
     <string name="reorder_tabs_hide_action">Sembunyikan tab</string>
+
+    <string name="reorder_tabs_label">Urutkan ulang tab</string>
 
     <string name="reorder_tabs_reordering">Mengurutkan ulang tab…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Tab yang terlihat</string>
 
+    <string name="sd_card_unavailable">Kartu SD tidak tersedia saat ini.</string>
+
+    <string name="storage_internal">Internal</string>
+
+    <string name="storage_sd_card">Kartu SD</string>
+
+    <string name="switch_is_on">Sakelar aktif</string>
+
     <string name="unknown_album">Album tidak dikenal</string>
 
     <string name="unknown_artist">Artis tidak dikenal</string>
 
     <string name="unknown_song_title">Trek tidak dikenal</string>
+
+    <string name="view_section_layout">Tata letak</string>
+
+    <string name="view_section_view">Tampilan</string>
 </resources>

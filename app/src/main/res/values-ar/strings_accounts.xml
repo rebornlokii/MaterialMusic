@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">الخدمات المتاحة</string>
 
+    <string name="accounts_connect_service">ربط %1$s</string>
+
+    <string name="accounts_linked_services">الخدمات المرتبطة</string>
+
     <string name="accounts_listenbrainz_connect">اتصال</string>
 
     <string name="accounts_listenbrainz_connect_failed">تعذر الاتصال. تحقق من الرمز المميز وعنوان الخادم، ثم أعد المحاولة.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">الاتصال بـ ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">الرمز المميز للمستخدم</string>
+
+    <string name="accounts_logging_out">جاري تسجيل الخروج…</string>
+
+    <string name="accounts_no_linked_body">قم بربط أحد المزودين لتتمكن من إدارته من هذه الشاشة.</string>
+
+    <string name="accounts_no_linked_title">لا توجد حسابات مرتبطة بعد</string>
+
+    <string name="accounts_open_service">فتح الخدمة</string>
+
+    <string name="accounts_status_connected">متصل</string>
 
     <string name="accounts_unable_open_screen">تعذر فتح هذه الشاشة في الوقت الحالي.</string>
 </resources>

@@ -29,6 +29,14 @@
 
     <string name="mini_player_preparing_playback">Đang chuẩn bị phát…</string>
 
+    <string name="player_cd_cloud_stream">Phát từ đám mây</string>
+
+    <string name="player_cd_collapse">Thu gọn trình phát</string>
+
+    <string name="player_cd_lyrics">Lời bài hát</string>
+
+    <string name="player_cd_queue">Hàng đợi phát nhạc</string>
+
     <string name="queue_name_all_songs_shuffled">Tất cả bài hát (Xáo trộn)</string>
 
     <string name="queue_name_liked_songs">Bài hát đã thích</string>

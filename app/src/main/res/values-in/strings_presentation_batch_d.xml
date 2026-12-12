@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Perbarui</string>
 
-    <string name="presentation_batch_d_cd_artist">Artis</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Tutup %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Buka %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Folder</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Buka album %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Ubah foto</string>
 
-    <string name="presentation_batch_d_cloud_only">Hanya Cloud</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Cloud</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Edit gambar artis</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Edit</string>
 
     <string name="presentation_batch_d_eq_band_bass">Bass</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">Volume</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Folder</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Lompat langsung ke tab mana pun atau urutkan ulang.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Tab pustaka</string>
-
-    <string name="presentation_batch_d_library_title">Pustaka</string>
-
     <string name="presentation_batch_d_loading">Memuat…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Volume</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Ini akan menggabungkan %1$d playlist terpilih menjadi satu.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Playlist Gabungan</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Masukkan nama untuk playlist gabungan:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Gabungkan Playlist</string>
-
     <string name="presentation_batch_d_open_settings_cd">Pengaturan</string>
 
-    <string name="presentation_batch_d_playlist_view">Tampilan Playlist</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Urutkan ulang tab</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Urutkan ulang tab</string>
-
     <string name="presentation_batch_d_reset_to_default">Reset ke default</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">Kartu SD tidak tersedia saat ini.</string>
-
-    <string name="presentation_batch_d_sort_by">Urutkan berdasarkan</string>
-
-    <string name="presentation_batch_d_storage_internal">Internal</string>
-
-    <string name="presentation_batch_d_storage_sd_card">Kartu SD</string>
 
     <string name="presentation_batch_d_transition_active_status">Status Aktif</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">Grid</string>
 
     <string name="presentation_batch_d_view_list">List</string>
-
-    <string name="presentation_batch_d_view_section_layout">Tata letak</string>
-
-    <string name="presentation_batch_d_view_section_view">Tampilan</string>
 </resources>

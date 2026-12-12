@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Aktualizovať</string>
 
-    <string name="presentation_batch_d_cd_artist">Interpret</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Zbaliť %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Rozbaliť %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Priečinok</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Otvoriť album %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Zmeniť fotografiu</string>
 
-    <string name="presentation_batch_d_cloud_only">Len z cloudu</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Cloudové zdroje</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Upraviť obrázok interpreta</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Upraviť</string>
 
     <string name="presentation_batch_d_eq_band_bass">Basy</string>
 
@@ -68,14 +58,6 @@
 
     <string name="presentation_batch_d_eq_volume">Hlasitosť</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Priečinok</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Prejdite priamo na ľubovoľnú kartu alebo zmeňte ich poradie.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Karty knižnice</string>
-
-    <string name="presentation_batch_d_library_title">Knižnica</string>
-
     <string name="presentation_batch_d_loading">Načítava sa…</string>
 
     <string name="presentation_batch_d_mashup_crossfader">Prelínač</string>
@@ -100,31 +82,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Hlasitosť</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Vybrané zoznamy skladieb sa zlúčia do jedného (počet: %1$d).</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Zlúčený zoznam skladieb</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Zadajte názov zlúčeného zoznamu skladieb:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Zlúčiť zoznamy skladieb</string>
-
     <string name="presentation_batch_d_open_settings_cd">Nastavenia</string>
 
-    <string name="presentation_batch_d_playlist_view">Zobrazenie zoznamov skladieb</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Zmeniť poradie kariet</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Zmeniť poradie kariet</string>
-
     <string name="presentation_batch_d_reset_to_default">Obnoviť predvolené</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">Karta SD momentálne nie je dostupná.</string>
-
-    <string name="presentation_batch_d_sort_by">Zoradiť podľa</string>
-
-    <string name="presentation_batch_d_storage_internal">Interné úložisko</string>
-
-    <string name="presentation_batch_d_storage_sd_card">Karta SD</string>
 
     <string name="presentation_batch_d_transition_active_status">Aktuálny stav</string>
 
@@ -185,8 +145,4 @@
     <string name="presentation_batch_d_view_grid">Mriežka</string>
 
     <string name="presentation_batch_d_view_list">Zoznam</string>
-
-    <string name="presentation_batch_d_view_section_layout">Rozloženie</string>
-
-    <string name="presentation_batch_d_view_section_view">Zobrazenie</string>
 </resources>

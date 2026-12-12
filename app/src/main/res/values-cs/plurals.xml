@@ -7,13 +7,6 @@
         <item quantity="other">%1$d odpovídajících skladeb · %2$d min</item>
     </plurals>
 
-    <plurals name="presentation_batch_b_songs_dot_duration">
-        <item quantity="one">%1$d skladba • %2$s</item>
-        <item quantity="few">%1$d skladby • %2$s</item>
-        <item quantity="many">%1$d skladby • %2$s</item>
-        <item quantity="other">%1$d skladeb • %2$s</item>
-    </plurals>
-
     <plurals name="recap_minutes_days_equivalent">
         <item quantity="one">To je přibližně %d den hudby bez přestávky.</item>
         <item quantity="few">To jsou přibližně %d dny hudby bez přestávky.</item>

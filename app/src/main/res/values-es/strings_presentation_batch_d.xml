@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Actualizar</string>
 
-    <string name="presentation_batch_d_cd_artist">Artista</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Contraer %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Expandir %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Carpeta</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Abrir álbum %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Cambiar foto</string>
 
-    <string name="presentation_batch_d_cloud_only">Solo nube</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Nube</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Editar imagen del artista</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Editar</string>
 
     <string name="presentation_batch_d_eq_band_bass">Graves</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">Volumen</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Carpeta</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Ve directamente a cualquier pestaña o reordénalas.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Pestañas de la biblioteca</string>
-
-    <string name="presentation_batch_d_library_title">Biblioteca</string>
-
     <string name="presentation_batch_d_loading">Cargando…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Volumen</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Esto combinará %1$d listas seleccionadas en una sola.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Lista combinada</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Introduce un nombre para la lista combinada:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Combinar listas de reproducción</string>
-
     <string name="presentation_batch_d_open_settings_cd">Ajustes</string>
 
-    <string name="presentation_batch_d_playlist_view">Vista de listas</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Reorder pestañas</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Reordenar pestañas</string>
-
     <string name="presentation_batch_d_reset_to_default">Restablecer predeterminado</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">La tarjeta SD no está disponible ahora.</string>
-
-    <string name="presentation_batch_d_sort_by">Ordenar por</string>
-
-    <string name="presentation_batch_d_storage_internal">Interna</string>
-
-    <string name="presentation_batch_d_storage_sd_card">Tarjeta SD</string>
 
     <string name="presentation_batch_d_transition_active_status">Estado activo</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">Cuadrícula</string>
 
     <string name="presentation_batch_d_view_list">Lista</string>
-
-    <string name="presentation_batch_d_view_section_layout">Diseño</string>
-
-    <string name="presentation_batch_d_view_section_view">Vista</string>
 </resources>

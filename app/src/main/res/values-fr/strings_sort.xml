@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sort_ascending">Croissant</string>
+
+    <string name="sort_by">Trier par</string>
+
+    <string name="sort_descending">Décroissant</string>
+
     <string name="sort_method_album">Album</string>
 
     <!-- Sort method labels for the songs inside a folder -->
@@ -31,4 +37,10 @@
     <string name="sort_method_subfolder_count">Nombre de sous-dossiers</string>
 
     <string name="sort_method_title">Titre</string>
+
+    <string name="sort_order">Ordre</string>
+
+    <string name="sort_original_order">Ordre d\'origine</string>
+
+    <string name="sort_source">Source</string>
 </resources>

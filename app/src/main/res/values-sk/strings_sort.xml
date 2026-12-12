@@ -2,6 +2,12 @@
 <resources>
     <string name="sort_advanced_sorting">Rozšírené zoradenie</string>
 
+    <string name="sort_ascending">Vzostupne</string>
+
+    <string name="sort_by">Zoradiť podľa</string>
+
+    <string name="sort_descending">Zostupne</string>
+
     <string name="sort_method_album_artist">Interpret albumu</string>
 
     <string name="sort_method_artist">Interpret</string>
@@ -32,7 +38,13 @@
 
     <string name="sort_method_title">Názov</string>
 
+    <string name="sort_order">Poradie</string>
+
+    <string name="sort_original_order">Pôvodné poradie</string>
+
     <string name="sort_primary">Hlavné</string>
 
     <string name="sort_secondary">Vedľajšie</string>
+
+    <string name="sort_source">Zdroj</string>
 </resources>

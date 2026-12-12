@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">Sanatçı kimliği bulunamadı</string>
 
+    <string name="cd_artist">Sanatçı</string>
+
     <string name="cd_artist_format">Sanatçı: %1$s</string>
+
+    <string name="cd_folder">Klasör</string>
 
     <string name="cd_generic_artist">Genel sanatçı</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Albümü karışık oynat</string>
 
     <string name="cd_toggle_grid_list">Izgara/liste görünümünü değiştir</string>
+
+    <string name="cloud_only">Sadece Bulut</string>
+
+    <string name="cloud_sources_heading">Bulut</string>
 
     <string name="could_not_find_artist">Sanatçı bulunamadı</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disk %d</string>
 
+    <string name="edit_library_tabs_cd">Düzenle</string>
+
     <string name="error_loading_album">Albüm verileri yüklenirken hata oluştu: %s</string>
 
     <string name="error_loading_artist">Sanatçı verileri yüklenirken hata oluştu: %s</string>
 
+    <string name="folder_name_fallback">Klasör</string>
+
     <string name="invalid_album_id">Geçersiz albüm kimliği</string>
 
     <string name="invalid_artist_id">Geçersiz sanatçı kimliği</string>
+
+    <string name="library_tabs_sheet_subtitle">Doğrudan herhangi bir sekmeye atlayın veya onları yeniden sıralayın.</string>
+
+    <string name="library_tabs_sheet_title">Kitaplık sekmeleri</string>
+
+    <string name="library_title">Kitaplık</string>
+
+    <string name="merge_playlists_body">Bu işlem seçilen %1$d çalma listesini tek bir listede birleştirecektir.</string>
+
+    <string name="merge_playlists_placeholder">Birleştirilmiş Çalma Listesi</string>
+
+    <string name="merge_playlists_prompt">Birleştirilmiş çalma listesi için bir ad girin:</string>
+
+    <string name="merge_playlists_title">Çalma Listelerini Birleştir</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d dosya silindi</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">Oynatılacak geçerli şarkı bulunamadı</string>
 
+    <string name="playlist_view">Çalma Listesi Görünümü</string>
+
+    <string name="reorder_tabs_cd">Sekmeleri yeniden sırala</string>
+
     <string name="reorder_tabs_hidden_title">Gizli sekmeler</string>
 
     <string name="reorder_tabs_hide_action">Sekmeyi gizle</string>
+
+    <string name="reorder_tabs_label">Sekmeleri yeniden sırala</string>
 
     <string name="reorder_tabs_reordering">Sekmeler yeniden sıralanıyor…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Görünen sekmeler</string>
 
+    <string name="sd_card_unavailable">SD kart şu anda kullanılamıyor.</string>
+
+    <string name="storage_internal">Dahili</string>
+
+    <string name="storage_sd_card">SD Kart</string>
+
+    <string name="switch_is_on">Anahtar açık</string>
+
     <string name="unknown_album">Bilinmeyen albüm</string>
 
     <string name="unknown_artist">Bilinmeyen sanatçı</string>
 
     <string name="unknown_song_title">Bilinmeyen parça</string>
+
+    <string name="view_section_layout">Düzen</string>
+
+    <string name="view_section_view">Görünüm</string>
 </resources>

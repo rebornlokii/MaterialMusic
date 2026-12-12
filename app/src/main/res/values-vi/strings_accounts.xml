@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Các dịch vụ khả dụng</string>
 
+    <string name="accounts_connect_service">Kết nối %1$s</string>
+
+    <string name="accounts_linked_services">Dịch vụ đã liên kết</string>
+
     <string name="accounts_listenbrainz_connect">Kết nối</string>
 
     <string name="accounts_listenbrainz_connect_failed">Không thể kết nối. Kiểm tra mã khóa và URL máy chủ rồi thử lại.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Kết nối ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Mã khóa người dùng</string>
+
+    <string name="accounts_logging_out">Đang đăng xuất…</string>
+
+    <string name="accounts_no_linked_body">Kết nối nhà cung cấp dịch vụ để quản lý từ màn hình này.</string>
+
+    <string name="accounts_no_linked_title">Chưa có tài khoản liên kết nào</string>
+
+    <string name="accounts_open_service">Mở dịch vụ</string>
+
+    <string name="accounts_status_connected">Đã kết nối</string>
 
     <string name="accounts_unable_open_screen">Không thể mở màn hình tài khoản</string>
 </resources>

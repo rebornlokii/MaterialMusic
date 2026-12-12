@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">تحديث</string>
 
-    <string name="presentation_batch_d_cd_artist">الفنان</string>
-
     <string name="presentation_batch_d_cd_collapse_title">طي %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">توسيع %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">مجلد</string>
 
     <string name="presentation_batch_d_cd_open_album_title">فتح ألبوم %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">تغيير الصورة</string>
 
-    <string name="presentation_batch_d_cloud_only">سحابي فقط</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">سحابي</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">تعديل صورة الفنان</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">تعديل</string>
 
     <string name="presentation_batch_d_eq_band_bass">الباس (الترددات المنخفضة)</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">مستوى الصوت</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">مجلد</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">الانتقال مباشرة إلى أي علامة تبويب أو إعادة ترتيبها.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">علامات تبويب المكتبة</string>
-
-    <string name="presentation_batch_d_library_title">المكتبة</string>
-
     <string name="presentation_batch_d_loading">جاري التحميل…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">مستوى الصوت</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">سيؤدي هذا إلى دمج %1$d من قوائم التشغيل المحددة في قائمة واحدة.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">قائمة تشغيل مدمجة</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">أدخل اسماً لقائمة التشغيل المدمجة:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">دمج قوائم التشغيل</string>
-
     <string name="presentation_batch_d_open_settings_cd">الإعدادات</string>
 
-    <string name="presentation_batch_d_playlist_view">عرض قوائم التشغيل</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">إعادة ترتيب علامات التبويب</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">إعادة ترتيب علامات التبويب</string>
-
     <string name="presentation_batch_d_reset_to_default">إعادة تعيين للوضع الافتراضي</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">بطاقة SD غير متاحة حالياً.</string>
-
-    <string name="presentation_batch_d_sort_by">فرز حسب</string>
-
-    <string name="presentation_batch_d_storage_internal">الذاكرة الداخلية</string>
-
-    <string name="presentation_batch_d_storage_sd_card">بطاقة SD</string>
 
     <string name="presentation_batch_d_transition_active_status">حالة التنشيط</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">شبكة</string>
 
     <string name="presentation_batch_d_view_list">قائمة</string>
-
-    <string name="presentation_batch_d_view_section_layout">التخطيط</string>
-
-    <string name="presentation_batch_d_view_section_view">عرض</string>
 </resources>

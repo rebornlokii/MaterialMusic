@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Layanan yang tersedia</string>
 
+    <string name="accounts_connect_service">Hubungkan %1$s</string>
+
+    <string name="accounts_linked_services">Layanan Tertaut</string>
+
     <string name="accounts_listenbrainz_connect">Hubungkan</string>
 
     <string name="accounts_listenbrainz_connect_failed">Tidak dapat terhubung. Periksa token dan URL server Anda, lalu coba lagi.</string>
@@ -45,6 +49,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Hubungkan ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Token pengguna</string>
+
+    <string name="accounts_logging_out">Keluar…</string>
+
+    <string name="accounts_no_linked_body">Hubungkan penyedia untuk mengelolanya dari layar ini.</string>
+
+    <string name="accounts_no_linked_title">Belum ada akun tertaut</string>
+
+    <string name="accounts_open_service">Buka Layanan</string>
+
+    <string name="accounts_status_connected">Terhubung</string>
 
     <string name="accounts_unable_open_screen">Tidak dapat membuka layar ini sekarang.</string>
 </resources>

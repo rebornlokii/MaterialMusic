@@ -29,6 +29,14 @@
 
     <string name="mini_player_preparing_playback">Oynatma hazırlanıyor…</string>
 
+    <string name="player_cd_cloud_stream">Bulut akışı</string>
+
+    <string name="player_cd_collapse">Oynatıcıyı daralt</string>
+
+    <string name="player_cd_lyrics">Şarkı Sözleri</string>
+
+    <string name="player_cd_queue">Kuyruk</string>
+
     <string name="queue_name_all_songs_shuffled">Tüm Şarkılar (Karışık)</string>
 
     <string name="queue_name_liked_songs">Beğenilen Şarkılar</string>

@@ -390,8 +390,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
 
     <string name="presentation_batch_g_cd_selected">Đã chọn</string>
 
-    <string name="presentation_batch_g_cd_switch_on">Công tắc đang bật</string>
-
     <string name="presentation_batch_g_changelog_sec_improvements">Cải tiến &amp; Tối ưu</string>
 
     <string name="presentation_batch_g_changelog_sec_initial_release">Bản phát hành đầu tiên</string>
@@ -409,14 +407,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
     <string name="presentation_batch_g_changelog_title">Nhật ký thay đổi</string>
 
     <string name="presentation_batch_g_changelog_view_github">Xem trên GitHub</string>
-
-    <string name="presentation_batch_g_daily_mix_based_on_history">Dựa trên lịch sử nghe</string>
-
-    <string name="presentation_batch_g_daily_mix_heading">DAILY MIX</string>
-
-    <string name="presentation_batch_g_daily_mix_queue_name">Daily Mix</string>
-
-    <string name="presentation_batch_g_daily_mix_see_all">Xem tất cả Daily Mix</string>
 
     <string name="presentation_batch_g_device_info_title">Khả năng của thiết bị</string>
 
@@ -466,18 +456,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Thư mục</string>
 
-    <string name="presentation_batch_g_genre_sort_album">Album</string>
-
-    <string name="presentation_batch_g_genre_sort_artist">Nghệ sĩ</string>
-
-    <string name="presentation_batch_g_genre_sort_by">Sắp xếp theo</string>
-
-    <string name="presentation_batch_g_genre_sort_shuffle">Xáo trộn</string>
-
-    <string name="presentation_batch_g_genre_sort_title">Sắp xếp &amp; Phát</string>
-
-    <string name="presentation_batch_g_genre_sort_title_opt">Tiêu đề</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Tùy chọn lời bài hát</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Tĩnh</string>
@@ -498,14 +476,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
 
     <string name="presentation_batch_g_no">Không</string>
 
-    <string name="presentation_batch_g_player_cd_cloud_stream">Phát từ đám mây</string>
-
-    <string name="presentation_batch_g_player_cd_collapse">Thu gọn trình phát</string>
-
-    <string name="presentation_batch_g_player_cd_lyrics">Lời bài hát</string>
-
-    <string name="presentation_batch_g_player_cd_queue">Hàng đợi phát nhạc</string>
-
     <string name="presentation_batch_g_presets_cd_delete">Xóa</string>
 
     <string name="presentation_batch_g_presets_cd_pin">Ghim</string>
@@ -517,18 +487,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
     <string name="presentation_batch_g_presets_empty">Chưa có cài đặt sẵn tùy chỉnh nào.</string>
 
     <string name="presentation_batch_g_presets_saved_title">Cài đặt sẵn đã lưu</string>
-
-    <string name="presentation_batch_g_recently_played_title">Đã phát gần đây</string>
-
-    <string name="presentation_batch_g_sort_ascending">Tăng dần</string>
-
-    <string name="presentation_batch_g_sort_descending">Giảm dần</string>
-
-    <string name="presentation_batch_g_sort_order">Thứ tự</string>
-
-    <string name="presentation_batch_g_sort_original_order">Thứ tự ban đầu</string>
-
-    <string name="presentation_batch_g_sort_source">Nguồn</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">Ảnh đại diện</string>
 

@@ -29,6 +29,14 @@
 
     <string name="mini_player_preparing_playback">جاري تجهيز التشغيل…</string>
 
+    <string name="player_cd_cloud_stream">بث سحابي</string>
+
+    <string name="player_cd_collapse">طي المشغل</string>
+
+    <string name="player_cd_lyrics">كلمات الأغاني</string>
+
+    <string name="player_cd_queue">قائمة الانتظار</string>
+
     <string name="queue_name_all_songs_shuffled">جميع الأغاني (عشوائي)</string>
 
     <string name="queue_name_liked_songs">الأغاني المفضلة</string>

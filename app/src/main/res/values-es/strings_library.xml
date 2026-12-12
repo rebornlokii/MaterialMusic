@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">ID de artista no encontrado</string>
 
+    <string name="cd_artist">Artista</string>
+
     <string name="cd_artist_format">Artista: %1$s</string>
+
+    <string name="cd_folder">Carpeta</string>
 
     <string name="cd_generic_artist">Artista genérico</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Reproducción aleatoria del álbum</string>
 
     <string name="cd_toggle_grid_list">Cambiar entre vista de cuadrícula y lista</string>
+
+    <string name="cloud_only">Solo nube</string>
+
+    <string name="cloud_sources_heading">Nube</string>
 
     <string name="could_not_find_artist">No se pudo encontrar el artista</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disco %d</string>
 
+    <string name="edit_library_tabs_cd">Editar</string>
+
     <string name="error_loading_album">Error al cargar los datos del álbum: %s</string>
 
     <string name="error_loading_artist">Error al cargar los datos del artista: %s</string>
 
+    <string name="folder_name_fallback">Carpeta</string>
+
     <string name="invalid_album_id">ID de álbum no válido</string>
 
     <string name="invalid_artist_id">ID de artista no válido</string>
+
+    <string name="library_tabs_sheet_subtitle">Ve directamente a cualquier pestaña o reordénalas.</string>
+
+    <string name="library_tabs_sheet_title">Pestañas de la biblioteca</string>
+
+    <string name="library_title">Biblioteca</string>
+
+    <string name="merge_playlists_body">Esto combinará %1$d listas seleccionadas en una sola.</string>
+
+    <string name="merge_playlists_placeholder">Lista combinada</string>
+
+    <string name="merge_playlists_prompt">Introduce un nombre para la lista combinada:</string>
+
+    <string name="merge_playlists_title">Combinar listas de reproducción</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d archivo eliminado</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">No se encontraron canciones válidas para reproducir</string>
 
+    <string name="playlist_view">Vista de listas</string>
+
+    <string name="reorder_tabs_cd">Reorder pestañas</string>
+
     <string name="reorder_tabs_hidden_title">Pestañas ocultas</string>
 
     <string name="reorder_tabs_hide_action">Ocultar pestaña</string>
+
+    <string name="reorder_tabs_label">Reordenar pestañas</string>
 
     <string name="reorder_tabs_reordering">Reordenando pestañas…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Pestañas visibles</string>
 
+    <string name="sd_card_unavailable">La tarjeta SD no está disponible ahora.</string>
+
+    <string name="storage_internal">Interna</string>
+
+    <string name="storage_sd_card">Tarjeta SD</string>
+
+    <string name="switch_is_on">Interruptor activado</string>
+
     <string name="unknown_album">Álbum desconocido</string>
 
     <string name="unknown_artist">Artista desconocido</string>
 
     <string name="unknown_song_title">Pista desconocida</string>
+
+    <string name="view_section_layout">Diseño</string>
+
+    <string name="view_section_view">Vista</string>
 </resources>

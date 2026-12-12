@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">업데이트</string>
 
-    <string name="presentation_batch_d_cd_artist">아티스트</string>
-
     <string name="presentation_batch_d_cd_collapse_title">%1$s 접기</string>
 
     <string name="presentation_batch_d_cd_expand_title">%1$s 펼치기</string>
-
-    <string name="presentation_batch_d_cd_folder">폴더</string>
 
     <string name="presentation_batch_d_cd_open_album_title">%1$s 앨범 열기</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">사진 변경</string>
 
-    <string name="presentation_batch_d_cloud_only">클라우드 전용</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">클라우드</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">아티스트 이미지 수정</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">편집</string>
 
     <string name="presentation_batch_d_eq_band_bass">베이스</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">볼륨</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">폴더</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">원하는 탭으로 바로 이동하거나 순서를 변경하세요.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">라이브러리 탭</string>
-
-    <string name="presentation_batch_d_library_title">라이브러리</string>
-
     <string name="presentation_batch_d_loading">로딩 중…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">볼륨</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">선택한 %1$d개의 플레이리스트를 하나로 병합합니다.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">병합된 플레이리스트</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">병합된 플레이리스트의 이름을 입력하세요:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">플레이리스트 병합</string>
-
     <string name="presentation_batch_d_open_settings_cd">설정</string>
 
-    <string name="presentation_batch_d_playlist_view">플레이리스트 보기</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">탭 순서 변경</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">탭 순서 변경</string>
-
     <string name="presentation_batch_d_reset_to_default">기본값으로 초기화</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">현재 SD 카드를 사용할 수 없습니다.</string>
-
-    <string name="presentation_batch_d_sort_by">정렬 기준</string>
-
-    <string name="presentation_batch_d_storage_internal">내부 저장공간</string>
-
-    <string name="presentation_batch_d_storage_sd_card">SD 카드</string>
 
     <string name="presentation_batch_d_transition_active_status">활성 상태</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">그리드</string>
 
     <string name="presentation_batch_d_view_list">목록</string>
-
-    <string name="presentation_batch_d_view_section_layout">레이아웃</string>
-
-    <string name="presentation_batch_d_view_section_view">보기</string>
 </resources>

@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">Artist-ID ikke funnet</string>
 
+    <string name="cd_artist">Artist</string>
+
     <string name="cd_artist_format">Artist: %1$s</string>
+
+    <string name="cd_folder">Mappe</string>
 
     <string name="cd_generic_artist">Artist</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Bland album</string>
 
     <string name="cd_toggle_grid_list">Bytt mellom rutenett og liste</string>
+
+    <string name="cloud_only">Kun sky</string>
+
+    <string name="cloud_sources_heading">Sky</string>
 
     <string name="could_not_find_artist">Kunne ikke finne artisten</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disk %d</string>
 
+    <string name="edit_library_tabs_cd">Rediger</string>
+
     <string name="error_loading_album">Feil ved lasting av albumdata: %s</string>
 
     <string name="error_loading_artist">Feil ved lasting av artistdata: %s</string>
 
+    <string name="folder_name_fallback">Mappe</string>
+
     <string name="invalid_album_id">Ugyldig album-ID</string>
 
     <string name="invalid_artist_id">Ugyldig artist-ID</string>
+
+    <string name="library_tabs_sheet_subtitle">Hopp direkte til en fane eller endre rekkefølgen.</string>
+
+    <string name="library_tabs_sheet_title">Bibliotekfaner</string>
+
+    <string name="library_title">Bibliotek</string>
+
+    <string name="merge_playlists_body">Dette vil slå sammen %1$d valgte spillelister til én.</string>
+
+    <string name="merge_playlists_placeholder">Sammenslått spilleliste</string>
+
+    <string name="merge_playlists_prompt">Skriv inn et navn for den sammenslåtte spillelisten:</string>
+
+    <string name="merge_playlists_title">Slå sammen spillelister</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d fil slettet</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">Ingen gyldige sanger funnet å spille av</string>
 
+    <string name="playlist_view">Spillelistevisning</string>
+
+    <string name="reorder_tabs_cd">Endre fanerekkefølge</string>
+
     <string name="reorder_tabs_hidden_title">Skjulte faner</string>
 
     <string name="reorder_tabs_hide_action">Skjul fane</string>
+
+    <string name="reorder_tabs_label">Endre fanerekkefølge</string>
 
     <string name="reorder_tabs_reordering">Endrer fanerekkefølge…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Synlige faner</string>
 
+    <string name="sd_card_unavailable">SD-kortet er ikke tilgjengelig akkurat nå.</string>
+
+    <string name="storage_internal">Intern</string>
+
+    <string name="storage_sd_card">SD-kort</string>
+
+    <string name="switch_is_on">Bryter er på</string>
+
     <string name="unknown_album">Ukjent album</string>
 
     <string name="unknown_artist">Ukjent artist</string>
 
     <string name="unknown_song_title">Ukjent spor</string>
+
+    <string name="view_section_layout">Oppsett</string>
+
+    <string name="view_section_view">Visning</string>
 </resources>

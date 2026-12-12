@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Обновить</string>
 
-    <string name="presentation_batch_d_cd_artist">Исполнитель</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Свернуть %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Развернуть %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Папка</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Открыть альбом %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Изменить фото</string>
 
-    <string name="presentation_batch_d_cloud_only">Только облако</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Облако</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Изменить изображение исполнителя</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Редактирование</string>
 
     <string name="presentation_batch_d_eq_band_bass">Басы</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">Громкость</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Папка</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Быстро переходите между вкладками и меняйте их порядок.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Вкладки библиотеки</string>
-
-    <string name="presentation_batch_d_library_title">Библиотека</string>
-
     <string name="presentation_batch_d_loading">Загрузка…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Громкость</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Это объединит %1$d выбранных плейлистов в один.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Объединённый плейлист</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Введите название для объединённого плейлиста:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Объединить плейлисты</string>
-
     <string name="presentation_batch_d_open_settings_cd">Настройки</string>
 
-    <string name="presentation_batch_d_playlist_view">Режим плейлистов</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Изменить порядок вкладок</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Изменить порядок вкладок</string>
-
     <string name="presentation_batch_d_reset_to_default">Сбросить по умолчанию</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">SD-карта сейчас недоступна.</string>
-
-    <string name="presentation_batch_d_sort_by">Сортировать по</string>
-
-    <string name="presentation_batch_d_storage_internal">Внутренняя память</string>
-
-    <string name="presentation_batch_d_storage_sd_card">SD-карта</string>
 
     <string name="presentation_batch_d_transition_active_status">Текущий статус</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">Сетка</string>
 
     <string name="presentation_batch_d_view_list">Список</string>
-
-    <string name="presentation_batch_d_view_section_layout">Макет</string>
-
-    <string name="presentation_batch_d_view_section_view">Вид</string>
 </resources>

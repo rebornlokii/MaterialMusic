@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Cập nhật</string>
 
-    <string name="presentation_batch_d_cd_artist">Nghệ sĩ</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Thu gọn %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Mở rộng %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Thư mục</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Mở album %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Đổi ảnh</string>
 
-    <string name="presentation_batch_d_cloud_only">Chỉ đám mây</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Đám mây</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Chỉnh sửa ảnh nghệ sĩ</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Chỉnh sửa</string>
 
     <string name="presentation_batch_d_eq_band_bass">Âm trầm (Bass)</string>
 
@@ -70,14 +60,6 @@
 
     <string name="presentation_batch_d_eq_volume">Âm lượng</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Thư mục</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Chuyển trực tiếp đến bất kỳ thẻ nào hoặc sắp xếp lại thứ tự.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Các thẻ thư viện</string>
-
-    <string name="presentation_batch_d_library_title">Thư viện</string>
-
     <string name="presentation_batch_d_loading">Đang tải…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -104,31 +86,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Âm lượng</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Thao tác này sẽ hợp nhất %1$d danh sách phát đã chọn thành một.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Danh sách phát hợp nhất</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Nhập tên cho danh sách phát hợp nhất:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Hợp nhất danh sách phát</string>
-
     <string name="presentation_batch_d_open_settings_cd">Cài đặt</string>
 
-    <string name="presentation_batch_d_playlist_view">Chế độ xem danh sách phát</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Sắp xếp lại các thẻ</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Sắp xếp lại các thẻ</string>
-
     <string name="presentation_batch_d_reset_to_default">Đặt lại về mặc định</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">Thẻ SD hiện không khả dụng.</string>
-
-    <string name="presentation_batch_d_sort_by">Sắp xếp theo</string>
-
-    <string name="presentation_batch_d_storage_internal">Bộ nhớ trong</string>
-
-    <string name="presentation_batch_d_storage_sd_card">Thẻ SD</string>
 
     <string name="presentation_batch_d_transition_active_status">Trạng thái hoạt động</string>
 
@@ -189,8 +149,4 @@
     <string name="presentation_batch_d_view_grid">Lưới</string>
 
     <string name="presentation_batch_d_view_list">Danh sách</string>
-
-    <string name="presentation_batch_d_view_section_layout">Bố cục</string>
-
-    <string name="presentation_batch_d_view_section_view">Xem</string>
 </resources>

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="sort_ascending">Tăng dần</string>
+
+    <string name="sort_by">Sắp xếp theo</string>
+
+    <string name="sort_descending">Giảm dần</string>
+
     <string name="sort_method_album">Album</string>
 
     <!-- Sort method labels for the songs inside a folder -->
@@ -31,4 +37,10 @@
     <string name="sort_method_subfolder_count">Số thư mục con</string>
 
     <string name="sort_method_title">Tiêu đề</string>
+
+    <string name="sort_order">Thứ tự</string>
+
+    <string name="sort_original_order">Thứ tự ban đầu</string>
+
+    <string name="sort_source">Nguồn</string>
 </resources>

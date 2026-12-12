@@ -2,6 +2,10 @@
 <resources>
     <string name="accounts_available_services">Dostupné služby</string>
 
+    <string name="accounts_connect_service">Pripojiť %1$s</string>
+
+    <string name="accounts_linked_services">Prepojené služby</string>
+
     <string name="accounts_listenbrainz_connect">Pripojiť</string>
 
     <string name="accounts_listenbrainz_connect_failed">Pripojenie zlyhalo. Skontrolujte token a adresu servera a skúste to znova.</string>
@@ -41,6 +45,16 @@
     <string name="accounts_listenbrainz_token_dialog_title">Pripojiť ListenBrainz</string>
 
     <string name="accounts_listenbrainz_token_hint">Používateľský token</string>
+
+    <string name="accounts_logging_out">Prebieha odhlasovanie…</string>
+
+    <string name="accounts_no_linked_body">Pripojte poskytovateľa a spravujte ho z tejto obrazovky.</string>
+
+    <string name="accounts_no_linked_title">Zatiaľ nie sú prepojené žiadne účty</string>
+
+    <string name="accounts_open_service">Otvoriť službu</string>
+
+    <string name="accounts_status_connected">Pripojené</string>
 
     <string name="accounts_unable_open_screen">Túto obrazovku sa momentálne nedá otvoriť.</string>
 </resources>

@@ -28,6 +28,14 @@
 
     <string name="mini_player_preparing_playback">Pripravuje sa prehrávanie…</string>
 
+    <string name="player_cd_cloud_stream">Prehrávanie z cloudu</string>
+
+    <string name="player_cd_collapse">Zbaliť prehrávač</string>
+
+    <string name="player_cd_lyrics">Text skladby</string>
+
+    <string name="player_cd_queue">Front</string>
+
     <string name="queue_name_all_songs_shuffled">Všetky skladby (náhodné poradie)</string>
 
     <string name="queue_name_liked_songs">Obľúbené skladby</string>

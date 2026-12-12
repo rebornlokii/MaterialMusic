@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">Künstler-ID nicht gefunden</string>
 
+    <string name="cd_artist">Künstler</string>
+
     <string name="cd_artist_format">Künstler: %1$s</string>
+
+    <string name="cd_folder">Ordner</string>
 
     <string name="cd_generic_artist">Unbekannter Künstler</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Album zufällig abspielen</string>
 
     <string name="cd_toggle_grid_list">Zwischen Raster- und Listenansicht wechseln</string>
+
+    <string name="cloud_only">Nur Cloud</string>
+
+    <string name="cloud_sources_heading">Cloud</string>
 
     <string name="could_not_find_artist">Künstler nicht gefunden</string>
 
@@ -63,13 +71,31 @@
 
     <string name="disc_number_header">Disc %d</string>
 
+    <string name="edit_library_tabs_cd">Bearbeiten</string>
+
     <string name="error_loading_album">Fehler beim Laden des Albums: %s</string>
 
     <string name="error_loading_artist">Fehler beim Laden des Künstlers: %s</string>
 
+    <string name="folder_name_fallback">Ordner</string>
+
     <string name="invalid_album_id">Ungültige Album-ID</string>
 
     <string name="invalid_artist_id">Ungültige Künstler-ID</string>
+
+    <string name="library_tabs_sheet_subtitle">Tab direkt öffnen oder Reihenfolge anpassen.</string>
+
+    <string name="library_tabs_sheet_title">Bibliotheks-Tabs</string>
+
+    <string name="library_title">Bibliothek</string>
+
+    <string name="merge_playlists_body">%1$d ausgewählte Playlists werden zu einer zusammengeführt.</string>
+
+    <string name="merge_playlists_placeholder">Zusammengeführte Playlist</string>
+
+    <string name="merge_playlists_prompt">Name für die zusammengeführte Playlist eingeben:</string>
+
+    <string name="merge_playlists_title">Playlists zusammenführen</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d Datei gelöscht</item>
@@ -78,9 +104,15 @@
 
     <string name="no_valid_songs">Keine abspielbaren Songs gefunden</string>
 
+    <string name="playlist_view">Playlist-Ansicht</string>
+
+    <string name="reorder_tabs_cd">Tabs sortieren</string>
+
     <string name="reorder_tabs_hidden_title">Ausgeblendete Tabs</string>
 
     <string name="reorder_tabs_hide_action">Tab ausblenden</string>
+
+    <string name="reorder_tabs_label">Tabs neu sortieren</string>
 
     <string name="reorder_tabs_reordering">Tabs werden neu sortiert…</string>
 
@@ -94,9 +126,21 @@
 
     <string name="reorder_tabs_visible_title">Sichtbare Tabs</string>
 
+    <string name="sd_card_unavailable">SD-Karte ist gerade nicht verfügbar.</string>
+
+    <string name="storage_internal">Intern</string>
+
+    <string name="storage_sd_card">SD-Karte</string>
+
+    <string name="switch_is_on">Schalter an</string>
+
     <string name="unknown_album">Unbekanntes Album</string>
 
     <string name="unknown_artist">Unbekannter Künstler</string>
 
     <string name="unknown_song_title">Unbekannter Titel</string>
+
+    <string name="view_section_layout">Layout</string>
+
+    <string name="view_section_view">Ansicht</string>
 </resources>

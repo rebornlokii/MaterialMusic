@@ -2,13 +2,9 @@
 <resources>
     <string name="presentation_batch_d_action_update">Aktualizovat</string>
 
-    <string name="presentation_batch_d_cd_artist">Interpret</string>
-
     <string name="presentation_batch_d_cd_collapse_title">Sbalit %1$s</string>
 
     <string name="presentation_batch_d_cd_expand_title">Rozbalit %1$s</string>
-
-    <string name="presentation_batch_d_cd_folder">Složka</string>
 
     <string name="presentation_batch_d_cd_open_album_title">Otevřít album %1$s</string>
 
@@ -18,13 +14,7 @@
 
     <string name="presentation_batch_d_change_photo">Změnit fotku</string>
 
-    <string name="presentation_batch_d_cloud_only">Jen cloud</string>
-
-    <string name="presentation_batch_d_cloud_sources_heading">Cloudové zdroje</string>
-
     <string name="presentation_batch_d_edit_artist_image_cd">Upravit obrázek interpreta</string>
-
-    <string name="presentation_batch_d_edit_library_tabs_cd">Upravit</string>
 
     <string name="presentation_batch_d_eq_band_bass">Basy</string>
 
@@ -68,14 +58,6 @@
 
     <string name="presentation_batch_d_eq_volume">Hlasitost</string>
 
-    <string name="presentation_batch_d_folder_name_fallback">Složka</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_subtitle">Přejděte přímo na libovolnou kartu nebo změňte jejich pořadí.</string>
-
-    <string name="presentation_batch_d_library_tabs_sheet_title">Karty knihovny</string>
-
-    <string name="presentation_batch_d_library_title">Knihovna</string>
-
     <string name="presentation_batch_d_loading">Načítání…</string>
 
     <string name="presentation_batch_d_mashup_crossfader">Prolínač</string>
@@ -100,31 +82,9 @@
 
     <string name="presentation_batch_d_mashup_volume">Hlasitost</string>
 
-    <string name="presentation_batch_d_merge_playlists_body">Vybrané playlisty (%1$d) se sloučí do jednoho.</string>
-
-    <string name="presentation_batch_d_merge_playlists_placeholder">Sloučený playlist</string>
-
-    <string name="presentation_batch_d_merge_playlists_prompt">Zadejte název sloučeného playlistu:</string>
-
-    <string name="presentation_batch_d_merge_playlists_title">Sloučit playlisty</string>
-
     <string name="presentation_batch_d_open_settings_cd">Nastavení</string>
 
-    <string name="presentation_batch_d_playlist_view">Zobrazení playlistu</string>
-
-    <string name="presentation_batch_d_reorder_tabs_cd">Změnit pořadí karet</string>
-
-    <string name="presentation_batch_d_reorder_tabs_label">Změnit pořadí karet</string>
-
     <string name="presentation_batch_d_reset_to_default">Obnovit výchozí nastavení</string>
-
-    <string name="presentation_batch_d_sd_card_unavailable">Karta SD teď není k dispozici.</string>
-
-    <string name="presentation_batch_d_sort_by">Řadit podle</string>
-
-    <string name="presentation_batch_d_storage_internal">Interní úložiště</string>
-
-    <string name="presentation_batch_d_storage_sd_card">Karta SD</string>
 
     <string name="presentation_batch_d_transition_active_status">Aktuální stav</string>
 
@@ -185,8 +145,4 @@
     <string name="presentation_batch_d_view_grid">Mřížka</string>
 
     <string name="presentation_batch_d_view_list">Seznam</string>
-
-    <string name="presentation_batch_d_view_section_layout">Rozložení</string>
-
-    <string name="presentation_batch_d_view_section_view">Zobrazení</string>
 </resources>

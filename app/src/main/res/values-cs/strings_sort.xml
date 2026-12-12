@@ -2,6 +2,12 @@
 <resources>
     <string name="sort_advanced_sorting">Pokročilé řazení</string>
 
+    <string name="sort_ascending">Vzestupně</string>
+
+    <string name="sort_by">Řadit podle</string>
+
+    <string name="sort_descending">Sestupně</string>
+
     <string name="sort_method_album_artist">Interpret alba</string>
 
     <string name="sort_method_artist">Interpret</string>
@@ -32,7 +38,13 @@
 
     <string name="sort_method_title">Název skladby</string>
 
+    <string name="sort_order">Pořadí</string>
+
+    <string name="sort_original_order">Původní pořadí</string>
+
     <string name="sort_primary">Hlavní kritérium</string>
 
     <string name="sort_secondary">Vedlejší kritérium</string>
+
+    <string name="sort_source">Zdroj</string>
 </resources>

@@ -390,8 +390,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
 
     <string name="presentation_batch_g_cd_selected">Selezionato</string>
 
-    <string name="presentation_batch_g_cd_switch_on">Interruttore attivo</string>
-
     <string-array name="presentation_batch_g_changelog_020_added">
         <item>Changelog nell\'app per tenerti aggiornato sulle ultime novità.</item>
         <item>Supporto ai file .LRC, sia incorporati sia esterni.</item>
@@ -558,14 +556,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
 
     <string name="presentation_batch_g_changelog_view_github">Vedi su GitHub</string>
 
-    <string name="presentation_batch_g_daily_mix_based_on_history">Basato sulla cronologia</string>
-
-    <string name="presentation_batch_g_daily_mix_heading">DAILY MIX</string>
-
-    <string name="presentation_batch_g_daily_mix_queue_name">Daily Mix</string>
-
-    <string name="presentation_batch_g_daily_mix_see_all">Vedi tutto il Daily Mix</string>
-
     <string name="presentation_batch_g_device_info_title">Informazioni dispositivo</string>
 
     <string name="presentation_batch_g_device_key_android_version">Versione Android</string>
@@ -614,18 +604,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Cartelle</string>
 
-    <string name="presentation_batch_g_genre_sort_album">Album</string>
-
-    <string name="presentation_batch_g_genre_sort_artist">Artista</string>
-
-    <string name="presentation_batch_g_genre_sort_by">Ordina per</string>
-
-    <string name="presentation_batch_g_genre_sort_shuffle">Casuale</string>
-
-    <string name="presentation_batch_g_genre_sort_title">Ordina e riproduci</string>
-
-    <string name="presentation_batch_g_genre_sort_title_opt">Titolo</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">Opzioni testi</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">Statico</string>
@@ -646,14 +624,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
 
     <string name="presentation_batch_g_no">No</string>
 
-    <string name="presentation_batch_g_player_cd_cloud_stream">Streaming cloud</string>
-
-    <string name="presentation_batch_g_player_cd_collapse">Comprimi player</string>
-
-    <string name="presentation_batch_g_player_cd_lyrics">Testi</string>
-
-    <string name="presentation_batch_g_player_cd_queue">Coda</string>
-
     <string name="presentation_batch_g_presets_cd_delete">Elimina</string>
 
     <string name="presentation_batch_g_presets_cd_pin">Fissa</string>
@@ -665,18 +635,6 @@ La barra rovesciata (\) può essere usata per l\'escape dei delimitatori di cara
     <string name="presentation_batch_g_presets_empty">Ancora nessun preset personalizzato salvato.</string>
 
     <string name="presentation_batch_g_presets_saved_title">Preset salvati</string>
-
-    <string name="presentation_batch_g_recently_played_title">Riprodotte di recente</string>
-
-    <string name="presentation_batch_g_sort_ascending">Crescente</string>
-
-    <string name="presentation_batch_g_sort_descending">Decrescente</string>
-
-    <string name="presentation_batch_g_sort_order">Ordine</string>
-
-    <string name="presentation_batch_g_sort_original_order">Ordine originale</string>
-
-    <string name="presentation_batch_g_sort_source">Sorgente</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 

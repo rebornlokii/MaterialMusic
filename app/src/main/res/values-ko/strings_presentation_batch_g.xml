@@ -390,8 +390,6 @@
 
     <string name="presentation_batch_g_cd_selected">선택됨</string>
 
-    <string name="presentation_batch_g_cd_switch_on">스위치 켜짐</string>
-
     <string-array name="presentation_batch_g_changelog_020_added">
         <item>최신 기능을 알려 주는 앱 내 변경 로그.</item>
         <item>.LRC 파일 지원(내장 및 외부 모두).</item>
@@ -558,14 +556,6 @@
 
     <string name="presentation_batch_g_changelog_view_github">GitHub에서 보기</string>
 
-    <string name="presentation_batch_g_daily_mix_based_on_history">재생 기록 기반</string>
-
-    <string name="presentation_batch_g_daily_mix_heading">DAILY MIX</string>
-
-    <string name="presentation_batch_g_daily_mix_queue_name">데일리 믹스</string>
-
-    <string name="presentation_batch_g_daily_mix_see_all">Daily Mix 전체 확인</string>
-
     <string name="presentation_batch_g_device_info_title">기기 정보</string>
 
     <string name="presentation_batch_g_device_key_android_version">Android 버전</string>
@@ -614,18 +604,6 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">폴더</string>
 
-    <string name="presentation_batch_g_genre_sort_album">앨범</string>
-
-    <string name="presentation_batch_g_genre_sort_artist">아티스트</string>
-
-    <string name="presentation_batch_g_genre_sort_by">정렬 기준</string>
-
-    <string name="presentation_batch_g_genre_sort_shuffle">셔플</string>
-
-    <string name="presentation_batch_g_genre_sort_title">정렬 및 재생</string>
-
-    <string name="presentation_batch_g_genre_sort_title_opt">제목</string>
-
     <string name="presentation_batch_g_lyrics_cd_options">가사 옵션</string>
 
     <string name="presentation_batch_g_lyrics_mode_static">정적</string>
@@ -646,14 +624,6 @@
 
     <string name="presentation_batch_g_no">아니요</string>
 
-    <string name="presentation_batch_g_player_cd_cloud_stream">클라우드 스트림</string>
-
-    <string name="presentation_batch_g_player_cd_collapse">플레이어 접기</string>
-
-    <string name="presentation_batch_g_player_cd_lyrics">가사</string>
-
-    <string name="presentation_batch_g_player_cd_queue">대기열</string>
-
     <string name="presentation_batch_g_presets_cd_delete">삭제</string>
 
     <string name="presentation_batch_g_presets_cd_pin">고정</string>
@@ -665,18 +635,6 @@
     <string name="presentation_batch_g_presets_empty">저장된 사용자 지정 프리셋이 없습니다.</string>
 
     <string name="presentation_batch_g_presets_saved_title">저장된 프리셋</string>
-
-    <string name="presentation_batch_g_recently_played_title">최근 재생한 곡</string>
-
-    <string name="presentation_batch_g_sort_ascending">오름차순</string>
-
-    <string name="presentation_batch_g_sort_descending">내림차순</string>
-
-    <string name="presentation_batch_g_sort_order">순서</string>
-
-    <string name="presentation_batch_g_sort_original_order">원래 순서</string>
-
-    <string name="presentation_batch_g_sort_source">소스</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 

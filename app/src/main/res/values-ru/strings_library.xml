@@ -10,7 +10,11 @@
 
     <string name="artist_id_not_found">ID исполнителя не найден</string>
 
+    <string name="cd_artist">Исполнитель</string>
+
     <string name="cd_artist_format">Исполнитель: %1$s</string>
+
+    <string name="cd_folder">Папка</string>
 
     <string name="cd_generic_artist">Неизвестный исполнитель</string>
 
@@ -23,6 +27,10 @@
     <string name="cd_shuffle_play_album">Перемешать альбом</string>
 
     <string name="cd_toggle_grid_list">Переключить сетку/список</string>
+
+    <string name="cloud_only">Только облако</string>
+
+    <string name="cloud_sources_heading">Облако</string>
 
     <string name="could_not_find_artist">Не удалось найти исполнителя</string>
 
@@ -65,13 +73,31 @@
 
     <string name="disc_number_header">Диск %d</string>
 
+    <string name="edit_library_tabs_cd">Редактирование</string>
+
     <string name="error_loading_album">Ошибка загрузки данных альбома: %s</string>
 
     <string name="error_loading_artist">Ошибка загрузки данных исполнителя: %s</string>
 
+    <string name="folder_name_fallback">Папка</string>
+
     <string name="invalid_album_id">Недопустимый ID альбома</string>
 
     <string name="invalid_artist_id">Недопустимый ID исполнителя</string>
+
+    <string name="library_tabs_sheet_subtitle">Быстро переходите между вкладками и меняйте их порядок.</string>
+
+    <string name="library_tabs_sheet_title">Вкладки библиотеки</string>
+
+    <string name="library_title">Библиотека</string>
+
+    <string name="merge_playlists_body">Это объединит %1$d выбранных плейлистов в один.</string>
+
+    <string name="merge_playlists_placeholder">Объединённый плейлист</string>
+
+    <string name="merge_playlists_prompt">Введите название для объединённого плейлиста:</string>
+
+    <string name="merge_playlists_title">Объединить плейлисты</string>
 
     <plurals name="n_files_deleted">
         <item quantity="one">%d файл удалён</item>
@@ -82,9 +108,15 @@
 
     <string name="no_valid_songs">Не найдено доступных для воспроизведения треков</string>
 
+    <string name="playlist_view">Режим плейлистов</string>
+
+    <string name="reorder_tabs_cd">Изменить порядок вкладок</string>
+
     <string name="reorder_tabs_hidden_title">Скрытые вкладки</string>
 
     <string name="reorder_tabs_hide_action">Скрыть вкладку</string>
+
+    <string name="reorder_tabs_label">Изменить порядок вкладок</string>
 
     <string name="reorder_tabs_reordering">Изменение порядка вкладок…</string>
 
@@ -98,9 +130,21 @@
 
     <string name="reorder_tabs_visible_title">Видимые вкладки</string>
 
+    <string name="sd_card_unavailable">SD-карта сейчас недоступна.</string>
+
+    <string name="storage_internal">Внутренняя память</string>
+
+    <string name="storage_sd_card">SD-карта</string>
+
+    <string name="switch_is_on">Переключатель включён</string>
+
     <string name="unknown_album">Неизвестный альбом</string>
 
     <string name="unknown_artist">Неизвестный исполнитель</string>
 
     <string name="unknown_song_title">Неизвестный трек</string>
+
+    <string name="view_section_layout">Макет</string>
+
+    <string name="view_section_view">Вид</string>
 </resources>
