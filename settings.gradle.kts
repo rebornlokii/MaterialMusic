@@ -28,6 +28,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MaterialMusic"
+rootProject.name = "MeloaMusic"
 include(":app")
 include(":baselineprofile")

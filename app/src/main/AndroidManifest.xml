@@ -39,7 +39,7 @@
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
-        android:name=".MaterialMusicApplication"
+        android:name=".MeloaMusicApplication"
         android:allowBackup="true"
         android:enableOnBackInvokedCallback="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -49,7 +49,7 @@
         android:localeConfig="@xml/locales_config"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MaterialMusic"
+        android:theme="@style/Theme.MeloaMusic"
         android:usesCleartextTraffic="true"
         android:networkSecurityConfig="@xml/network_security_config"
         tools:targetApi="31">
@@ -72,7 +72,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <intent-filter>
-                <action android:name="com.material.music.action.OPEN_PLAYER" />
+                <action android:name="com.meloa.music.action.OPEN_PLAYER" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
             <meta-data
@@ -84,14 +84,14 @@
             android:name=".presentation.navidrome.auth.NavidromeLoginActivity"
             android:exported="false"
             android:label="Navidrome Login"
-            android:theme="@style/Theme.MaterialMusic"
+            android:theme="@style/Theme.MeloaMusic"
             android:windowSoftInputMode="adjustResize" />
 
         <activity
             android:name=".presentation.jellyfin.auth.JellyfinLoginActivity"
             android:exported="false"
             android:label="Jellyfin Login"
-            android:theme="@style/Theme.MaterialMusic"
+            android:theme="@style/Theme.MeloaMusic"
             android:windowSoftInputMode="adjustResize" />
 
 
@@ -99,7 +99,7 @@
             android:name=".ExternalPlayerActivity"
             android:exported="true"
             android:launchMode="singleTop"
-            android:theme="@style/Theme.MaterialMusic.ExternalPlayer"
+            android:theme="@style/Theme.MeloaMusic.ExternalPlayer"
             android:excludeFromRecents="true"
             android:grantUriPermissions="true">
             <intent-filter>
@@ -138,14 +138,14 @@
             tools:node="merge" />
 
         <receiver
-            android:name=".ui.glancewidget.MaterialMusicGlanceWidgetReceiver"
+            android:name=".ui.glancewidget.MeloaMusicGlanceWidgetReceiver"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
-                android:resource="@xml/pixelplayer_glance_widget_info" />
+                android:resource="@xml/meloa_glance_widget_info" />
         </receiver>
 
         <receiver
@@ -184,7 +184,7 @@
         <receiver android:name=".data.service.SleepTimerReceiver" android:exported="false" />
 
         <receiver
-            android:name=".data.service.MaterialMusicMediaButtonReceiver"
+            android:name=".data.service.MeloaMusicMediaButtonReceiver"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MEDIA_BUTTON" />
@@ -204,7 +204,7 @@
 
         <receiver android:name=".ui.glancewidget.WidgetUpdateReceiver" android:exported="false">
             <intent-filter>
-                <action android:name="com.material.music.ACTION_WIDGET_UPDATE_PLAYBACK_STATE" />
+                <action android:name="com.meloa.music.ACTION_WIDGET_UPDATE_PLAYBACK_STATE" />
             </intent-filter>
         </receiver>
 

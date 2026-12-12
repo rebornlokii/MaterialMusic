@@ -18,9 +18,9 @@ val keystoreProperties = Properties().apply {
 }
 
 val releaseSigningStoreFile = rootProject.file(
-    keystoreProperties.getProperty("storeFile") ?: "vz-pixelplay.jks"
+    keystoreProperties.getProperty("storeFile") ?: "meloa-release.jks"
 )
-val disableReleaseSigning = providers.gradleProperty("pixelplayer.disableReleaseSigning")
+val disableReleaseSigning = providers.gradleProperty("meloa.disableReleaseSigning")
     .getOrElse("false")
     .toBoolean()
 val hasReleaseSigningConfig = !disableReleaseSigning &&
@@ -29,7 +29,7 @@ val hasReleaseSigningConfig = !disableReleaseSigning &&
     keystoreProperties.getProperty("keyAlias") != null &&
     keystoreProperties.getProperty("keyPassword") != null
 
-val enableAbiSplits = providers.gradleProperty("pixelplayer.enableAbiSplits")
+val enableAbiSplits = providers.gradleProperty("meloa.enableAbiSplits")
     .getOrElse("true")
     .toBoolean()
 
@@ -54,13 +54,13 @@ val openRouterApiKey = apiKey("openrouterApiKey")
 val openRouterModel = apiKey("openrouterModel")
     .ifBlank { "baidu/ernie-5.5-flash-preview:free" }
 
-val enableComposeCompilerReports = providers.gradleProperty("pixelplayer.enableComposeCompilerReports")
+val enableComposeCompilerReports = providers.gradleProperty("meloa.enableComposeCompilerReports")
     .getOrElse("false")
     .toBoolean()
 
 @Suppress("DEPRECATION")
 android {
-    namespace = "com.material.music"
+    namespace = "com.meloa.music"
     compileSdk = 37
 
     sourceSets {
@@ -99,7 +99,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.material.music"
+        applicationId = "com.meloa.music"
         minSdk = 30
         targetSdk = 37
         versionCode = (project.findProperty("APP_VERSION_CODE") as? String)?.toInt() ?: 1

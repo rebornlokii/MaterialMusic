@@ -1,40 +1,37 @@
 
 <p align="center">
-  <img src="assets/MaterialMusic.svg" alt="App Icon" height="250"/>
+  <img src="assets/MeloaMusic.svg" alt="App Icon" height="250"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rebornlokii/MaterialMusic/releases/latest">
-    <img src="https://img.shields.io/github/v/release/rebornlokii/MaterialMusic?include_prereleases&logo=github&style=for-the-badge&label=Latest%20Release" alt="Latest release">
+  <a href="https://github.com/rebornlokii/Meloa/releases/latest">
+    <img src="https://img.shields.io/github/v/release/rebornlokii/Meloa?include_prereleases&logo=github&style=for-the-badge&label=Latest%20Release" alt="Latest release">
   </a>
-  <a href="https://github.org/packages/com.material.music/">
-    <img src="https://img.shields.io/github/v/com.material.music?logo=github&style=for-the-badge&label=github" alt="github version">
-  </a>
-  <a href="https://github.com/rebornlokii/MaterialMusic/releases">
-    <img src="https://img.shields.io/github/downloads/rebornlokii/MaterialMusic/total?logo=github&style=for-the-badge" alt="Total downloads">
+  <a href="https://github.com/rebornlokii/Meloa/releases">
+    <img src="https://img.shields.io/github/downloads/rebornlokii/Meloa/total?logo=github&style=for-the-badge" alt="Total downloads">
   </a>
   <img src="https://img.shields.io/badge/Android-11%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 11+">
   <img src="https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge" alt="GPLv3 license">
 </p>
 
 <p align="center">
-  <img src="assets/screenshot1.jpeg" alt="MaterialMusic home screen" width="205"/>
-  <img src="assets/screenshot2.jpeg" alt="MaterialMusic now playing screen" width="205"/>
-  <img src="assets/screenshot3.jpeg" alt="MaterialMusic library screen" width="205"/>
-  <img src="assets/screenshot4.jpeg" alt="MaterialMusic lyrics screen" width="205"/>
+  <img src="assets/screenshot1.jpeg" alt="Meloa Music home screen" width="205"/>
+  <img src="assets/screenshot2.jpeg" alt="Meloa Music now playing screen" width="205"/>
+  <img src="assets/screenshot3.jpeg" alt="Meloa Music library screen" width="205"/>
+  <img src="assets/screenshot4.jpeg" alt="Meloa Music lyrics screen" width="205"/>
 </p>
 
 ## What It Is
 
-Material Music is an Android music player maintained by [rebornlokii](https://github.com/rebornlokii). It is based on PixelPlayerOSS by [lostfish](https://github.com/lostf1sh). It focuses on local playback, self-hosted music libraries, expressive Material 3 UI, and user-controlled online lookups.
+Meloa Music is an Android music player maintained by [rebornlokii](https://github.com/rebornlokii). It is based on PixelPlayerOSS by [lostfish](https://github.com/lostf1sh). It focuses on local playback, self-hosted music libraries, expressive Material 3 UI, and user-controlled online lookups.
 
 The app works offline by default. Optional online services are disabled until you enable them in setup or settings.
 
-Package name: `com.material.music`
+Package name: `com.meloa.music`
 
 ## Why This Exists
 
-MaterialMusic keeps the player FOSS-oriented and removes integrations that are not part of that direction.
+Meloa Music keeps the player FOSS-oriented and removes integrations that are not part of that direction.
 
 Removed integrations include Telegram, NetEase, QQ Music, Google Drive, Gemini, Cast, Wear OS, Play Store billing, Firebase, Crashlytics, and Google Play Services runtime dependencies.
 
@@ -55,7 +52,7 @@ Cloud playback is limited to self-hosted sources: Navidrome/Subsonic and Jellyfi
 
 ## Online Services
 
-MaterialMusic separates offline playback from network lookups.
+Meloa Music separates offline playback from network lookups.
 
 | Service | Purpose | Default |
 | --- | --- | --- |
@@ -80,8 +77,8 @@ LRCLIB and Deezer can be enabled during first-run setup or later from `Settings 
 Clone the repository:
 
 ```sh
-git clone https://github.com/rebornlokii/MaterialMusic.git
-cd MaterialMusic
+git clone https://github.com/rebornlokii/Meloa.git
+cd Meloa
 ```
 
 Build the debug APK:
@@ -93,13 +90,13 @@ JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleDebug
 Build one universal debug APK for local installation:
 
 ```sh
-JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleDebug -Ppixelplayer.enableAbiSplits=false
+JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleDebug -Pmeloa.enableAbiSplits=false
 ```
 
 Build a universal unsigned release APK suitable for github verification:
 
 ```sh
-JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleRelease -Ppixelplayer.enableAbiSplits=false -Ppixelplayer.disableReleaseSigning=true
+JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleRelease -Pmeloa.enableAbiSplits=false -Pmeloa.disableReleaseSigning=true
 ```
 
 Run unit tests:
@@ -118,20 +115,20 @@ JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :baselineprofile:generateBaseli
 
 Releases are available on GitHub:
 
-<a href="https://github.com/rebornlokii/MaterialMusic/releases">
-  <img src="https://img.shields.io/github/v/release/rebornlokii/MaterialMusic?include_prereleases&logo=github&style=for-the-badge&label=Latest%20Release" alt="Latest release">
+<a href="https://github.com/rebornlokii/Meloa/releases">
+  <img src="https://img.shields.io/github/v/release/rebornlokii/Meloa?include_prereleases&logo=github&style=for-the-badge&label=Latest%20Release" alt="Latest release">
 </a>
 
 GitHub releases are available at:
 
 ```text
-https://github.com/rebornlokii/MaterialMusic/releases
+https://github.com/rebornlokii/Meloa/releases
 ```
 
 Obtainium app id:
 
 ```text
-com.material.music
+com.meloa.music
 ```
 
 Public releases are planned on a regular weekly cadence when `main` passes the release checklist.
@@ -142,7 +139,7 @@ github listing metadata lives in `fastlane/metadata/android/en-US`; build/releas
 
 ### Alpha builds
 
-Every merge into `main` automatically publishes a pre-release tagged like `v0.3.0-alpha.N` on the [releases page](https://github.com/rebornlokii/MaterialMusic/releases). These are cutting-edge builds for testing new changes before they reach a stable release — expect rough edges.
+Every merge into `main` automatically publishes a pre-release tagged like `v0.3.0-alpha.N` on the [releases page](https://github.com/rebornlokii/Meloa/releases). These are cutting-edge builds for testing new changes before they reach a stable release — expect rough edges.
 
 To install one, download the APK for your device from the release assets and sideload it: `arm64-v8a` fits most modern devices, `armeabi-v7a` is for older 32-bit ones.
 
@@ -151,7 +148,7 @@ Alpha builds are signed with a dedicated CI key, so they update over each other,
 ## Project Structure
 
 ```text
-app/src/main/java/com.material.music/
+app/src/main/java/com/meloa/music/
 - data/             Room, repositories, preferences, services, workers
 - di/               Hilt modules and qualifiers
 - presentation/     Compose screens, components, navigation, ViewModels
@@ -199,10 +196,10 @@ Security policy: [SECURITY.md](SECURITY.md)
 
 ## License
 
-MaterialMusic is licensed under the [GNU General Public License v3.0](LICENSE) (`SPDX-License-Identifier: GPL-3.0-or-later`).
+Meloa Music is licensed under the [GNU General Public License v3.0](LICENSE) (`SPDX-License-Identifier: GPL-3.0-or-later`).
 
 ```
-MaterialMusic
+Meloa Music
 Copyright (C) 2026 Theo Vilardo
 
 This program is free software: you can redistribute it and/or modify
