@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">否</string>
+
+    <string name="device_capabilities_yes">是</string>
+
+    <string name="device_info_title">设备信息</string>
+
+    <string name="device_key_android_version">Android版本</string>
+
+    <string name="device_key_brand">品牌</string>
+
+    <string name="device_key_device">设备</string>
+
+    <string name="device_key_hardware">硬件</string>
+
+    <string name="device_key_manufacturer">制造商</string>
+
+    <string name="device_key_model">型号</string>
+
+    <string name="device_key_sdk_version">SDK版本</string>
+
+    <string name="device_label_low_latency">低延迟支持</string>
+
+    <string name="device_label_pro_audio">专业音频支持</string>
+
+    <string name="device_label_sample_rate">采样率</string>
+
+    <string name="device_section_exoplayer">ExoPlayer 音频引擎</string>
+
+    <string name="device_value_hz">%1$d 赫兹</string>
+</resources>

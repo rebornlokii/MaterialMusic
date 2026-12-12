@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">No</string>
+
+    <string name="device_capabilities_yes">Sì</string>
+
+    <string name="device_info_title">Informazioni dispositivo</string>
+
+    <string name="device_key_android_version">Versione Android</string>
+
+    <string name="device_key_brand">Marca</string>
+
+    <string name="device_key_device">Dispositivo</string>
+
+    <string name="device_key_hardware">Hardware</string>
+
+    <string name="device_key_manufacturer">Produttore</string>
+
+    <string name="device_key_model">Modello</string>
+
+    <string name="device_key_sdk_version">Versione SDK</string>
+
+    <string name="device_label_low_latency">Supporto bassa latenza</string>
+
+    <string name="device_label_pro_audio">Supporto Pro Audio</string>
+
+    <string name="device_label_sample_rate">Frequenza di campionamento</string>
+
+    <string name="device_section_exoplayer">Motore ExoPlayer</string>
+
+    <string name="device_value_hz">%1$d Hz</string>
+</resources>

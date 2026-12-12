@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">Nie</string>
+
+    <string name="device_capabilities_yes">Áno</string>
+
+    <string name="device_info_title">Informácie o zariadení</string>
+
+    <string name="device_key_android_version">Verzia Androidu</string>
+
+    <string name="device_key_brand">Značka</string>
+
+    <string name="device_key_device">Zariadenie</string>
+
+    <string name="device_key_hardware">Hardvér</string>
+
+    <string name="device_key_manufacturer">Výrobca</string>
+
+    <string name="device_key_sdk_version">Verzia SDK</string>
+
+    <string name="device_label_low_latency">Podpora nízkej latencie</string>
+
+    <string name="device_label_pro_audio">Podpora profesionálneho zvuku</string>
+
+    <string name="device_label_sample_rate">Vzorkovacia frekvencia</string>
+
+    <string name="device_section_exoplayer">Prehrávací modul ExoPlayer</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">لا</string>
+
+    <string name="device_capabilities_yes">نعم</string>
+
+    <string name="device_info_title">معلومات الجهاز</string>
+
+    <string name="device_key_android_version">إصدار أندرويد</string>
+
+    <string name="device_key_brand">العلامة التجارية</string>
+
+    <string name="device_key_device">الجهاز</string>
+
+    <string name="device_key_hardware">المكونات المادية (Hardware)</string>
+
+    <string name="device_key_manufacturer">الشركة المصنعة</string>
+
+    <string name="device_key_model">الموديل</string>
+
+    <string name="device_key_sdk_version">إصدار SDK</string>
+
+    <string name="device_label_low_latency">دعم زمن الانتقال المنخفض</string>
+
+    <string name="device_label_pro_audio">دعم الصوت الاحترافي (Pro Audio)</string>
+
+    <string name="device_label_sample_rate">معدل العينة</string>
+
+    <string name="device_section_exoplayer">محرك ExoPlayer</string>
+
+    <string name="device_value_hz">%1$d هرتز</string>
+</resources>

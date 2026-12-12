@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">Hayır</string>
+
+    <string name="device_capabilities_yes">Evet</string>
+
+    <string name="device_info_title">Cihaz Bilgisi</string>
+
+    <string name="device_key_android_version">Android Sürümü</string>
+
+    <string name="device_key_brand">Marka</string>
+
+    <string name="device_key_device">Cihaz</string>
+
+    <string name="device_key_hardware">Donanım</string>
+
+    <string name="device_key_manufacturer">Üretici</string>
+
+    <string name="device_key_model">Model</string>
+
+    <string name="device_key_sdk_version">SDK Sürümü</string>
+
+    <string name="device_label_low_latency">Düşük Gecikme Desteği</string>
+
+    <string name="device_label_pro_audio">Profesyonel Ses Desteği</string>
+
+    <string name="device_label_sample_rate">Örnekleme Hızı</string>
+
+    <string name="device_section_exoplayer">ExoPlayer Motoru</string>
+
+    <string name="device_value_hz">%1$d Hz</string>
+</resources>

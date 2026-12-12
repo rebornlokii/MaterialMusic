@@ -102,7 +102,7 @@ object SettingsRegistry {
             SettingSpec(
                 id = "listening_stats",
                 itemKey = "item_listening_stats",
-                titleRes = R.string.presentation_batch_g_stats_title,
+                titleRes = R.string.stats_title,
                 category = SettingsCategory.LIBRARY,
                 subscreenRoute = Screen.Stats.route,
                 type = SettingType.ACTION,

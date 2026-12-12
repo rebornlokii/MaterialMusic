@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_capabilities_no">Không</string>
+
+    <string name="device_capabilities_yes">Có</string>
+
+    <string name="device_info_title">Khả năng của thiết bị</string>
+
+    <string name="device_key_android_version">Phiên bản Android</string>
+
+    <string name="device_key_brand">Thương hiệu</string>
+
+    <string name="device_key_device">Mã thiết bị</string>
+
+    <string name="device_key_hardware">Phần cứng</string>
+
+    <string name="device_key_manufacturer">Nhà sản xuất</string>
+
+    <string name="device_key_model">Mẫu máy</string>
+
+    <string name="device_key_sdk_version">Cấp SDK</string>
+
+    <string name="device_label_low_latency">Độ trễ thấp</string>
+
+    <string name="device_label_pro_audio">Âm thanh chuyên nghiệp (Pro Audio)</string>
+
+    <string name="device_label_sample_rate">Tần số lấy mẫu</string>
+
+    <string name="device_section_exoplayer">Trình phát ExoPlayer</string>
+
+    <string name="device_value_hz">%1$d Hz</string>
+</resources>
