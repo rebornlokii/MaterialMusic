@@ -2,6 +2,8 @@
 <resources>
     <string name="sort_advanced_sorting">Pokročilé řazení</string>
 
+    <string name="sort_method_album_artist">Interpret alba</string>
+
     <string name="sort_method_artist">Interpret</string>
 
     <string name="sort_method_date_added">Datum přidání</string>

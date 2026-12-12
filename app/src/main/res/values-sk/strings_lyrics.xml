@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Text skladby už je k dispozícii. Vyhľadávanie na internete sa preskočilo.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Zobraziť sprievodné vokály menším písmom pod hlavným riadkom</string>
+
+    <string name="lyrics_background_vocals_title">Sprievodné vokály</string>
+
+    <string name="lyrics_copied">Text skladby je skopírovaný do schránky</string>
+
+    <string name="lyrics_copy_line_action">Kopírovať riadok</string>
+
     <string name="lyrics_custom_search_hint">Text sa nepodarilo nájsť automaticky. Upravte názov skladby alebo interpreta a skúste ho vyhľadať ručne.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Ak sú hlasy v texte označené (v1:, v2:), zobrazí každého speváka na inej strane</string>
+
+    <string name="lyrics_duet_layout_title">Rozloženie duetu</string>
 
     <string name="lyrics_embedded_already_available">V súbore už je vložený text skladby. Vyhľadávanie na internete sa preskočilo.</string>
 
     <string name="lyrics_fetch_timeout">Čas na pripojenie vypršal. Skontrolujte pripojenie k internetu.</string>
+
+    <string name="lyrics_highlight_style_classic">Okamžité</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Každá slabika sa zvýrazní hneď, ako zaznie</string>
+
+    <string name="lyrics_highlight_style_fade">Postupné zobrazenie</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Každá slabika sa počas spevu zvýrazní postupne</string>
+
+    <string name="lyrics_highlight_style_subtitle">Ako sa zvýrazňujú slová synchronizovaného textu pri speve</string>
+
+    <string name="lyrics_highlight_style_title">Zvýrazňovanie slov</string>
+
+    <string name="lyrics_highlight_style_wipe">Plynulý prechod</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Cez každé spievané slovo plynule prejde zvýraznenie</string>
+
+    <string name="lyrics_line_copied">Riadok je skopírovaný do schránky</string>
 
     <string name="lyrics_more_adjust_sync">Upraviť časovanie textu</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Vzhľad</string>
 
     <string name="lyrics_more_controls">Ovládanie</string>
+
+    <string name="lyrics_more_copy_lyrics">Kopírovať text skladby</string>
 
     <string name="lyrics_more_dialog_reset_message">Naozaj chcete obnoviť pôvodný text tejto skladby?</string>
 

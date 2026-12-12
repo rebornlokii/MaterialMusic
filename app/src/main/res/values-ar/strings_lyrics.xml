@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">كلمات الأغنية متوفرة بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
 
+    <string name="lyrics_background_vocals_subtitle">اعرض الغناء الخلفي بخط أصغر أسفل السطر الرئيسي</string>
+
+    <string name="lyrics_background_vocals_title">الغناء الخلفي</string>
+
+    <string name="lyrics_copied">تم نسخ كلمات الأغنية إلى الحافظة</string>
+
+    <string name="lyrics_copy_line_action">نسخ السطر</string>
+
     <string name="lyrics_custom_search_hint">لم نتمكن من العثور على كلمات الأغنية تلقائياً. يمكنك تعديل العنوان أو اسم الفنان والمحاولة بالبحث يدوياً.</string>
+
+    <string name="lyrics_duet_layout_subtitle">ضع كل مغنٍّ في جانب مستقل عندما تميّز الكلمات الأصوات (v1: و v2:)</string>
+
+    <string name="lyrics_duet_layout_title">تخطيط الدويتو</string>
 
     <string name="lyrics_embedded_already_available">الكلمات المضمنة موجودة بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
 
     <string name="lyrics_fetch_timeout">انتهت مهلة الاتصال. يرجى التحقق من اتصالك بالإنترنت.</string>
+
+    <string name="lyrics_highlight_style_classic">فوري</string>
+
+    <string name="lyrics_highlight_style_classic_desc">يضيء كل مقطع لحظة بدايته</string>
+
+    <string name="lyrics_highlight_style_fade">تلاشٍ تدريجي</string>
+
+    <string name="lyrics_highlight_style_fade_desc">يظهر كل مقطع تدريجياً أثناء غنائه</string>
+
+    <string name="lyrics_highlight_style_subtitle">طريقة إضاءة الكلمات المتزامنة كلمةً بكلمة أثناء غنائها</string>
+
+    <string name="lyrics_highlight_style_title">إبراز الكلمات</string>
+
+    <string name="lyrics_highlight_style_wipe">تدرّج منساب</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">حافة ناعمة تنساب عبر كل كلمة أثناء غنائها</string>
+
+    <string name="lyrics_line_copied">تم نسخ السطر إلى الحافظة</string>
 
     <string name="lyrics_more_adjust_sync">ضبط المزامنة</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">المظهر</string>
 
     <string name="lyrics_more_controls">عناصر التحكم</string>
+
+    <string name="lyrics_more_copy_lyrics">نسخ كلمات الأغنية</string>
 
     <string name="lyrics_more_dialog_reset_message">هل أنت متأكد من أنك تريد إعادة تعيين كلمات هذه الأغنية؟</string>
 

@@ -2,6 +2,9 @@
 <resources>
     <string name="sort_method_album">Album</string>
 
+    <!-- Sort method labels for the songs inside a folder -->
+    <string name="sort_method_album_artist">Artis Album</string>
+
     <string name="sort_method_artist">Artis</string>
 
     <string name="sort_method_date_added">Tanggal Ditambahkan</string>

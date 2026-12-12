@@ -26,11 +26,43 @@
 
     <string name="lyrics_already_available">Lyrics already available. Online fetch skipped.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Show backing vocals in smaller text under the main line</string>
+
+    <string name="lyrics_background_vocals_title">Background vocals</string>
+
+    <!-- Shown below Android 13, which confirms clipboard writes itself -->
+    <string name="lyrics_copied">Lyrics copied to clipboard</string>
+
+    <!-- Accessibility label of the long-press action on a lyric line -->
+    <string name="lyrics_copy_line_action">Copy line</string>
+
     <string name="lyrics_custom_search_hint">We couldn\'t find lyrics automatically. You can edit the title or artist and try searching manually.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Put each singer on their own side when the lyrics mark voices (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Duet layout</string>
 
     <string name="lyrics_embedded_already_available">Embedded lyrics already found. Online fetch skipped.</string>
 
     <string name="lyrics_fetch_timeout">Connection timed out. Please check your internet connection.</string>
+
+    <string name="lyrics_highlight_style_classic">Instant</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Each syllable lights up the moment it starts</string>
+
+    <string name="lyrics_highlight_style_fade">Fade</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Each syllable fades in while it is sung</string>
+
+    <string name="lyrics_highlight_style_subtitle">How word-synced lyrics light up as they are sung</string>
+
+    <string name="lyrics_highlight_style_title">Word highlight</string>
+
+    <string name="lyrics_highlight_style_wipe">Gradient sweep</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">A soft edge glides across each word as it is sung</string>
+
+    <string name="lyrics_line_copied">Line copied to clipboard</string>
 
     <string name="lyrics_more_adjust_sync">Adjust sync</string>
 
@@ -39,6 +71,9 @@
     <string name="lyrics_more_appearance">Appearance</string>
 
     <string name="lyrics_more_controls">Controls</string>
+
+    <!-- Lyrics screen, More sheet: copies the whole song as plain text -->
+    <string name="lyrics_more_copy_lyrics">Copy lyrics</string>
 
     <string name="lyrics_more_dialog_reset_message">Are you sure you want to reset the lyrics for this song?</string>
 

@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Letras ya disponibles. Omitiendo búsqueda en línea.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Muestra los coros en texto más pequeño debajo de la línea principal</string>
+
+    <string name="lyrics_background_vocals_title">Coros de fondo</string>
+
+    <string name="lyrics_copied">Letra copiada al portapapeles</string>
+
+    <string name="lyrics_copy_line_action">Copiar línea</string>
+
     <string name="lyrics_custom_search_hint">No pudimos encontrar las letras automáticamente. Puedes editar el título o el artista e intentar buscar manualmente.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Coloca a cada cantante en su propio lado cuando la letra marca las voces (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Diseño de dúo</string>
 
     <string name="lyrics_embedded_already_available">Letras incrustadas ya encontradas. Omitiendo búsqueda en línea.</string>
 
     <string name="lyrics_fetch_timeout">Se agotó el tiempo de conexión. Comprueba tu conexión a internet.</string>
+
+    <string name="lyrics_highlight_style_classic">Instantáneo</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Cada sílaba se ilumina en cuanto empieza</string>
+
+    <string name="lyrics_highlight_style_fade">Fundido</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Cada sílaba aparece gradualmente mientras se canta</string>
+
+    <string name="lyrics_highlight_style_subtitle">Cómo se iluminan las letras sincronizadas palabra por palabra al cantarse</string>
+
+    <string name="lyrics_highlight_style_title">Resaltado de palabras</string>
+
+    <string name="lyrics_highlight_style_wipe">Barrido degradado</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Un borde suave recorre cada palabra mientras se canta</string>
+
+    <string name="lyrics_line_copied">Línea copiada al portapapeles</string>
 
     <string name="lyrics_more_adjust_sync">Ajustar sincronización</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Apariencia</string>
 
     <string name="lyrics_more_controls">Controles</string>
+
+    <string name="lyrics_more_copy_lyrics">Copiar letra</string>
 
     <string name="lyrics_more_dialog_reset_message">¿Estás seguro de que quieres restablecer las letras de esta canción?</string>
 

@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">歌词已存在，跳过在线获取。</string>
 
+    <string name="lyrics_background_vocals_subtitle">在主歌词下方以较小字号显示和声</string>
+
+    <string name="lyrics_background_vocals_title">和声</string>
+
+    <string name="lyrics_copied">歌词已复制到剪贴板</string>
+
+    <string name="lyrics_copy_line_action">复制此行</string>
+
     <string name="lyrics_custom_search_hint">未能自动匹配歌词，你可以修改歌曲标题或歌手，手动搜索。</string>
+
+    <string name="lyrics_duet_layout_subtitle">当歌词标注了声部（v1:、v2:）时，将每位歌手放在各自一侧</string>
+
+    <string name="lyrics_duet_layout_title">对唱布局</string>
 
     <string name="lyrics_embedded_already_available">已读取内嵌歌词，跳过在线获取。</string>
 
     <string name="lyrics_fetch_timeout">连接超时，请检查网络。</string>
+
+    <string name="lyrics_highlight_style_classic">即时</string>
+
+    <string name="lyrics_highlight_style_classic_desc">每个音节一开始就立即点亮</string>
+
+    <string name="lyrics_highlight_style_fade">淡入</string>
+
+    <string name="lyrics_highlight_style_fade_desc">每个音节在演唱时逐渐淡入</string>
+
+    <string name="lyrics_highlight_style_subtitle">逐字同步歌词在演唱时的点亮方式</string>
+
+    <string name="lyrics_highlight_style_title">逐字高亮</string>
+
+    <string name="lyrics_highlight_style_wipe">渐变扫过</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">柔和的边缘随演唱扫过每个词</string>
+
+    <string name="lyrics_line_copied">该行歌词已复制到剪贴板</string>
 
     <string name="lyrics_more_adjust_sync">调整歌词同步</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">外观</string>
 
     <string name="lyrics_more_controls">控制选项</string>
+
+    <string name="lyrics_more_copy_lyrics">复制歌词</string>
 
     <string name="lyrics_more_dialog_reset_message">确定要重置这首歌的歌词吗？</string>
 

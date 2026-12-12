@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Şarkı sözleri zaten mevcut. Çevrimiçi arama atlandı.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Arka vokalleri ana satırın altında daha küçük yazıyla göster</string>
+
+    <string name="lyrics_background_vocals_title">Arka vokaller</string>
+
+    <string name="lyrics_copied">Şarkı sözleri panoya kopyalandı</string>
+
+    <string name="lyrics_copy_line_action">Satırı kopyala</string>
+
     <string name="lyrics_custom_search_hint">Şarkı sözlerini otomatik olarak bulamadık. Başlığı veya sanatçıyı düzenleyip manuel aramayı deneyebilirsiniz.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Şarkı sözleri sesleri işaretlediğinde (v1:, v2:) her şarkıcıyı kendi tarafına yerleştir</string>
+
+    <string name="lyrics_duet_layout_title">Düet düzeni</string>
 
     <string name="lyrics_embedded_already_available">Gömülü şarkı sözleri zaten bulundu. Çevrimiçi arama atlandı.</string>
 
     <string name="lyrics_fetch_timeout">Bağlantı zaman aşımına uğradı. Lütfen internet bağlantınızı kontrol edin.</string>
+
+    <string name="lyrics_highlight_style_classic">Anında</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Her hece başladığı anda parlar</string>
+
+    <string name="lyrics_highlight_style_fade">Belirme</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Her hece söylenirken yavaşça belirir</string>
+
+    <string name="lyrics_highlight_style_subtitle">Kelime kelime senkronize şarkı sözlerinin söylenirken nasıl parladığı</string>
+
+    <string name="lyrics_highlight_style_title">Kelime vurgusu</string>
+
+    <string name="lyrics_highlight_style_wipe">Degrade süpürme</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Yumuşak bir kenar, söylenen her kelimenin üzerinden kayar</string>
+
+    <string name="lyrics_line_copied">Satır panoya kopyalandı</string>
 
     <string name="lyrics_more_adjust_sync">Senkronizasyonu ayarla</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Görünüm</string>
 
     <string name="lyrics_more_controls">Kontroller</string>
+
+    <string name="lyrics_more_copy_lyrics">Şarkı sözlerini kopyala</string>
 
     <string name="lyrics_more_dialog_reset_message">Bu şarkının sözlerini sıfırlamak istediğinizden emin misiniz?</string>
 

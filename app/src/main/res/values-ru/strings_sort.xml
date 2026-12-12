@@ -2,6 +2,9 @@
 <resources>
     <string name="sort_method_album">Альбом</string>
 
+    <!-- Sort method labels for the songs inside a folder -->
+    <string name="sort_method_album_artist">Исполнитель альбома</string>
+
     <string name="sort_method_artist">Исполнитель</string>
 
     <string name="sort_method_date_added">Дата добавления</string>

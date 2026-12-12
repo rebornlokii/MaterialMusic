@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Paroles déjà disponibles. Recherche en ligne ignorée.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Affiche les chœurs en plus petit sous la ligne principale</string>
+
+    <string name="lyrics_background_vocals_title">Chœurs</string>
+
+    <string name="lyrics_copied">Paroles copiées dans le presse-papiers</string>
+
+    <string name="lyrics_copy_line_action">Copier la ligne</string>
+
     <string name="lyrics_custom_search_hint">Nous n\'avons pas pu trouver les paroles automatiquement. Vous pouvez modifier le titre ou l\'artiste et essayer de rechercher manuellement.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Place chaque chanteur de son côté quand les paroles indiquent les voix (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Disposition en duo</string>
 
     <string name="lyrics_embedded_already_available">Paroles intégrées déjà trouvées. Recherche en ligne ignorée.</string>
 
     <string name="lyrics_fetch_timeout">Délai de connexion dépassé. Veuillez vérifier votre connexion Internet.</string>
+
+    <string name="lyrics_highlight_style_classic">Instantané</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Chaque syllabe s\'allume dès qu\'elle commence</string>
+
+    <string name="lyrics_highlight_style_fade">Fondu</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Chaque syllabe apparaît en fondu pendant qu\'elle est chantée</string>
+
+    <string name="lyrics_highlight_style_subtitle">Comment les paroles synchronisées mot à mot s\'illuminent pendant le chant</string>
+
+    <string name="lyrics_highlight_style_title">Surlignage des mots</string>
+
+    <string name="lyrics_highlight_style_wipe">Balayage en dégradé</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Un bord doux glisse sur chaque mot pendant qu\'il est chanté</string>
+
+    <string name="lyrics_line_copied">Ligne copiée dans le presse-papiers</string>
 
     <string name="lyrics_more_adjust_sync">Ajuster la synchronisation</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Apparence</string>
 
     <string name="lyrics_more_controls">Commandes</string>
+
+    <string name="lyrics_more_copy_lyrics">Copier les paroles</string>
 
     <string name="lyrics_more_dialog_reset_message">Voulez-vous vraiment réinitialiser les paroles de cette chanson ?</string>
 

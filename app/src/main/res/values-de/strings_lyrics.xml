@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Lyrics bereits vorhanden – Online-Abruf übersprungen.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Backing Vocals in kleinerer Schrift unter der Hauptzeile anzeigen</string>
+
+    <string name="lyrics_background_vocals_title">Hintergrundgesang</string>
+
+    <string name="lyrics_copied">Lyrics in die Zwischenablage kopiert</string>
+
+    <string name="lyrics_copy_line_action">Zeile kopieren</string>
+
     <string name="lyrics_custom_search_hint">Nichts gefunden. Titel oder Künstler anpassen und nochmal suchen.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Jede Stimme auf eine eigene Seite setzen, wenn die Lyrics Stimmen markieren (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Duett-Layout</string>
 
     <string name="lyrics_embedded_already_available">Eingebettete Lyrics gefunden – Online-Abruf übersprungen.</string>
 
     <string name="lyrics_fetch_timeout">Verbindung unterbrochen – Internetverbindung prüfen.</string>
+
+    <string name="lyrics_highlight_style_classic">Sofort</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Jede Silbe leuchtet auf, sobald sie beginnt</string>
+
+    <string name="lyrics_highlight_style_fade">Einblenden</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Jede Silbe wird eingeblendet, während sie gesungen wird</string>
+
+    <string name="lyrics_highlight_style_subtitle">Wie wortgenau synchronisierte Lyrics beim Singen aufleuchten</string>
+
+    <string name="lyrics_highlight_style_title">Wort-Hervorhebung</string>
+
+    <string name="lyrics_highlight_style_wipe">Farbverlauf</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Eine weiche Kante gleitet beim Singen über jedes Wort</string>
+
+    <string name="lyrics_line_copied">Zeile in die Zwischenablage kopiert</string>
 
     <string name="lyrics_more_adjust_sync">Sync anpassen</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Darstellung</string>
 
     <string name="lyrics_more_controls">Steuerung</string>
+
+    <string name="lyrics_more_copy_lyrics">Lyrics kopieren</string>
 
     <string name="lyrics_more_dialog_reset_message">Die Lyrics dieses Songs wirklich zurücksetzen?</string>
 

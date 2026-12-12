@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Lirik sudah tersedia. Pengambilan online dilewati.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Tampilkan vokal latar dengan teks lebih kecil di bawah baris utama</string>
+
+    <string name="lyrics_background_vocals_title">Vokal latar</string>
+
+    <string name="lyrics_copied">Lirik disalin ke papan klip</string>
+
+    <string name="lyrics_copy_line_action">Salin baris</string>
+
     <string name="lyrics_custom_search_hint">Kami tidak dapat menemukan lirik secara otomatis. Anda dapat mengedit judul atau artis dan mencoba mencari secara manual.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Tempatkan setiap penyanyi di sisinya sendiri saat lirik menandai suara (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Tata letak duet</string>
 
     <string name="lyrics_embedded_already_available">Lirik yang tertanam sudah ditemukan. Pengambilan online dilewati.</string>
 
     <string name="lyrics_fetch_timeout">Koneksi habis waktu. Silakan periksa koneksi internet Anda.</string>
+
+    <string name="lyrics_highlight_style_classic">Instan</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Setiap suku kata langsung menyala saat dimulai</string>
+
+    <string name="lyrics_highlight_style_fade">Memudar</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Setiap suku kata muncul perlahan saat dinyanyikan</string>
+
+    <string name="lyrics_highlight_style_subtitle">Cara lirik tersinkron per kata menyala saat dinyanyikan</string>
+
+    <string name="lyrics_highlight_style_title">Sorotan kata</string>
+
+    <string name="lyrics_highlight_style_wipe">Sapuan gradien</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Tepi lembut meluncur di setiap kata saat dinyanyikan</string>
+
+    <string name="lyrics_line_copied">Baris disalin ke papan klip</string>
 
     <string name="lyrics_more_adjust_sync">Sesuaikan sinkronisasi</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Tampilan</string>
 
     <string name="lyrics_more_controls">Kontrol</string>
+
+    <string name="lyrics_more_copy_lyrics">Salin lirik</string>
 
     <string name="lyrics_more_dialog_reset_message">Apakah Anda yakin ingin mengatur ulang lirik untuk lagu ini?</string>
 

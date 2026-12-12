@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Text je už k dispozici. Vyhledávání na internetu bylo přeskočeno.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Zobrazí doprovodné vokály menším písmem pod hlavním řádkem</string>
+
+    <string name="lyrics_background_vocals_title">Doprovodné vokály</string>
+
+    <string name="lyrics_copied">Text skladby byl zkopírován do schránky</string>
+
+    <string name="lyrics_copy_line_action">Zkopírovat řádek</string>
+
     <string name="lyrics_custom_search_hint">Text skladby se nepodařilo najít automaticky. Zkuste upravit název nebo interpreta a spustit ruční hledání.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Každý zpěvák má vlastní stranu, pokud text označuje jednotlivé hlasy (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Rozložení pro duet</string>
 
     <string name="lyrics_embedded_already_available">Skladba už obsahuje vložený text. Vyhledávání na internetu bylo přeskočeno.</string>
 
     <string name="lyrics_fetch_timeout">Vypršel časový limit připojení. Zkontrolujte připojení k internetu.</string>
+
+    <string name="lyrics_highlight_style_classic">Okamžité zvýraznění</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Každá slabika se zvýrazní hned, jak začne znít</string>
+
+    <string name="lyrics_highlight_style_fade">Postupné zvýraznění</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Každá slabika se zvýrazňuje postupně, jak zaznívá</string>
+
+    <string name="lyrics_highlight_style_subtitle">Jak se slova postupně zvýrazňují podle zpěvu</string>
+
+    <string name="lyrics_highlight_style_title">Zvýraznění slov</string>
+
+    <string name="lyrics_highlight_style_wipe">Plynulý přechod</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Zvýraznění s měkkým okrajem postupuje slovem podle zpěvu</string>
+
+    <string name="lyrics_line_copied">Řádek byl zkopírován do schránky</string>
 
     <string name="lyrics_more_adjust_sync">Upravit časování</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Vzhled</string>
 
     <string name="lyrics_more_controls">Ovládání</string>
+
+    <string name="lyrics_more_copy_lyrics">Zkopírovat text skladby</string>
 
     <string name="lyrics_more_dialog_reset_message">Opravdu chcete obnovit původní text této skladby?</string>
 

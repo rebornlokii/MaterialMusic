@@ -2,6 +2,9 @@
 <resources>
     <string name="sort_method_album">专辑</string>
 
+    <!-- Sort method labels for the songs inside a folder -->
+    <string name="sort_method_album_artist">专辑艺术家</string>
+
     <string name="sort_method_artist">艺术家</string>
 
     <string name="sort_method_date_added">添加时间</string>

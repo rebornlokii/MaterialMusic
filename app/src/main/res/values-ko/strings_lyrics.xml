@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">가사가 이미 있습니다. 온라인 가져오기를 건너뜁니다.</string>
 
+    <string name="lyrics_background_vocals_subtitle">배경 보컬을 본 가사 아래에 작은 글씨로 표시합니다</string>
+
+    <string name="lyrics_background_vocals_title">배경 보컬</string>
+
+    <string name="lyrics_copied">가사가 클립보드에 복사되었습니다</string>
+
+    <string name="lyrics_copy_line_action">줄 복사</string>
+
     <string name="lyrics_custom_search_hint">가사를 자동으로 찾을 수 없습니다. 제목이나 아티스트를 수정하여 수동으로 검색해 보세요.</string>
+
+    <string name="lyrics_duet_layout_subtitle">가사에 파트가 표시되어 있으면(v1:, v2:) 가수마다 다른 쪽에 표시합니다</string>
+
+    <string name="lyrics_duet_layout_title">듀엣 레이아웃</string>
 
     <string name="lyrics_embedded_already_available">내장된 가사가 이미 있습니다. 온라인 가져오기를 건너뜁니다.</string>
 
     <string name="lyrics_fetch_timeout">연결 시간이 초과되었습니다. 인터넷 연결을 확인해 주세요.</string>
+
+    <string name="lyrics_highlight_style_classic">즉시</string>
+
+    <string name="lyrics_highlight_style_classic_desc">각 음절이 시작되는 순간 바로 밝아집니다</string>
+
+    <string name="lyrics_highlight_style_fade">페이드</string>
+
+    <string name="lyrics_highlight_style_fade_desc">각 음절이 불리는 동안 서서히 나타납니다</string>
+
+    <string name="lyrics_highlight_style_subtitle">단어별 싱크 가사가 불리는 동안 밝아지는 방식</string>
+
+    <string name="lyrics_highlight_style_title">단어 강조</string>
+
+    <string name="lyrics_highlight_style_wipe">그라데이션 스윕</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">부드러운 경계가 불리는 단어를 따라 흐릅니다</string>
+
+    <string name="lyrics_line_copied">가사 한 줄이 클립보드에 복사되었습니다</string>
 
     <string name="lyrics_more_adjust_sync">동기화 조정</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">디자인</string>
 
     <string name="lyrics_more_controls">컨트롤</string>
+
+    <string name="lyrics_more_copy_lyrics">가사 복사</string>
 
     <string name="lyrics_more_dialog_reset_message">이 곡의 가사를 정말로 초기화하시겠습니까?</string>
 

@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Testi già disponibili. Recupero online saltato.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Mostra i cori in un testo più piccolo sotto la riga principale</string>
+
+    <string name="lyrics_background_vocals_title">Cori</string>
+
+    <string name="lyrics_copied">Testo copiato negli appunti</string>
+
+    <string name="lyrics_copy_line_action">Copia riga</string>
+
     <string name="lyrics_custom_search_hint">Non siamo riusciti a trovare i testi automaticamente. Puoi modificare il titolo o l\'artista e provare a cercare manualmente.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Mostra ogni cantante sul proprio lato quando il testo indica le voci (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Layout duetto</string>
 
     <string name="lyrics_embedded_already_available">Testi incorporati già trovati. Recupero online saltato.</string>
 
     <string name="lyrics_fetch_timeout">Timeout di connessione. Verifica la tua connessione Internet.</string>
+
+    <string name="lyrics_highlight_style_classic">Immediata</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Ogni sillaba si illumina appena inizia</string>
+
+    <string name="lyrics_highlight_style_fade">Dissolvenza</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Ogni sillaba appare in dissolvenza mentre viene cantata</string>
+
+    <string name="lyrics_highlight_style_subtitle">Come si illuminano i testi sincronizzati parola per parola mentre vengono cantati</string>
+
+    <string name="lyrics_highlight_style_title">Evidenziazione delle parole</string>
+
+    <string name="lyrics_highlight_style_wipe">Scorrimento sfumato</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Un bordo morbido scorre su ogni parola mentre viene cantata</string>
+
+    <string name="lyrics_line_copied">Riga copiata negli appunti</string>
 
     <string name="lyrics_more_adjust_sync">Regola sincronizzazione</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Aspetto</string>
 
     <string name="lyrics_more_controls">Controlli</string>
+
+    <string name="lyrics_more_copy_lyrics">Copia testo</string>
 
     <string name="lyrics_more_dialog_reset_message">Sei sicuro di voler reimpostare il testo per questo brano?</string>
 

@@ -24,11 +24,41 @@
 
     <string name="lyrics_already_available">Lời bài hát đã có sẵn. Đã bỏ qua tìm kiếm trực tuyến.</string>
 
+    <string name="lyrics_background_vocals_subtitle">Hiển thị phần hát bè với cỡ chữ nhỏ hơn bên dưới dòng chính</string>
+
+    <string name="lyrics_background_vocals_title">Hát bè / Hát nền</string>
+
+    <string name="lyrics_copied">Đã sao chép lời bài hát vào bộ nhớ tạm</string>
+
+    <string name="lyrics_copy_line_action">Sao chép dòng</string>
+
     <string name="lyrics_custom_search_hint">Không thể tự động tìm lời bài hát. Bạn có thể chỉnh sửa tiêu đề hoặc nghệ sĩ để tìm thủ công.</string>
+
+    <string name="lyrics_duet_layout_subtitle">Hiển thị mỗi ca sĩ ở một phía riêng khi lời bài hát có đánh dấu giọng (v1:, v2:)</string>
+
+    <string name="lyrics_duet_layout_title">Bố cục song ca</string>
 
     <string name="lyrics_embedded_already_available">Đã tìm thấy lời bài hát nhúng. Bỏ qua tìm kiếm trực tuyến.</string>
 
     <string name="lyrics_fetch_timeout">Hết thời gian kết nối. Vui lòng kiểm tra kết nối mạng của bạn.</string>
+
+    <string name="lyrics_highlight_style_classic">Tức thì</string>
+
+    <string name="lyrics_highlight_style_classic_desc">Mỗi âm tiết sáng lên ngay khi bắt đầu</string>
+
+    <string name="lyrics_highlight_style_fade">Mờ dần</string>
+
+    <string name="lyrics_highlight_style_fade_desc">Từng âm tiết hiện dần lên trong khi được hát</string>
+
+    <string name="lyrics_highlight_style_subtitle">Cách lời bài hát đồng bộ theo từng từ sáng lên khi được hát</string>
+
+    <string name="lyrics_highlight_style_title">Làm nổi bật từ</string>
+
+    <string name="lyrics_highlight_style_wipe">Lướt chuyển màu</string>
+
+    <string name="lyrics_highlight_style_wipe_desc">Hiệu ứng mềm mại lướt qua từng từ khi được hát</string>
+
+    <string name="lyrics_line_copied">Đã sao chép dòng vào bộ nhớ tạm</string>
 
     <string name="lyrics_more_adjust_sync">Điều chỉnh đồng bộ</string>
 
@@ -37,6 +67,8 @@
     <string name="lyrics_more_appearance">Giao diện</string>
 
     <string name="lyrics_more_controls">Điều khiển</string>
+
+    <string name="lyrics_more_copy_lyrics">Sao chép lời bài hát</string>
 
     <string name="lyrics_more_dialog_reset_message">Bạn có chắc chắn muốn đặt lại lời bài hát cho bài này không?</string>
 
