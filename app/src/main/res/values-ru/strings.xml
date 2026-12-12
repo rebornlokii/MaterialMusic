@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">Вкл.</string>
 
+    <string name="action_add_to_queue">Добавить в очередь</string>
+
     <string name="action_copy">Копировать</string>
+
+    <string name="action_create">Создать</string>
+
+    <string name="action_done">Готово</string>
+
+    <string name="action_export">Экспорт</string>
+
+    <string name="action_merge">Объединить</string>
+
+    <string name="action_queue_next">Следующий</string>
+
+    <string name="action_rename">Переименовать</string>
 
     <string name="action_reset">Сброс</string>
 
+    <string name="action_save">Сохранить</string>
+
     <string name="action_share">Поделиться</string>
+
+    <string name="action_undo">Отменить</string>
 
     <string name="all_files_access_description">Чтобы редактировать метаданные треков (файлы .mp3), Meloa нужен специальный доступ ко всем файлам. Это позволяет напрямую изменять теги треков. Предоставьте это разрешение на следующем экране, чтобы включить редактирование метаданных.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Отмена</string>
 
+    <string name="cd_add_to_playlist">Добавить в плейлист</string>
+
+    <string name="cd_add_to_queue">Добавить в очередь</string>
+
     <string name="cd_album_art_for_title">Обложка альбома: %1$s</string>
 
     <string name="cd_close">Закрыть</string>
 
+    <string name="cd_cover_art">Обложка</string>
+
+    <string name="cd_cover_art_preview">Предпросмотр новой обложки</string>
+
+    <string name="cd_current_song_cover_art">Текущая обложка трека</string>
+
+    <string name="cd_drag_handle">Маркер перетаскивания</string>
+
+    <string name="cd_favorite">Избранное</string>
+
     <string name="cd_options">Опции</string>
 
+    <string name="cd_pause">Пауза</string>
+
+    <string name="cd_play">Воспроизвести</string>
+
+    <string name="cd_play_next_in_queue">Воспроизвести следующим</string>
+
+    <string name="cd_play_song_action">Воспроизвести трек</string>
+
     <string name="cd_remove">Удалить</string>
+
+    <string name="cd_repeat">Повтор</string>
+
+    <string name="cd_reset">Сбросить</string>
+
+    <string name="cd_show_controls">Показать элементы управления</string>
 
     <string name="cd_shuffle_play">Случайное воспроизведение</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Предоставить доступ</string>
 
     <string name="import_file">Импорт</string>
+
+    <string name="no_internet_dialog_message">Для этого контента требуется подключение к интернету. Проверьте настройки сети и попробуйте снова.</string>
+
+    <string name="no_internet_dialog_title">Нет подключения к интернету</string>
+
+    <string name="offline_screen_message">Проверьте подключение к интернету и попробуйте снова получить доступ к этому контенту.</string>
+
+    <string name="offline_screen_title">Вы не в сети</string>
 
     <string name="ok">ОК</string>
 

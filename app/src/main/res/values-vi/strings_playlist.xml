@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Danh sách phát mới</string>
+
+    <string name="create_playlist_name_label">Tên danh sách phát</string>
+
+    <string name="create_playlist_name_placeholder">Danh sách phát của tôi</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="other">Bạn có chắc chắn muốn xóa %d danh sách phát không?</item>
     </plurals>
@@ -28,6 +34,10 @@
         <item quantity="other">Sẽ phát tiếp %d bài hát</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Đã tạo danh sách phát và thêm bài hát</string>
+
+    <string name="playlist_dismissed_message">Đã đóng danh sách phát</string>
+
     <string name="playlist_export_failed">Xuất thất bại: %1$s</string>
 
     <string name="playlist_none_to_export">Không có danh sách phát nào để xuất</string>
@@ -36,11 +46,21 @@
 
     <string name="playlist_not_found">Không tìm thấy danh sách phát</string>
 
+    <string name="playlist_picker_add_songs_title">Thêm %1$d bài hát vào…</string>
+
+    <string name="playlist_picker_select_playlists">Chọn danh sách phát</string>
+
     <string name="playlist_restored_toast">Đã khôi phục danh sách phát</string>
+
+    <string name="playlist_saved_toast">Đã lưu</string>
 
     <string name="playlist_share_chooser_title">Chia sẻ danh sách phát qua</string>
 
     <string name="playlist_share_failed">Chia sẻ thất bại: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Đã thêm bài hát vào danh sách phát</string>
+
+    <string name="search_playlists_hint">Tìm kiếm danh sách phát…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="other">Đang chia sẻ %d danh sách phát</item>

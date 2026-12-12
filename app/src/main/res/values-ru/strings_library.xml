@@ -82,6 +82,22 @@
 
     <string name="no_valid_songs">Не найдено доступных для воспроизведения треков</string>
 
+    <string name="reorder_tabs_hidden_title">Скрытые вкладки</string>
+
+    <string name="reorder_tabs_hide_action">Скрыть вкладку</string>
+
+    <string name="reorder_tabs_reordering">Изменение порядка вкладок…</string>
+
+    <string name="reorder_tabs_reset_dialog_body">Сбросить порядок вкладок к значениям по умолчанию?</string>
+
+    <string name="reorder_tabs_reset_dialog_title">Сбросить порядок</string>
+
+    <string name="reorder_tabs_sheet_title">Изменить порядок вкладок библиотеки</string>
+
+    <string name="reorder_tabs_show_action">Показать вкладку</string>
+
+    <string name="reorder_tabs_visible_title">Видимые вкладки</string>
+
     <string name="unknown_album">Неизвестный альбом</string>
 
     <string name="unknown_artist">Неизвестный исполнитель</string>

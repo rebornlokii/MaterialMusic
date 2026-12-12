@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Aligner les paroles au centre</string>
+
+    <string name="cd_lyrics_align_left">Aligner les paroles à gauche</string>
+
+    <string name="cd_lyrics_align_right">Aligner les paroles à droite</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Échec de la récupération des paroles en ligne</string>
 
     <string name="failed_to_search_for_lyrics">Échec de la recherche de paroles</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Paroles intégrées déjà trouvées. Recherche en ligne ignorée.</string>
 
     <string name="lyrics_fetch_timeout">Délai de connexion dépassé. Veuillez vérifier votre connexion Internet.</string>
+
+    <string name="lyrics_more_adjust_sync">Ajuster la synchronisation</string>
+
+    <string name="lyrics_more_alignment">Alignement</string>
+
+    <string name="lyrics_more_appearance">Apparence</string>
+
+    <string name="lyrics_more_controls">Commandes</string>
+
+    <string name="lyrics_more_dialog_reset_message">Voulez-vous vraiment réinitialiser les paroles de cette chanson ?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Réinitialiser les paroles ?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Désactiver l\'immersion (une fois)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Masquer les commandes de synchronisation</string>
+
+    <string name="lyrics_more_keep_screen_on">Garder l\'écran allumé</string>
+
+    <string name="lyrics_more_show_romanization">Afficher la romanisation</string>
+
+    <string name="lyrics_more_show_translations">Afficher les traductions</string>
 
     <string name="lyrics_network_error">Erreur réseau. Veuillez vérifier votre connexion Internet.</string>
 

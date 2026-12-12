@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">لا توجد بيانات لعرضها بعد</string>
 
+    <string name="home_option_dj_mashup">مزج DJ (Mashup)</string>
+
     <string name="home_recently_added_play_cd">تشغيل الأغاني المضافة مؤخراً</string>
 
     <string name="home_recently_added_title">أُضيف مؤخراً</string>

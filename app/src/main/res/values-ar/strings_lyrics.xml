@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">محاذاة الكلمات للوسط</string>
+
+    <string name="cd_lyrics_align_left">محاذاة الكلمات لليسار</string>
+
+    <string name="cd_lyrics_align_right">محاذاة الكلمات لليمين</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">فشل جلب كلمات الأغنية من الخادم</string>
 
     <string name="failed_to_search_for_lyrics">فشل البحث عن كلمات الأغنية</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">الكلمات المضمنة موجودة بالفعل. تم تخطي الجلب عبر الإنترنت.</string>
 
     <string name="lyrics_fetch_timeout">انتهت مهلة الاتصال. يرجى التحقق من اتصالك بالإنترنت.</string>
+
+    <string name="lyrics_more_adjust_sync">ضبط المزامنة</string>
+
+    <string name="lyrics_more_alignment">المحاذاة</string>
+
+    <string name="lyrics_more_appearance">المظهر</string>
+
+    <string name="lyrics_more_controls">عناصر التحكم</string>
+
+    <string name="lyrics_more_dialog_reset_message">هل أنت متأكد من أنك تريد إعادة تعيين كلمات هذه الأغنية؟</string>
+
+    <string name="lyrics_more_dialog_reset_title">إعادة تعيين كلمات الأغاني؟</string>
+
+    <string name="lyrics_more_disable_immersive_once">تعطيل الوضع الغامر (لمرة واحدة)</string>
+
+    <string name="lyrics_more_hide_sync_controls">إخفاء عناصر تحكم المزامنة</string>
+
+    <string name="lyrics_more_keep_screen_on">إبقاء الشاشة قيد التشغيل</string>
+
+    <string name="lyrics_more_show_romanization">إظهار اللتنّة (Romanization)</string>
+
+    <string name="lyrics_more_show_translations">إظهار الترجمات</string>
 
     <string name="lyrics_network_error">خطأ في الشبكة. يرجى التحقق من اتصالك بالإنترنت.</string>
 

@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Suchen</string>
 
+    <string name="cd_search_lyrics_lrclib">Lyrics auf lrclib.net suchen</string>
+
     <string name="clear_all">Alles löschen</string>
 
     <string name="no_genres_available">Keine Genres verfügbar.</string>

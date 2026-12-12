@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">歌词居中</string>
+
+    <string name="cd_lyrics_align_left">歌词居左</string>
+
+    <string name="cd_lyrics_align_right">歌词居右</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">获取远程歌词失败</string>
 
     <string name="failed_to_search_for_lyrics">歌词搜索失败</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">已读取内嵌歌词，跳过在线获取。</string>
 
     <string name="lyrics_fetch_timeout">连接超时，请检查网络。</string>
+
+    <string name="lyrics_more_adjust_sync">调整歌词同步</string>
+
+    <string name="lyrics_more_alignment">对齐方式</string>
+
+    <string name="lyrics_more_appearance">外观</string>
+
+    <string name="lyrics_more_controls">控制选项</string>
+
+    <string name="lyrics_more_dialog_reset_message">确定要重置这首歌的歌词吗？</string>
+
+    <string name="lyrics_more_dialog_reset_title">重置歌词？</string>
+
+    <string name="lyrics_more_disable_immersive_once">临时退出沉浸模式</string>
+
+    <string name="lyrics_more_hide_sync_controls">隐藏同步调节控件</string>
+
+    <string name="lyrics_more_keep_screen_on">保持屏幕常亮</string>
+
+    <string name="lyrics_more_show_romanization">显示罗马音</string>
+
+    <string name="lyrics_more_show_translations">显示翻译</string>
 
     <string name="lyrics_network_error">网络错误，请检查网络。</string>
 

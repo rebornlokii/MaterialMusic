@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Aun no hay datos para mostrar</string>
 
+    <string name="home_option_dj_mashup">Mashup DJ</string>
+
     <string name="home_recently_added_play_cd">Reproducir canciones añadidas recientemente</string>
 
     <string name="home_recently_added_title">Añadido recientemente</string>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Lagre ny</string>
+
+    <string name="equalizer_preset_name_label">Navn på forhåndsinnstilling</string>
+
+    <string name="equalizer_rename_preset_title">Gi nytt navn til forhåndsinnstilling</string>
+
+    <string name="equalizer_save_custom_preset_body">Skriv inn et navn for din egendefinerte equalizer-forhåndsinnstilling.</string>
+
+    <string name="equalizer_save_custom_preset_title">Lagre egendefinert forhåndsinnstilling</string>
+
+    <string name="error_name_empty">Navnet kan ikke være tomt</string>
+</resources>

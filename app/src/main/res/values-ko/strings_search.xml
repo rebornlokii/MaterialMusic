@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">검색</string>
 
+    <string name="cd_search_lyrics_lrclib">lrclib.net에서 가사 검색</string>
+
     <string name="clear_all">모두 지우기</string>
 
     <string name="no_genres_available">사용 가능한 장르가 없습니다.</string>

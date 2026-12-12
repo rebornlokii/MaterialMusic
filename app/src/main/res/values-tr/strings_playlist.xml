@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Yeni çalma listesi</string>
+
+    <string name="create_playlist_name_label">Çalma listesi adı</string>
+
+    <string name="create_playlist_name_placeholder">Çalma listem</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">%d çalma listesini silmek istediğinizden emin misiniz?</item>
         <item quantity="other">%d çalma listesini silmek istediğinizden emin misiniz?</item>
@@ -35,6 +41,10 @@
         <item quantity="other">Sırada %d şarkı oynatılacak</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Çalma listesi oluşturuldu ve şarkılar eklendi</string>
+
+    <string name="playlist_dismissed_message">Çalma listesi kapatıldı</string>
+
     <string name="playlist_export_failed">Dışa aktarma başarısız oldu: %1$s</string>
 
     <string name="playlist_none_to_export">Dışa aktarılacak çalma listesi yok</string>
@@ -43,11 +53,21 @@
 
     <string name="playlist_not_found">Çalma listesi bulunamadı.</string>
 
+    <string name="playlist_picker_add_songs_title">%1$d şarkıyı şuraya ekle…</string>
+
+    <string name="playlist_picker_select_playlists">Çalma listelerini seç</string>
+
     <string name="playlist_restored_toast">Çalma listesi geri yüklendi</string>
+
+    <string name="playlist_saved_toast">Kaydedildi</string>
 
     <string name="playlist_share_chooser_title">Çalma listelerini paylaş</string>
 
     <string name="playlist_share_failed">Paylaşım başarısız oldu: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Şarkılar çalma listelerine eklendi</string>
+
+    <string name="search_playlists_hint">Çalma listelerini ara…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">%d çalma listesi paylaşılıyor</item>

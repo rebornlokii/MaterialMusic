@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">تمت إعادة تعيين المحددات إلى الافتراضية</string>
 
+    <string name="folder_state_excluded">مستبعد</string>
+
+    <string name="folder_state_included">مضمَّن</string>
+
     <string name="path_delimiters_toolbar_title">المحددات</string>
 
     <string name="word_delimiter_add_title">إضافة محدد كلمات جديد</string>

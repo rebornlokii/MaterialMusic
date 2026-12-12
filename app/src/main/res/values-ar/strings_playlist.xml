@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">قائمة تشغيل جديدة</string>
+
+    <string name="create_playlist_name_label">اسم قائمة التشغيل</string>
+
+    <string name="create_playlist_name_placeholder">قائمة التشغيل الخاصة بي</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="zero">هل أنت متأكد من أنك تريد حذف قوائم التشغيل؟</item>
         <item quantity="one">هل أنت متأكد من أنك تريد حذف قائمة تشغيل واحدة؟</item>
@@ -63,6 +69,10 @@
         <item quantity="other">سيتم تشغيل %d أغنية تالياً</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">تم إنشاء قائمة التشغيل وإضافة الأغاني</string>
+
+    <string name="playlist_dismissed_message">تم تجاهل قائمة التشغيل</string>
+
     <string name="playlist_export_failed">فشل التصدير: %1$s</string>
 
     <string name="playlist_none_to_export">لا توجد قوائم تشغيل لتصديرها</string>
@@ -71,11 +81,21 @@
 
     <string name="playlist_not_found">لم يتم العثور على قائمة التشغيل.</string>
 
+    <string name="playlist_picker_add_songs_title">إضافة %1$d أغانٍ إلى…</string>
+
+    <string name="playlist_picker_select_playlists">اختر قوائم التشغيل</string>
+
     <string name="playlist_restored_toast">تم استعادة قائمة التشغيل</string>
+
+    <string name="playlist_saved_toast">تم الحفظ</string>
 
     <string name="playlist_share_chooser_title">مشاركة قوائم التشغيل</string>
 
     <string name="playlist_share_failed">فشلت المشاركة: %1$s</string>
+
+    <string name="playlist_songs_added_toast">تمت إضافة الأغاني إلى قوائم التشغيل</string>
+
+    <string name="search_playlists_hint">البحث عن قوائم التشغيل…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="zero">لا يتم مشاركة أي قوائم تشغيل</item>

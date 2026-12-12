@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Søk</string>
 
+    <string name="cd_search_lyrics_lrclib">Søk etter sangtekster på lrclib.net</string>
+
     <string name="clear_all">Tøm alt</string>
 
     <string name="no_genres_available">Ingen sjangere tilgjengelig.</string>

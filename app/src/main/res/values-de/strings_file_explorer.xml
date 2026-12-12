@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Trennzeichen auf Standard zurückgesetzt</string>
 
+    <string name="folder_state_excluded">Ausgeschlossen</string>
+
+    <string name="folder_state_included">Eingeschlossen</string>
+
     <string name="path_delimiters_toolbar_title">Trennzeichen</string>
 
     <string name="word_delimiter_add_title">Neues Wort-Trennzeichen hinzufügen</string>

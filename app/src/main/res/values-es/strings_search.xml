@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Buscar</string>
 
+    <string name="cd_search_lyrics_lrclib">Buscar letras en lrclib.net</string>
+
     <string name="clear_all">Borrar todo</string>
 
     <string name="no_genres_available">No hay géneros disponibles.</string>

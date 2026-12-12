@@ -78,6 +78,22 @@
 
     <string name="no_valid_songs">No se encontraron canciones válidas para reproducir</string>
 
+    <string name="reorder_tabs_hidden_title">Pestañas ocultas</string>
+
+    <string name="reorder_tabs_hide_action">Ocultar pestaña</string>
+
+    <string name="reorder_tabs_reordering">Reordenando pestañas…</string>
+
+    <string name="reorder_tabs_reset_dialog_body">¿Restablecer el orden de las pestañas al predeterminado?</string>
+
+    <string name="reorder_tabs_reset_dialog_title">Restablecer orden</string>
+
+    <string name="reorder_tabs_sheet_title">Reordenar pestañas de la biblioteca</string>
+
+    <string name="reorder_tabs_show_action">Mostrar pestaña</string>
+
+    <string name="reorder_tabs_visible_title">Pestañas visibles</string>
+
     <string name="unknown_album">Álbum desconocido</string>
 
     <string name="unknown_artist">Artista desconocido</string>

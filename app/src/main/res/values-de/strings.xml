@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">An</string>
 
+    <string name="action_add_to_queue">Zur Queue</string>
+
     <string name="action_copy">Kopieren</string>
+
+    <string name="action_create">Erstellen</string>
+
+    <string name="action_done">Fertig</string>
+
+    <string name="action_export">Exportieren</string>
+
+    <string name="action_merge">Zusammenführen</string>
+
+    <string name="action_queue_next">Als nächstes</string>
+
+    <string name="action_rename">Umbenennen</string>
 
     <string name="action_reset">Zurücksetzen</string>
 
+    <string name="action_save">Speichern</string>
+
     <string name="action_share">Teilen</string>
+
+    <string name="action_undo">Rückgängig</string>
 
     <string name="all_files_access_description">Um Song-Metadaten (.mp3-Dateien) zu bearbeiten, benötigt Meloa einen speziellen Zugriff auf alle Dateien. So können wir die Tags der Titel direkt ändern. Erteile diese Berechtigung auf dem nächsten Bildschirm, um die Metadatenbearbeitung zu aktivieren.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Abbrechen</string>
 
+    <string name="cd_add_to_playlist">Zu Playlist hinzufügen</string>
+
+    <string name="cd_add_to_queue">Zur Queue hinzufügen</string>
+
     <string name="cd_album_art_for_title">Cover für %1$s</string>
 
     <string name="cd_close">Schließen</string>
 
+    <string name="cd_cover_art">Cover</string>
+
+    <string name="cd_cover_art_preview">Vorschau des neuen Covers</string>
+
+    <string name="cd_current_song_cover_art">Aktuelles Song-Cover</string>
+
+    <string name="cd_drag_handle">Ziehpunkt</string>
+
+    <string name="cd_favorite">Favorit</string>
+
     <string name="cd_options">Optionen</string>
 
+    <string name="cd_pause">Pause</string>
+
+    <string name="cd_play">Abspielen</string>
+
+    <string name="cd_play_next_in_queue">Als nächstes abspielen</string>
+
+    <string name="cd_play_song_action">Song abspielen</string>
+
     <string name="cd_remove">Entfernen</string>
+
+    <string name="cd_repeat">Wiederholen</string>
+
+    <string name="cd_reset">Zurücksetzen</string>
+
+    <string name="cd_show_controls">Steuerung anzeigen</string>
 
     <string name="cd_shuffle_play">Shuffle Play</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Berechtigung erteilen</string>
 
     <string name="import_file">Importieren</string>
+
+    <string name="no_internet_dialog_message">Dieser Inhalt erfordert eine Internetverbindung. Bitte überprüfe deine Netzwerkeinstellungen und versuche es erneut.</string>
+
+    <string name="no_internet_dialog_title">Keine Internetverbindung</string>
+
+    <string name="offline_screen_message">Bitte überprüfe deine Internetverbindung und versuche es erneut, um auf diesen Inhalt zuzugreifen.</string>
+
+    <string name="offline_screen_title">Du bist offline</string>
 
     <string name="ok">OK</string>
 

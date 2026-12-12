@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">حذف الكل</string>
+
+    <string name="action_play_all">تشغيل الكل</string>
+
+    <string name="cd_add_all_to_queue">إضافة الكل إلى قائمة الانتظار</string>
+
+    <string name="cd_add_selected_albums_to_queue">إضافة الألبومات المحددة إلى قائمة الانتظار</string>
+
+    <string name="cd_delete_all_songs">حذف الكل</string>
+
+    <string name="cd_export_all">تصدير الكل</string>
+
+    <string name="cd_like_all">إعجاب بالكل</string>
+
+    <string name="cd_merge_all">دمج الكل</string>
+
+    <string name="cd_play_all">تشغيل الكل</string>
+
+    <string name="cd_play_selected_albums">تشغيل الألبومات المحددة</string>
+
+    <string name="cd_play_selected_albums_next">تشغيل الألبومات المحددة تالياً</string>
+
+    <string name="cd_share_all">مشاركة الكل</string>
+
+    <string name="cd_share_all_as_zip">مشاركة الكل كملف ZIP</string>
+
+    <string name="cd_unlike_all">إلغاء الإعجاب بالكل</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d أنواع</string>
+
+    <string name="multi_selection_genres_queue_hint">نفّذ عمليات جماعية على كل الأغاني ضمن هذه الأنواع.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d قائمة تشغيل</string>
+
+    <string name="multi_selection_selected">تم تحديدها</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d أغنية</string>
+</resources>

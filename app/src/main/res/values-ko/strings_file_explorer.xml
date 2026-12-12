@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">구분 기호가 기본값으로 재설정되었습니다</string>
 
+    <string name="folder_state_excluded">제외됨</string>
+
+    <string name="folder_state_included">포함됨</string>
+
     <string name="path_delimiters_toolbar_title">구분 기호</string>
 
     <string name="word_delimiter_add_title">새 단어 구분 기호 추가</string>

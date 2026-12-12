@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">New playlist</string>
+
+    <string name="create_playlist_name_label">Playlist name</string>
+
+    <string name="create_playlist_name_placeholder">My playlist</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Are you sure you want to delete %d playlist?</item>
         <item quantity="other">Are you sure you want to delete %d playlists?</item>
@@ -35,6 +41,10 @@
         <item quantity="other">%d songs will play next</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Playlist created and songs added</string>
+
+    <string name="playlist_dismissed_message">Playlist dismissed</string>
+
     <string name="playlist_export_failed">Export failed: %1$s</string>
 
     <string name="playlist_export_folder_display" translatable="false">Music/Meloa Music Exports</string>
@@ -45,11 +55,21 @@
 
     <string name="playlist_not_found">Playlist not found.</string>
 
+    <string name="playlist_picker_add_songs_title">Add %1$d songs to…</string>
+
+    <string name="playlist_picker_select_playlists">Select playlists</string>
+
     <string name="playlist_restored_toast">Playlist restored</string>
+
+    <string name="playlist_saved_toast">Saved</string>
 
     <string name="playlist_share_chooser_title">Share playlists</string>
 
     <string name="playlist_share_failed">Share failed: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Songs added to playlists</string>
+
+    <string name="search_playlists_hint">Search for playlists…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Sharing %d playlist</item>

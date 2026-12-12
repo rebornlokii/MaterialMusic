@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Align lyrics center</string>
+
+    <string name="cd_lyrics_align_left">Align lyrics left</string>
+
+    <string name="cd_lyrics_align_right">Align lyrics right</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Failed to fetch lyrics from remote</string>
 
     <string name="failed_to_search_for_lyrics">Failed to search for lyrics</string>
@@ -25,6 +31,28 @@
     <string name="lyrics_embedded_already_available">Embedded lyrics already found. Online fetch skipped.</string>
 
     <string name="lyrics_fetch_timeout">Connection timed out. Please check your internet connection.</string>
+
+    <string name="lyrics_more_adjust_sync">Adjust sync</string>
+
+    <string name="lyrics_more_alignment">Alignment</string>
+
+    <string name="lyrics_more_appearance">Appearance</string>
+
+    <string name="lyrics_more_controls">Controls</string>
+
+    <string name="lyrics_more_dialog_reset_message">Are you sure you want to reset the lyrics for this song?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Reset lyrics?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Disable immersive (once)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Hide sync controls</string>
+
+    <string name="lyrics_more_keep_screen_on">Keep screen on</string>
+
+    <string name="lyrics_more_show_romanization">Show romanization</string>
+
+    <string name="lyrics_more_show_translations">Show translations</string>
 
     <string name="lyrics_network_error">Network error. Please check your internet connection.</string>
 

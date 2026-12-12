@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Разделители сброшены</string>
 
+    <string name="folder_state_excluded">Исключена</string>
+
+    <string name="folder_state_included">Включена</string>
+
     <string name="path_delimiters_toolbar_title">Разделители</string>
 
     <string name="word_delimiter_add_title">Добавить словесный разделитель</string>

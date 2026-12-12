@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Nový zoznam skladieb</string>
+
+    <string name="create_playlist_name_label">Názov zoznamu skladieb</string>
+
+    <string name="create_playlist_name_placeholder">Môj zoznam skladieb</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Naozaj chcete odstrániť %d zoznam skladieb?</item>
         <item quantity="few">Naozaj chcete odstrániť %d zoznamy skladieb?</item>
@@ -49,6 +55,10 @@
         <item quantity="other">Nasleduje %d skladieb</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Zoznam bol vytvorený a skladby boli pridané</string>
+
+    <string name="playlist_dismissed_message">Zoznam skladieb bol skrytý</string>
+
     <string name="playlist_export_failed">Export zlyhal: %1$s</string>
 
     <string name="playlist_none_to_export">Nie sú k dispozícii žiadne zoznamy na export</string>
@@ -57,11 +67,21 @@
 
     <string name="playlist_not_found">Zoznam skladieb sa nenašiel.</string>
 
+    <string name="playlist_picker_add_songs_title">Pridať skladby do… (počet: %1$d)</string>
+
+    <string name="playlist_picker_select_playlists">Vybrať zoznamy skladieb</string>
+
     <string name="playlist_restored_toast">Zoznam skladieb bol obnovený</string>
+
+    <string name="playlist_saved_toast">Uložené</string>
 
     <string name="playlist_share_chooser_title">Zdieľať zoznamy skladieb</string>
 
     <string name="playlist_share_failed">Zdieľanie zlyhalo: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Skladby boli pridané do zoznamov</string>
+
+    <string name="search_playlists_hint">Hľadať zoznamy skladieb…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Zdieľa sa %d zoznam skladieb</item>

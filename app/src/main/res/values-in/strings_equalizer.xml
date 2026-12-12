@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Simpan baru</string>
+
+    <string name="equalizer_preset_name_label">Nama preset</string>
+
+    <string name="equalizer_rename_preset_title">Ubah nama preset</string>
+
+    <string name="equalizer_save_custom_preset_body">Masukkan nama untuk preset equalizer kustom.</string>
+
+    <string name="equalizer_save_custom_preset_title">Simpan preset kustom</string>
+
+    <string name="error_name_empty">Nama tidak boleh kosong</string>
+</resources>

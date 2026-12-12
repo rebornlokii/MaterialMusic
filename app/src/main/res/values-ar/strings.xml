@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">مفعل</string>
 
+    <string name="action_add_to_queue">إضافة إلى قائمة الانتظار</string>
+
     <string name="action_copy">نسخ</string>
+
+    <string name="action_create">إنشاء</string>
+
+    <string name="action_done">تم</string>
+
+    <string name="action_export">تصدير</string>
+
+    <string name="action_merge">دمج</string>
+
+    <string name="action_queue_next">التالي</string>
+
+    <string name="action_rename">إعادة تسمية</string>
 
     <string name="action_reset">إعادة تعيين</string>
 
+    <string name="action_save">حفظ</string>
+
     <string name="action_share">مشاركة</string>
+
+    <string name="action_undo">تراجع</string>
 
     <string name="all_files_access_description">لتعديل البيانات الوصفية للأغاني (ملفات .mp3)، يحتاج Meloa إلى إذن خاص للوصول إلى جميع الملفات. يتيح لنا ذلك تعديل وسوم المسارات مباشرةً. يرجى منح هذا الإذن في الشاشة التالية لتمكين تعديل البيانات الوصفية.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">إلغاء</string>
 
+    <string name="cd_add_to_playlist">إضافة إلى قائمة التشغيل</string>
+
+    <string name="cd_add_to_queue">إضافة إلى قائمة الانتظار</string>
+
     <string name="cd_album_art_for_title">غلاف ألبوم لـ %1$s</string>
 
     <string name="cd_close">إغلاق</string>
 
+    <string name="cd_cover_art">غلاف الألبوم</string>
+
+    <string name="cd_cover_art_preview">معاينة الغلاف الجديد</string>
+
+    <string name="cd_current_song_cover_art">غلاف الأغنية الحالي</string>
+
+    <string name="cd_drag_handle">مقبض السحب</string>
+
+    <string name="cd_favorite">المفضلة</string>
+
     <string name="cd_options">خيارات</string>
 
+    <string name="cd_pause">إيقاف مؤقت</string>
+
+    <string name="cd_play">تشغيل</string>
+
+    <string name="cd_play_next_in_queue">التشغيل تالياً في قائمة الانتظار</string>
+
+    <string name="cd_play_song_action">تشغيل الأغنية</string>
+
     <string name="cd_remove">إزالة</string>
+
+    <string name="cd_repeat">تكرار</string>
+
+    <string name="cd_reset">إعادة تعيين</string>
+
+    <string name="cd_show_controls">إظهار عناصر التحكم</string>
 
     <string name="cd_shuffle_play">تشغيل عشوائي</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">منح الإذن</string>
 
     <string name="import_file">استيراد</string>
+
+    <string name="no_internet_dialog_message">يتطلب هذا المحتوى اتصالاً بالإنترنت. يرجى التحقق من إعدادات الشبكة والمحاولة مرة أخرى.</string>
+
+    <string name="no_internet_dialog_title">لا يوجد اتصال بالإنترنت</string>
+
+    <string name="offline_screen_message">يرجى التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى للوصول إلى هذا المحتوى.</string>
+
+    <string name="offline_screen_title">أنت غير متصل بالإنترنت</string>
 
     <string name="ok">موافق</string>
 

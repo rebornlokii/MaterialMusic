@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">حفظ كجديد</string>
+
+    <string name="equalizer_preset_name_label">اسم الإعداد المسبق</string>
+
+    <string name="equalizer_rename_preset_title">إعادة تسمية الإعداد المسبق</string>
+
+    <string name="equalizer_save_custom_preset_body">أدخل اسماً لإعداد موازن الصوت المخصص الجديد.</string>
+
+    <string name="equalizer_save_custom_preset_title">حفظ موازن مخصص</string>
+
+    <string name="error_name_empty">لا يمكن أن يكون الاسم فارغاً</string>
+</resources>

@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Search</string>
 
+    <string name="cd_search_lyrics_lrclib">Search lyrics on lrclib.net</string>
+
     <string name="clear_all">Clear all</string>
 
     <string name="no_genres_available">No genres available.</string>

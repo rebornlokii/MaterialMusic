@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">بحث</string>
 
+    <string name="cd_search_lyrics_lrclib">البحث عن كلمات الأغاني على lrclib.net</string>
+
     <string name="clear_all">مسح الكل</string>
 
     <string name="no_genres_available">لا توجد أنواع متاحة.</string>

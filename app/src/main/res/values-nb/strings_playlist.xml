@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Ny spilleliste</string>
+
+    <string name="create_playlist_name_label">Spillelistenavn</string>
+
+    <string name="create_playlist_name_placeholder">Min spilleliste</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Er du sikker på at du vil slette %d spilleliste?</item>
         <item quantity="other">Er du sikker på at du vil slette %d spillelister?</item>
@@ -35,6 +41,10 @@
         <item quantity="other">%d sanger spilles neste</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Spilleliste opprettet og sanger lagt til</string>
+
+    <string name="playlist_dismissed_message">Spilleliste lukket</string>
+
     <string name="playlist_export_failed">Eksport mislyktes: %1$s</string>
 
     <string name="playlist_none_to_export">Ingen spillelister å eksportere</string>
@@ -43,11 +53,21 @@
 
     <string name="playlist_not_found">Spilleliste ikke funnet.</string>
 
+    <string name="playlist_picker_add_songs_title">Legg til %1$d sanger i…</string>
+
+    <string name="playlist_picker_select_playlists">Velg spillelister</string>
+
     <string name="playlist_restored_toast">Spilleliste gjenopprettet</string>
+
+    <string name="playlist_saved_toast">Lagret</string>
 
     <string name="playlist_share_chooser_title">Del spillelister</string>
 
     <string name="playlist_share_failed">Deling mislyktes: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Sanger lagt til i spillelister</string>
+
+    <string name="search_playlists_hint">Søk etter spillelister…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Deler %d spilleliste</item>

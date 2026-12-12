@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Đã đặt lại ký tự phân tách</string>
 
+    <string name="folder_state_excluded">Đã loại trừ</string>
+
+    <string name="folder_state_included">Đã bao gồm</string>
+
     <string name="path_delimiters_toolbar_title">Ký tự phân tách</string>
 
     <string name="word_delimiter_add_title">Thêm từ phân tách mới</string>

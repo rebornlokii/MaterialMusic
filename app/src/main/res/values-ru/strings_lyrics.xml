@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Выровнять текст по центру</string>
+
+    <string name="cd_lyrics_align_left">Выровнять текст по левому краю</string>
+
+    <string name="cd_lyrics_align_right">Выровнять текст по правому краю</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Не удалось загрузить текст песни из сети</string>
 
     <string name="failed_to_search_for_lyrics">Не удалось найти текст песни</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Встроенный текст песни уже найден. Онлайн-поиск пропущен.</string>
 
     <string name="lyrics_fetch_timeout">Время ожидания истекло. Проверьте подключение к интернету.</string>
+
+    <string name="lyrics_more_adjust_sync">Настроить синхронизацию</string>
+
+    <string name="lyrics_more_alignment">Выравнивание</string>
+
+    <string name="lyrics_more_appearance">Внешний вид</string>
+
+    <string name="lyrics_more_controls">Управление</string>
+
+    <string name="lyrics_more_dialog_reset_message">Вы уверены, что хотите сбросить текст песни для этого трека?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Сбросить текст песни?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Отключить иммерсивный режим (один раз)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Скрыть элементы синхронизации</string>
+
+    <string name="lyrics_more_keep_screen_on">Не выключать экран</string>
+
+    <string name="lyrics_more_show_romanization">Показать романизацию</string>
+
+    <string name="lyrics_more_show_translations">Показать переводы</string>
 
     <string name="lyrics_network_error">Ошибка сети. Проверьте подключение к интернету.</string>
 

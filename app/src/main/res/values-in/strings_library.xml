@@ -78,6 +78,22 @@
 
     <string name="no_valid_songs">Tidak ditemukan lagu yang valid untuk diputar</string>
 
+    <string name="reorder_tabs_hidden_title">Tab tersembunyi</string>
+
+    <string name="reorder_tabs_hide_action">Sembunyikan tab</string>
+
+    <string name="reorder_tabs_reordering">Mengurutkan ulang tab…</string>
+
+    <string name="reorder_tabs_reset_dialog_body">Reset urutan tab ke default?</string>
+
+    <string name="reorder_tabs_reset_dialog_title">Reset urutan</string>
+
+    <string name="reorder_tabs_sheet_title">Urutkan ulang tab pustaka</string>
+
+    <string name="reorder_tabs_show_action">Tampilkan tab</string>
+
+    <string name="reorder_tabs_visible_title">Tab yang terlihat</string>
+
     <string name="unknown_album">Album tidak dikenal</string>
 
     <string name="unknown_artist">Artis tidak dikenal</string>

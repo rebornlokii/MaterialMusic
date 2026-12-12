@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">새 플레이리스트</string>
+
+    <string name="create_playlist_name_label">플레이리스트 이름</string>
+
+    <string name="create_playlist_name_placeholder">내 플레이리스트</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="other">플레이리스트 %d개를 정말 삭제하시겠습니까?</item>
     </plurals>
@@ -28,6 +34,10 @@
         <item quantity="other">곡 %d개가 다음에 재생됩니다</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">플레이리스트가 생성되고 곡이 추가되었습니다</string>
+
+    <string name="playlist_dismissed_message">플레이리스트 닫힘</string>
+
     <string name="playlist_export_failed">내보내기 실패: %1$s</string>
 
     <string name="playlist_none_to_export">내보낼 플레이리스트가 없습니다</string>
@@ -36,11 +46,21 @@
 
     <string name="playlist_not_found">플레이리스트를 찾을 수 없습니다.</string>
 
+    <string name="playlist_picker_add_songs_title">플레이리스트에 %1$d곡 추가…</string>
+
+    <string name="playlist_picker_select_playlists">플레이리스트 선택</string>
+
     <string name="playlist_restored_toast">플레이리스트 복원됨</string>
+
+    <string name="playlist_saved_toast">저장됨</string>
 
     <string name="playlist_share_chooser_title">플레이리스트 공유</string>
 
     <string name="playlist_share_failed">공유 실패: %1$s</string>
+
+    <string name="playlist_songs_added_toast">플레이리스트에 곡이 추가되었습니다</string>
+
+    <string name="search_playlists_hint">플레이리스트 검색…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="other">플레이리스트 %d개 공유 중</item>

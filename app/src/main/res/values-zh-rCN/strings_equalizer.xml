@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">另存为新预设</string>
+
+    <string name="equalizer_preset_name_label">预设名称</string>
+
+    <string name="equalizer_rename_preset_title">重命名预设</string>
+
+    <string name="equalizer_save_custom_preset_body">为你的均衡器预设设置名称。</string>
+
+    <string name="equalizer_save_custom_preset_title">保存自定义预设</string>
+
+    <string name="error_name_empty">名称不能为空</string>
+</resources>

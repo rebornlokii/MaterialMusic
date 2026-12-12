@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Delimitere tilbakestilt til standard</string>
 
+    <string name="folder_state_excluded">Ekskludert</string>
+
+    <string name="folder_state_included">Inkludert</string>
+
     <string name="path_delimiters_toolbar_title">Delimitere</string>
 
     <string name="word_delimiter_add_title">Legg til ny orddelimiter</string>

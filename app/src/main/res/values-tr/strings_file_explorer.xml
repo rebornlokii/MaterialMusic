@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Sınırlayıcılar varsayılana sıfırlandı</string>
 
+    <string name="folder_state_excluded">Hariç tutuldu</string>
+
+    <string name="folder_state_included">Dahil edildi</string>
+
     <string name="path_delimiters_toolbar_title">Sınırlayıcılar</string>
 
     <string name="word_delimiter_add_title">Yeni Kelime Sınırlayıcı Ekle</string>

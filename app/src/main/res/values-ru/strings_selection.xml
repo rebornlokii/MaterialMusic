@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Удалить всё</string>
+
+    <string name="action_play_all">Воспроизвести всё</string>
+
+    <string name="cd_add_all_to_queue">Добавить все в очередь</string>
+
+    <string name="cd_add_selected_albums_to_queue">Добавить выбранные альбомы в очередь</string>
+
+    <string name="cd_delete_all_songs">Удалить всё</string>
+
+    <string name="cd_export_all">Экспортировать всё</string>
+
+    <string name="cd_like_all">Лайкнуть все</string>
+
+    <string name="cd_merge_all">Объединить всё</string>
+
+    <string name="cd_play_all">Воспроизвести всё</string>
+
+    <string name="cd_play_selected_albums">Воспроизвести выбранные альбомы</string>
+
+    <string name="cd_play_selected_albums_next">Воспроизвести выбранные альбомы следующими</string>
+
+    <string name="cd_share_all">Поделиться всем</string>
+
+    <string name="cd_share_all_as_zip">Поделиться всем как ZIP</string>
+
+    <string name="cd_unlike_all">Убрать лайк у всех</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d ЖАНРОВ</string>
+
+    <string name="multi_selection_genres_queue_hint">Выполняйте пакетные операции для всех треков в этих жанрах.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d ПЛЕЙЛИСТОВ</string>
+
+    <string name="multi_selection_selected">выбрано</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d ТРЕКОВ</string>
+</resources>

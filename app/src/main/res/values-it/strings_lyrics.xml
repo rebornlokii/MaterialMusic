@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Allinea testo al centro</string>
+
+    <string name="cd_lyrics_align_left">Allinea testo a sinistra</string>
+
+    <string name="cd_lyrics_align_right">Allinea testo a destra</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Recupero testi da remoto fallito</string>
 
     <string name="failed_to_search_for_lyrics">Ricerca testi fallita</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Testi incorporati già trovati. Recupero online saltato.</string>
 
     <string name="lyrics_fetch_timeout">Timeout di connessione. Verifica la tua connessione Internet.</string>
+
+    <string name="lyrics_more_adjust_sync">Regola sincronizzazione</string>
+
+    <string name="lyrics_more_alignment">Allineamento</string>
+
+    <string name="lyrics_more_appearance">Aspetto</string>
+
+    <string name="lyrics_more_controls">Controlli</string>
+
+    <string name="lyrics_more_dialog_reset_message">Sei sicuro di voler reimpostare il testo per questo brano?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Reimpostare testo?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Disabilita immersivo (una volta)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Nascondi controlli sincronizzazione</string>
+
+    <string name="lyrics_more_keep_screen_on">Keep screen on</string>
+
+    <string name="lyrics_more_show_romanization">Mostra romanizzazione</string>
+
+    <string name="lyrics_more_show_translations">Mostra traduzioni</string>
 
     <string name="lyrics_network_error">Errore di rete. Verifica la tua connessione Internet.</string>
 

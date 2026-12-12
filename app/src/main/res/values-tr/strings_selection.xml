@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Tümünü sil</string>
+
+    <string name="action_play_all">Tümünü oynat</string>
+
+    <string name="cd_add_all_to_queue">Tümünü kuyruğa ekle</string>
+
+    <string name="cd_add_selected_albums_to_queue">Seçilen albümleri kuyruğa ekle</string>
+
+    <string name="cd_delete_all_songs">Tümünü sil</string>
+
+    <string name="cd_export_all">Tümünü dışa aktar</string>
+
+    <string name="cd_like_all">Tümünü beğen</string>
+
+    <string name="cd_merge_all">Tümünü birleştir</string>
+
+    <string name="cd_play_all">Tümünü oynat</string>
+
+    <string name="cd_play_selected_albums">Seçilen albümleri oynat</string>
+
+    <string name="cd_play_selected_albums_next">Seçilen albümleri sıradaki olarak oynat</string>
+
+    <string name="cd_share_all">Tümünü paylaş</string>
+
+    <string name="cd_share_all_as_zip">Tümünü ZIP olarak paylaş</string>
+
+    <string name="cd_unlike_all">Tümünün beğenisini kaldır</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d TÜR</string>
+
+    <string name="multi_selection_genres_queue_hint">Bu türlerdeki tüm şarkılarda toplu işlemler gerçekleştirin.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d ÇALMA LİSTESİ</string>
+
+    <string name="multi_selection_selected">seçildi</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d ŞARKI</string>
+</resources>

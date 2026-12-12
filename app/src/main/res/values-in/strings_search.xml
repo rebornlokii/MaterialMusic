@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Cari</string>
 
+    <string name="cd_search_lyrics_lrclib">Cari lirik di lrclib.net</string>
+
     <string name="clear_all">Hapus semua</string>
 
     <string name="no_genres_available">Tidak ada genre yang tersedia.</string>

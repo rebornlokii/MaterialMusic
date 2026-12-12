@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Nouvelle playlist</string>
+
+    <string name="create_playlist_name_label">Nom de la playlist</string>
+
+    <string name="create_playlist_name_placeholder">Ma playlist</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Êtes-vous sûr de vouloir supprimer %d liste de lecture ?</item>
         <item quantity="many">Êtes-vous sûr de vouloir supprimer %d listes de lecture ?</item>
@@ -37,6 +43,10 @@
         <item quantity="other">%d chansons seront lues ensuite</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Playlist créée et chansons ajoutées</string>
+
+    <string name="playlist_dismissed_message">Playlist ignorée</string>
+
     <string name="playlist_export_failed">Export failed: %1$s</string>
 
     <string name="playlist_none_to_export">Aucune playlist à exporter</string>
@@ -45,11 +55,21 @@
 
     <string name="playlist_not_found">Liste de lecture non trouvée.</string>
 
+    <string name="playlist_picker_add_songs_title">Ajouter %1$d chansons à…</string>
+
+    <string name="playlist_picker_select_playlists">Sélectionner des playlists</string>
+
     <string name="playlist_restored_toast">Playlist restaurée</string>
+
+    <string name="playlist_saved_toast">Enregistrée</string>
 
     <string name="playlist_share_chooser_title">Partager les playlists</string>
 
     <string name="playlist_share_failed">Échec du partage : %1$s</string>
+
+    <string name="playlist_songs_added_toast">Chansons ajoutées aux playlists</string>
+
+    <string name="search_playlists_hint">Rechercher des playlists…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Partage de %d playlist</item>

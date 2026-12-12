@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Поиск</string>
 
+    <string name="cd_search_lyrics_lrclib">Поиск текста песни на lrclib.net</string>
+
     <string name="clear_all">Очистить всё</string>
 
     <string name="no_genres_available">Жанры недоступны.</string>

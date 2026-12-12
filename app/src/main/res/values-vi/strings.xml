@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">Bật</string>
 
+    <string name="action_add_to_queue">Thêm vào hàng đợi</string>
+
     <string name="action_copy">Sao chép</string>
+
+    <string name="action_create">Tạo</string>
+
+    <string name="action_done">Xong</string>
+
+    <string name="action_export">Xuất</string>
+
+    <string name="action_merge">Hợp nhất</string>
+
+    <string name="action_queue_next">Tiếp theo</string>
+
+    <string name="action_rename">Đổi tên</string>
 
     <string name="action_reset">Đặt lại</string>
 
+    <string name="action_save">Lưu</string>
+
     <string name="action_share">Chia sẻ</string>
+
+    <string name="action_undo">Hoàn tác</string>
 
     <string name="all_files_access_description">Để chỉnh sửa siêu dữ liệu bài hát (tệp .mp3), Meloa cần quyền truy cập vào tất cả các tệp. Điều này cho phép chỉnh sửa trực tiếp các thẻ bài hát. Vui lòng cấp quyền này ở màn hình tiếp theo để bật tính năng chỉnh sửa siêu dữ liệu.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Hủy</string>
 
+    <string name="cd_add_to_playlist">Thêm vào danh sách phát</string>
+
+    <string name="cd_add_to_queue">Thêm vào hàng đợi</string>
+
     <string name="cd_album_art_for_title">Ảnh bìa album của %1$s</string>
 
     <string name="cd_close">Đóng</string>
 
+    <string name="cd_cover_art">Ảnh bìa</string>
+
+    <string name="cd_cover_art_preview">Xem trước ảnh bìa mới</string>
+
+    <string name="cd_current_song_cover_art">Ảnh bìa bài hát hiện tại</string>
+
+    <string name="cd_drag_handle">Tay cầm kéo</string>
+
+    <string name="cd_favorite">Yêu thích</string>
+
     <string name="cd_options">Tùy chọn</string>
 
+    <string name="cd_pause">Tạm dừng</string>
+
+    <string name="cd_play">Phát</string>
+
+    <string name="cd_play_next_in_queue">Phát tiếp theo trong hàng đợi</string>
+
+    <string name="cd_play_song_action">Phát bài hát</string>
+
     <string name="cd_remove">Xóa</string>
+
+    <string name="cd_repeat">Lặp lại</string>
+
+    <string name="cd_reset">Đặt lại</string>
+
+    <string name="cd_show_controls">Hiện các nút điều khiển</string>
 
     <string name="cd_shuffle_play">Phát ngẫu nhiên</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Cấp quyền</string>
 
     <string name="import_file">Nhập tệp</string>
+
+    <string name="no_internet_dialog_message">Nội dung này yêu cầu có kết nối Internet. Vui lòng kiểm tra cài đặt mạng và thử lại.</string>
+
+    <string name="no_internet_dialog_title">Không có kết nối Internet</string>
+
+    <string name="offline_screen_message">Vui lòng kiểm tra kết nối mạng và thử lại để truy cập nội dung này.</string>
+
+    <string name="offline_screen_title">Bạn đang ngoại tuyến</string>
 
     <string name="ok">OK</string>
 

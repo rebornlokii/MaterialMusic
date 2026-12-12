@@ -78,6 +78,22 @@
 
     <string name="no_valid_songs">Aucune chanson valide trouvée à lire</string>
 
+    <string name="reorder_tabs_hidden_title">Onglets masqués</string>
+
+    <string name="reorder_tabs_hide_action">Masquer l\'onglet</string>
+
+    <string name="reorder_tabs_reordering">Réorganisation des onglets…</string>
+
+    <string name="reorder_tabs_reset_dialog_body">Réinitialiser l\'ordre des onglets par défaut ?</string>
+
+    <string name="reorder_tabs_reset_dialog_title">Réinitialiser l\'ordre</string>
+
+    <string name="reorder_tabs_sheet_title">Réorganiser les onglets de la bibliothèque</string>
+
+    <string name="reorder_tabs_show_action">Afficher l\'onglet</string>
+
+    <string name="reorder_tabs_visible_title">Onglets visibles</string>
+
     <string name="unknown_album">Album inconnu</string>
 
     <string name="unknown_artist">Artiste inconnu</string>

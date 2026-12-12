@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Ara</string>
 
+    <string name="cd_search_lyrics_lrclib">lrclib.net\'te sözleri ara</string>
+
     <string name="clear_all">Tümünü temizle</string>
 
     <string name="no_genres_available">Mevcut tür yok.</string>

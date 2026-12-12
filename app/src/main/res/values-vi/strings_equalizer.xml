@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Lưu mới</string>
+
+    <string name="equalizer_preset_name_label">Tên cài đặt sẵn</string>
+
+    <string name="equalizer_rename_preset_title">Đổi tên cài đặt sẵn</string>
+
+    <string name="equalizer_save_custom_preset_body">Nhập tên cho cài đặt sẵn bộ cân bằng tùy chỉnh của bạn.</string>
+
+    <string name="equalizer_save_custom_preset_title">Lưu cài đặt sẵn tùy chỉnh</string>
+
+    <string name="error_name_empty">Tên không được để trống</string>
+</resources>

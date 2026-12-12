@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Tìm kiếm</string>
 
+    <string name="cd_search_lyrics_lrclib">Tìm lời bài hát trên lrclib.net</string>
+
     <string name="clear_all">Xóa tất cả</string>
 
     <string name="no_genres_available">Không có thể loại nào</string>

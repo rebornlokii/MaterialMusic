@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">新建歌单</string>
+
+    <string name="create_playlist_name_label">歌单名称</string>
+
+    <string name="create_playlist_name_placeholder">我的歌单</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="other">你确定要删除这 %d 个歌单吗？</item>
     </plurals>
@@ -28,6 +34,10 @@
         <item quantity="other">接下来播放 %d 首歌曲</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">歌单已创建并添加歌曲</string>
+
+    <string name="playlist_dismissed_message">歌单已撤销</string>
+
     <string name="playlist_export_failed">导出失败：%1$s</string>
 
     <string name="playlist_none_to_export">没有可导出的播放列表</string>
@@ -36,11 +46,21 @@
 
     <string name="playlist_not_found">未找到播放列表。</string>
 
+    <string name="playlist_picker_add_songs_title">把 %1$d 首歌曲添加至…</string>
+
+    <string name="playlist_picker_select_playlists">选择歌单</string>
+
     <string name="playlist_restored_toast">播放列表已恢复</string>
+
+    <string name="playlist_saved_toast">已保存</string>
 
     <string name="playlist_share_chooser_title">分享播放列表</string>
 
     <string name="playlist_share_failed">分享失败：%1$s</string>
+
+    <string name="playlist_songs_added_toast">歌曲已添加到歌单</string>
+
+    <string name="search_playlists_hint">搜索歌单…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="other">正在分享 %d 个歌单</item>

@@ -12,6 +12,8 @@
 
     <string name="cd_search_icon">Hľadať</string>
 
+    <string name="cd_search_lyrics_lrclib">Hľadať text skladby na lrclib.net</string>
+
     <string name="clear_all">Vymazať všetko</string>
 
     <string name="no_genres_available">Nie sú k dispozícii žiadne žánre.</string>

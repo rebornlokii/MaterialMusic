@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Eliminar todo</string>
+
+    <string name="action_play_all">Reproducir todo</string>
+
+    <string name="cd_add_all_to_queue">Añadir todo a la cola</string>
+
+    <string name="cd_add_selected_albums_to_queue">Añadir los álbumes seleccionados a la cola</string>
+
+    <string name="cd_delete_all_songs">Eliminar todo</string>
+
+    <string name="cd_export_all">Exportar todo</string>
+
+    <string name="cd_like_all">Me gusta a todas</string>
+
+    <string name="cd_merge_all">Combinar todo</string>
+
+    <string name="cd_play_all">Reproducir todo</string>
+
+    <string name="cd_play_selected_albums">Reproducir los álbumes seleccionados</string>
+
+    <string name="cd_play_selected_albums_next">Reproducir a continuación los álbumes seleccionados</string>
+
+    <string name="cd_share_all">Compartir todo</string>
+
+    <string name="cd_share_all_as_zip">Compartir todo como ZIP</string>
+
+    <string name="cd_unlike_all">Quitar me gusta a todas</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d GÉNEROS</string>
+
+    <string name="multi_selection_genres_queue_hint">Realizar operaciones por lotes en todas las canciones de estos géneros.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d LISTAS</string>
+
+    <string name="multi_selection_selected">seleccionadas</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d CANCIONES</string>
+</resources>

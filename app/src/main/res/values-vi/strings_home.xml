@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Chưa có nội dung ở đây</string>
 
+    <string name="home_option_dj_mashup">Bản phối DJ</string>
+
     <string name="home_recently_added_play_cd">Phát các bài hát mới thêm gần đây</string>
 
     <string name="home_recently_added_title">Mới thêm gần đây</string>

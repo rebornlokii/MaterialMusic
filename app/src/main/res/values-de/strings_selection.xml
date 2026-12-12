@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Alle löschen</string>
+
+    <string name="action_play_all">Alle abspielen</string>
+
+    <string name="cd_add_all_to_queue">Alle zur Queue</string>
+
+    <string name="cd_add_selected_albums_to_queue">Ausgewählte Alben zur Queue hinzufügen</string>
+
+    <string name="cd_delete_all_songs">Alle löschen</string>
+
+    <string name="cd_export_all">Alle exportieren</string>
+
+    <string name="cd_like_all">Alle liken</string>
+
+    <string name="cd_merge_all">Alle zusammenführen</string>
+
+    <string name="cd_play_all">Alle abspielen</string>
+
+    <string name="cd_play_selected_albums">Ausgewählte Alben abspielen</string>
+
+    <string name="cd_play_selected_albums_next">Ausgewählte Alben als nächstes abspielen</string>
+
+    <string name="cd_share_all">Alle teilen</string>
+
+    <string name="cd_share_all_as_zip">Alle als ZIP teilen</string>
+
+    <string name="cd_unlike_all">Alle unliken</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d GENRES</string>
+
+    <string name="multi_selection_genres_queue_hint">Führe Stapelaktionen für alle Songs in diesen Genres aus.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d PLAYLISTS</string>
+
+    <string name="multi_selection_selected">ausgewählt</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d SONGS</string>
+</resources>

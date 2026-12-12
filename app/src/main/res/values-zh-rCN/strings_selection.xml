@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">全部删除</string>
+
+    <string name="action_play_all">全部播放</string>
+
+    <string name="cd_add_all_to_queue">全部加入队列</string>
+
+    <string name="cd_add_selected_albums_to_queue">将选中专辑加入队列</string>
+
+    <string name="cd_delete_all_songs">全部删除</string>
+
+    <string name="cd_export_all">全部导出</string>
+
+    <string name="cd_like_all">全部收藏</string>
+
+    <string name="cd_merge_all">全部合并</string>
+
+    <string name="cd_play_all">全部播放</string>
+
+    <string name="cd_play_selected_albums">播放选中专辑</string>
+
+    <string name="cd_play_selected_albums_next">下一首播放选中专辑</string>
+
+    <string name="cd_share_all">全部分享</string>
+
+    <string name="cd_share_all_as_zip">打包为ZIP分享全部</string>
+
+    <string name="cd_unlike_all">全部取消收藏</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d 个流派</string>
+
+    <string name="multi_selection_genres_queue_hint">对这些流派中的所有歌曲进行批量操作。</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d 个歌单</string>
+
+    <string name="multi_selection_selected">已选中</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d 首歌曲</string>
+</resources>

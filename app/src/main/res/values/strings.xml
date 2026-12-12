@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">On</string>
 
+    <string name="action_add_to_queue">Add to queue</string>
+
     <string name="action_copy">Copy</string>
+
+    <string name="action_create">Create</string>
+
+    <string name="action_done">Done</string>
+
+    <string name="action_export">Export</string>
+
+    <string name="action_merge">Merge</string>
+
+    <string name="action_queue_next">Next</string>
+
+    <string name="action_rename">Rename</string>
 
     <string name="action_reset">Reset</string>
 
+    <string name="action_save">Save</string>
+
     <string name="action_share">Share</string>
+
+    <string name="action_undo">Undo</string>
 
     <string name="all_files_access_description">To edit song metadata (.mp3 files), Meloa Music needs special access to all files. This allows us to modify track tags directly. Please grant this permission on the next screen to enable metadata editing.</string>
 
@@ -22,13 +40,41 @@
 
     <string name="cancel">Cancel</string>
 
+    <string name="cd_add_to_playlist">Add to playlist</string>
+
+    <string name="cd_add_to_queue">Add to queue</string>
+
     <string name="cd_album_art_for_title">Album art for %1$s</string>
 
     <string name="cd_close">Close</string>
 
+    <string name="cd_cover_art">Cover art</string>
+
+    <string name="cd_cover_art_preview">Preview of the new cover art</string>
+
+    <string name="cd_current_song_cover_art">Current song cover art</string>
+
+    <string name="cd_drag_handle">Drag handle</string>
+
+    <string name="cd_favorite">Favorite</string>
+
     <string name="cd_options">Options</string>
 
+    <string name="cd_pause">Pause</string>
+
+    <string name="cd_play">Play</string>
+
+    <string name="cd_play_next_in_queue">Play next in queue</string>
+
+    <string name="cd_play_song_action">Play song</string>
+
     <string name="cd_remove">Remove</string>
+
+    <string name="cd_repeat">Repeat</string>
+
+    <string name="cd_reset">Reset</string>
+
+    <string name="cd_show_controls">Show controls</string>
 
     <string name="cd_shuffle_play">Shuffle Play</string>
 
@@ -55,6 +101,14 @@
     <string name="grant_permission_button">Grant Permission</string>
 
     <string name="import_file">Import</string>
+
+    <string name="no_internet_dialog_message">This content requires an internet connection. Please check your network settings and try again.</string>
+
+    <string name="no_internet_dialog_title">No internet connection</string>
+
+    <string name="offline_screen_message">Please check your internet connection and try again to access this content.</string>
+
+    <string name="offline_screen_title">You\'re offline</string>
 
     <string name="ok">OK</string>
 

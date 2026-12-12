@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Salva nuovo</string>
+
+    <string name="equalizer_preset_name_label">Nome preset</string>
+
+    <string name="equalizer_rename_preset_title">Rinomina preset</string>
+
+    <string name="equalizer_save_custom_preset_body">Inserisci un nome per il tuo preset equalizzatore personalizzato.</string>
+
+    <string name="equalizer_save_custom_preset_title">Salva preset personalizzato</string>
+
+    <string name="error_name_empty">Il nome non può essere vuoto</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Yeni olarak kaydet</string>
+
+    <string name="equalizer_preset_name_label">Ön ayar adı</string>
+
+    <string name="equalizer_rename_preset_title">Ön ayarı yeniden adlandır</string>
+
+    <string name="equalizer_save_custom_preset_body">Özel ekolayzer ön ayarınız için bir ad girin.</string>
+
+    <string name="equalizer_save_custom_preset_title">Özel ön ayarı kaydet</string>
+
+    <string name="error_name_empty">Ad boş bırakılamaz</string>
+</resources>

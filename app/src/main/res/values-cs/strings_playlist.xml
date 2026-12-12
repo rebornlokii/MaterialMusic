@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Nový playlist</string>
+
+    <string name="create_playlist_name_label">Název playlistu</string>
+
+    <string name="create_playlist_name_placeholder">Můj playlist</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Opravdu chcete smazat %d playlist?</item>
         <item quantity="few">Opravdu chcete smazat %d playlisty?</item>
@@ -49,6 +55,10 @@
         <item quantity="other">Jako další se přehraje %d skladeb</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Playlist byl vytvořen a skladby byly přidány</string>
+
+    <string name="playlist_dismissed_message">Playlist byl skryt</string>
+
     <string name="playlist_export_failed">Export se nezdařil: %1$s</string>
 
     <string name="playlist_none_to_export">Žádné playlisty k exportu</string>
@@ -57,11 +67,21 @@
 
     <string name="playlist_not_found">Playlist se nenašel.</string>
 
+    <string name="playlist_picker_add_songs_title">Přidat skladby (%1$d) do…</string>
+
+    <string name="playlist_picker_select_playlists">Vybrat playlisty</string>
+
     <string name="playlist_restored_toast">Playlist byl obnoven</string>
+
+    <string name="playlist_saved_toast">Uloženo</string>
 
     <string name="playlist_share_chooser_title">Sdílet playlisty</string>
 
     <string name="playlist_share_failed">Sdílení se nezdařilo: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Skladby byly přidány do playlistů</string>
+
+    <string name="search_playlists_hint">Hledat playlisty…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Sdílení %d playlistu</item>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Uložiť ako novú</string>
+
+    <string name="equalizer_preset_name_label">Názov predvoľby</string>
+
+    <string name="equalizer_rename_preset_title">Premenovať predvoľbu</string>
+
+    <string name="equalizer_save_custom_preset_body">Zadajte názov vlastnej predvoľby ekvalizéra.</string>
+
+    <string name="equalizer_save_custom_preset_title">Uložiť vlastnú predvoľbu</string>
+
+    <string name="error_name_empty">Názov nesmie byť prázdny</string>
+</resources>

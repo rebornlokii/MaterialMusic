@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Sözleri ortala</string>
+
+    <string name="cd_lyrics_align_left">Sözleri sola hizala</string>
+
+    <string name="cd_lyrics_align_right">Sözleri sağa hizala</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Şarkı sözleri sunucudan alınamadı</string>
 
     <string name="failed_to_search_for_lyrics">Şarkı sözleri aranamadı</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Gömülü şarkı sözleri zaten bulundu. Çevrimiçi arama atlandı.</string>
 
     <string name="lyrics_fetch_timeout">Bağlantı zaman aşımına uğradı. Lütfen internet bağlantınızı kontrol edin.</string>
+
+    <string name="lyrics_more_adjust_sync">Senkronizasyonu ayarla</string>
+
+    <string name="lyrics_more_alignment">Hizalama</string>
+
+    <string name="lyrics_more_appearance">Görünüm</string>
+
+    <string name="lyrics_more_controls">Kontroller</string>
+
+    <string name="lyrics_more_dialog_reset_message">Bu şarkının sözlerini sıfırlamak istediğinizden emin misiniz?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Şarkı sözleri sıfırlansın mı?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Tam ekranı devre dışı bırak (bir kez)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Senkronizasyon kontrollerini gizle</string>
+
+    <string name="lyrics_more_keep_screen_on">Ekranı açık tut</string>
+
+    <string name="lyrics_more_show_romanization">Romanizasyonu göster</string>
+
+    <string name="lyrics_more_show_translations">Çevirileri göster</string>
 
     <string name="lyrics_network_error">Ağ hatası. Lütfen internet bağlantınızı kontrol edin.</string>
 

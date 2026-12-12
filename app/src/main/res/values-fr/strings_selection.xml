@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Tout supprimer</string>
+
+    <string name="action_play_all">Tout lire</string>
+
+    <string name="cd_add_all_to_queue">Tout ajouter à la file</string>
+
+    <string name="cd_add_selected_albums_to_queue">Ajouter les albums sélectionnés à la file d\'attente</string>
+
+    <string name="cd_delete_all_songs">Tout supprimer</string>
+
+    <string name="cd_export_all">Tout exporter</string>
+
+    <string name="cd_like_all">Tout aimer</string>
+
+    <string name="cd_merge_all">Tout fusionner</string>
+
+    <string name="cd_play_all">Tout lire</string>
+
+    <string name="cd_play_selected_albums">Lire les albums sélectionnés</string>
+
+    <string name="cd_play_selected_albums_next">Lire ensuite les albums sélectionnés</string>
+
+    <string name="cd_share_all">Tout partager</string>
+
+    <string name="cd_share_all_as_zip">Tout partager sous forme de fichier ZIP</string>
+
+    <string name="cd_unlike_all">Tout ne plus aimer</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d GENRES</string>
+
+    <string name="multi_selection_genres_queue_hint">Effectuer des opérations par lots sur toutes les chansons de ces genres.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d PLAYLISTS</string>
+
+    <string name="multi_selection_selected">sélectionnées</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d CHANSONS</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Elimina tutti</string>
+
+    <string name="action_play_all">Riproduci tutti</string>
+
+    <string name="cd_add_all_to_queue">Aggiungi tutti alla coda</string>
+
+    <string name="cd_add_selected_albums_to_queue">Aggiungi alla coda gli album selezionati</string>
+
+    <string name="cd_delete_all_songs">Elimina tutti</string>
+
+    <string name="cd_export_all">Esporta tutti</string>
+
+    <string name="cd_like_all">Metti mi piace a tutti</string>
+
+    <string name="cd_merge_all">Unisci tutti</string>
+
+    <string name="cd_play_all">Riproduci tutti</string>
+
+    <string name="cd_play_selected_albums">Riproduci gli album selezionati</string>
+
+    <string name="cd_play_selected_albums_next">Riproduci dopo gli album selezionati</string>
+
+    <string name="cd_share_all">Condividi tutti</string>
+
+    <string name="cd_share_all_as_zip">Condividi tutti come ZIP</string>
+
+    <string name="cd_unlike_all">Togli mi piace a tutti</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d GENERI</string>
+
+    <string name="multi_selection_genres_queue_hint">Esegui operazioni batch su tutti i brani all\'interno di questi generi.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d PLAYLIST</string>
+
+    <string name="multi_selection_selected">selezionati</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d BRANI</string>
+</resources>

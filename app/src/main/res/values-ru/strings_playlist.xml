@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Новый плейлист</string>
+
+    <string name="create_playlist_name_label">Название плейлиста</string>
+
+    <string name="create_playlist_name_placeholder">Мой плейлист</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">Вы уверены, что хотите удалить %d плейлист?</item>
         <item quantity="few">Вы уверены, что хотите удалить %d плейлиста?</item>
@@ -49,6 +55,10 @@
         <item quantity="other">%d треков будут воспроизведены следующими</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Плейлист создан, треки добавлены</string>
+
+    <string name="playlist_dismissed_message">Плейлист скрыт</string>
+
     <string name="playlist_export_failed">Ошибка экспорта: %1$s</string>
 
     <string name="playlist_none_to_export">Нет плейлистов для экспорта</string>
@@ -57,11 +67,21 @@
 
     <string name="playlist_not_found">Плейлист не найден.</string>
 
+    <string name="playlist_picker_add_songs_title">Добавить %1$d треков в…</string>
+
+    <string name="playlist_picker_select_playlists">Выберите плейлисты</string>
+
     <string name="playlist_restored_toast">Плейлист восстановлен</string>
+
+    <string name="playlist_saved_toast">Сохранено</string>
 
     <string name="playlist_share_chooser_title">Поделиться плейлистами</string>
 
     <string name="playlist_share_failed">Ошибка отправки: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Треки добавлены в плейлисты</string>
+
+    <string name="search_playlists_hint">Поиск плейлистов…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">Отправка %d плейлиста</item>

@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="create_playlist_dialog_title">Neue Playlist</string>
+
+    <string name="create_playlist_name_label">Playlist-Name</string>
+
+    <string name="create_playlist_name_placeholder">Meine Playlist</string>
+
     <plurals name="delete_playlists_confirmation_body">
         <item quantity="one">%d Playlist wirklich löschen?</item>
         <item quantity="other">%d Playlists wirklich löschen?</item>
@@ -35,6 +41,10 @@
         <item quantity="other">%d Songs werden als nächstes gespielt</item>
     </plurals>
 
+    <string name="playlist_created_songs_added_toast">Playlist erstellt und Songs hinzugefügt</string>
+
+    <string name="playlist_dismissed_message">Playlist geschlossen</string>
+
     <string name="playlist_export_failed">Export fehlgeschlagen: %1$s</string>
 
     <string name="playlist_none_to_export">Keine Playlists zum Exportieren</string>
@@ -43,11 +53,21 @@
 
     <string name="playlist_not_found">Playlist nicht gefunden.</string>
 
+    <string name="playlist_picker_add_songs_title">%1$d Songs hinzufügen zu…</string>
+
+    <string name="playlist_picker_select_playlists">Playlists auswählen</string>
+
     <string name="playlist_restored_toast">Playlist wiederhergestellt</string>
+
+    <string name="playlist_saved_toast">Gespeichert</string>
 
     <string name="playlist_share_chooser_title">Playlists teilen</string>
 
     <string name="playlist_share_failed">Teilen fehlgeschlagen: %1$s</string>
+
+    <string name="playlist_songs_added_toast">Songs zu Playlists hinzugefügt</string>
+
+    <string name="search_playlists_hint">Playlists suchen…</string>
 
     <plurals name="sharing_playlists_message">
         <item quantity="one">%d Playlist wird geteilt</item>

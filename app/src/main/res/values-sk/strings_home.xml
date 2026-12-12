@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Zatiaľ tu nie je čo zobraziť</string>
 
+    <string name="home_option_dj_mashup">Zmes od DJ-a</string>
+
     <string name="home_recently_added_play_cd">Prehrať nedávno pridané skladby</string>
 
     <string name="home_recently_added_title">Nedávno pridané</string>

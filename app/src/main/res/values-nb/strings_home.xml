@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Ingen data å vise ennå</string>
 
+    <string name="home_option_dj_mashup">DJ Mashup</string>
+
     <string name="home_recently_added_play_cd">Spill av nylig tillagte sanger</string>
 
     <string name="home_recently_added_title">Nylig lagt til</string>

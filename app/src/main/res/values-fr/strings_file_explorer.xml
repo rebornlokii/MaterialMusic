@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Délimiteurs réinitialisés aux valeurs par défaut</string>
 
+    <string name="folder_state_excluded">Exclu</string>
+
+    <string name="folder_state_included">Inclus</string>
+
     <string name="path_delimiters_toolbar_title">Délimiteurs</string>
 
     <string name="word_delimiter_add_title">Ajouter un nouveau délimiteur de mot</string>

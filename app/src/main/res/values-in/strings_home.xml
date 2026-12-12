@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Belum ada data untuk ditampilkan</string>
 
+    <string name="home_option_dj_mashup">DJ Mashup</string>
+
     <string name="home_recently_added_play_cd">Putar lagu yang baru ditambahkan</string>
 
     <string name="home_recently_added_title">Baru ditambahkan</string>

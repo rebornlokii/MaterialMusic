@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">开启</string>
 
+    <string name="action_add_to_queue">添加到队列</string>
+
     <string name="action_copy">复制</string>
+
+    <string name="action_create">创建</string>
+
+    <string name="action_done">完成</string>
+
+    <string name="action_export">导出</string>
+
+    <string name="action_merge">合并</string>
+
+    <string name="action_queue_next">下一首</string>
+
+    <string name="action_rename">重命名</string>
 
     <string name="action_reset">重置</string>
 
+    <string name="action_save">保存</string>
+
     <string name="action_share">分享</string>
+
+    <string name="action_undo">撤销</string>
 
     <string name="all_files_access_description">为了编辑歌曲元数据（mp3文件），Meloa需要全部文件访问权限，以此直接修改歌曲标签。请在下一界面授予权限，启用元数据编辑功能。</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">取消</string>
 
+    <string name="cd_add_to_playlist">添加到歌单</string>
+
+    <string name="cd_add_to_queue">添加到播放队列</string>
+
     <string name="cd_album_art_for_title">%1$s 的专辑封面</string>
 
     <string name="cd_close">关闭</string>
 
+    <string name="cd_cover_art">封面</string>
+
+    <string name="cd_cover_art_preview">新封面预览</string>
+
+    <string name="cd_current_song_cover_art">当前歌曲封面</string>
+
+    <string name="cd_drag_handle">拖拽把手</string>
+
+    <string name="cd_favorite">收藏</string>
+
     <string name="cd_options">选项</string>
 
+    <string name="cd_pause">暂停</string>
+
+    <string name="cd_play">播放</string>
+
+    <string name="cd_play_next_in_queue">下一首播放</string>
+
+    <string name="cd_play_song_action">播放歌曲</string>
+
     <string name="cd_remove">移除</string>
+
+    <string name="cd_repeat">循环</string>
+
+    <string name="cd_reset">重置</string>
+
+    <string name="cd_show_controls">显示控制按钮</string>
 
     <string name="cd_shuffle_play">随机播放</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">授予权限</string>
 
     <string name="import_file">导入</string>
+
+    <string name="no_internet_dialog_message">该内容需要网络，请检查网络设置后重试。</string>
+
+    <string name="no_internet_dialog_title">无网络连接</string>
+
+    <string name="offline_screen_message">请检查网络，重新连接后访问该内容。</string>
+
+    <string name="offline_screen_title">当前处于离线状态</string>
 
     <string name="ok">确定</string>
 

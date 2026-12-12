@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Pemisah direset ke default</string>
 
+    <string name="folder_state_excluded">Dikecualikan</string>
+
+    <string name="folder_state_included">Disertakan</string>
+
     <string name="path_delimiters_toolbar_title">Pemisah</string>
 
     <string name="word_delimiter_add_title">Tambah Pemisah Kata Baru</string>

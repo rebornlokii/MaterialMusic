@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">分隔符已恢复默认</string>
 
+    <string name="folder_state_excluded">已排除</string>
+
+    <string name="folder_state_included">已包含</string>
+
     <string name="path_delimiters_toolbar_title">分隔符</string>
 
     <string name="word_delimiter_add_title">新增词语分隔符</string>

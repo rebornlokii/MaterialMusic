@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">Aktif</string>
 
+    <string name="action_add_to_queue">Tambah ke antrean</string>
+
     <string name="action_copy">Salin</string>
+
+    <string name="action_create">Buat</string>
+
+    <string name="action_done">Selesai</string>
+
+    <string name="action_export">Ekspor</string>
+
+    <string name="action_merge">Gabungkan</string>
+
+    <string name="action_queue_next">Putar berikutnya</string>
+
+    <string name="action_rename">Ubah Nama</string>
 
     <string name="action_reset">Reset</string>
 
+    <string name="action_save">Simpan</string>
+
     <string name="action_share">Bagikan</string>
+
+    <string name="action_undo">Urungkan</string>
 
     <string name="all_files_access_description">Untuk mengedit metadata lagu (file .mp3), Meloa memerlukan akses khusus ke semua file. Ini memungkinkan kami mengubah tag trek secara langsung. Harap berikan izin ini di layar berikutnya untuk mengaktifkan pengeditan metadata.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Batal</string>
 
+    <string name="cd_add_to_playlist">Tambah ke playlist</string>
+
+    <string name="cd_add_to_queue">Tambah ke antrean</string>
+
     <string name="cd_album_art_for_title">Sampul album untuk %1$s</string>
 
     <string name="cd_close">Tutup</string>
 
+    <string name="cd_cover_art">Sampul album</string>
+
+    <string name="cd_cover_art_preview">Preview sampul album baru</string>
+
+    <string name="cd_current_song_cover_art">Sampul album lagu saat ini</string>
+
+    <string name="cd_drag_handle">Drag handle</string>
+
+    <string name="cd_favorite">Favorit</string>
+
     <string name="cd_options">Opsi</string>
 
+    <string name="cd_pause">Jeda</string>
+
+    <string name="cd_play">Putar</string>
+
+    <string name="cd_play_next_in_queue">Putar berikutnya dalam antrean</string>
+
+    <string name="cd_play_song_action">Putar lagu</string>
+
     <string name="cd_remove">Hapus</string>
+
+    <string name="cd_repeat">Ulangi</string>
+
+    <string name="cd_reset">Reset</string>
+
+    <string name="cd_show_controls">Tampilkan kontrol</string>
 
     <string name="cd_shuffle_play">Putar Acak</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Berikan Izin</string>
 
     <string name="import_file">Impor</string>
+
+    <string name="no_internet_dialog_message">Konten ini memerlukan koneksi internet. Silakan periksa pengaturan jaringan Anda dan coba lagi.</string>
+
+    <string name="no_internet_dialog_title">Tidak ada koneksi internet</string>
+
+    <string name="offline_screen_message">Silakan periksa koneksi internet Anda dan coba lagi untuk mengakses konten ini.</string>
+
+    <string name="offline_screen_title">Anda sedang offline</string>
 
     <string name="ok">OK</string>
 

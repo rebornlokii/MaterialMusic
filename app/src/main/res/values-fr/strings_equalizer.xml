@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="equalizer_action_save_new">Enregistrer nouveau</string>
+
+    <string name="equalizer_preset_name_label">Nom du préréglage</string>
+
+    <string name="equalizer_rename_preset_title">Renommer le préréglage</string>
+
+    <string name="equalizer_save_custom_preset_body">Entrez un nom pour votre préréglage d\'égaliseur personnalisé.</string>
+
+    <string name="equalizer_save_custom_preset_title">Enregistrer le préréglage personnalisé</string>
+
+    <string name="error_name_empty">Le nom ne peut pas être vide</string>
+</resources>

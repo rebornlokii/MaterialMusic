@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Xóa tất cả</string>
+
+    <string name="action_play_all">Phát tất cả</string>
+
+    <string name="cd_add_all_to_queue">Thêm tất cả vào hàng đợi</string>
+
+    <string name="cd_add_selected_albums_to_queue">Thêm các album đã chọn vào hàng đợi</string>
+
+    <string name="cd_delete_all_songs">Xóa tất cả</string>
+
+    <string name="cd_export_all">Xuất tất cả</string>
+
+    <string name="cd_like_all">Thích tất cả</string>
+
+    <string name="cd_merge_all">Hợp nhất tất cả</string>
+
+    <string name="cd_play_all">Phát tất cả</string>
+
+    <string name="cd_play_selected_albums">Phát các album đã chọn</string>
+
+    <string name="cd_play_selected_albums_next">Phát tiếp theo các album đã chọn</string>
+
+    <string name="cd_share_all">Chia sẻ tất cả</string>
+
+    <string name="cd_share_all_as_zip">Chia sẻ tất cả dưới dạng ZIP</string>
+
+    <string name="cd_unlike_all">Bỏ thích tất cả</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d THỂ LOẠI</string>
+
+    <string name="multi_selection_genres_queue_hint">Thực hiện tác vụ hàng loạt trên tất cả các bài hát trong các thể loại này.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d DANH SÁCH PHÁT</string>
+
+    <string name="multi_selection_selected">đã chọn</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d BÀI HÁT</string>
+</resources>

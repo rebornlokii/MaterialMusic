@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Zarovnat text na střed</string>
+
+    <string name="cd_lyrics_align_left">Zarovnat text doleva</string>
+
+    <string name="cd_lyrics_align_right">Zarovnat text doprava</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Text skladby se nepodařilo stáhnout</string>
 
     <string name="failed_to_search_for_lyrics">Text skladby se nepodařilo vyhledat</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Skladba už obsahuje vložený text. Vyhledávání na internetu bylo přeskočeno.</string>
 
     <string name="lyrics_fetch_timeout">Vypršel časový limit připojení. Zkontrolujte připojení k internetu.</string>
+
+    <string name="lyrics_more_adjust_sync">Upravit časování</string>
+
+    <string name="lyrics_more_alignment">Zarovnání</string>
+
+    <string name="lyrics_more_appearance">Vzhled</string>
+
+    <string name="lyrics_more_controls">Ovládání</string>
+
+    <string name="lyrics_more_dialog_reset_message">Opravdu chcete obnovit původní text této skladby?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Obnovit původní text skladby?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Dočasně opustit celoobrazovkový režim</string>
+
+    <string name="lyrics_more_hide_sync_controls">Skrýt nastavení časování</string>
+
+    <string name="lyrics_more_keep_screen_on">Nechat obrazovku zapnutou</string>
+
+    <string name="lyrics_more_show_romanization">Zobrazit přepis do latinky</string>
+
+    <string name="lyrics_more_show_translations">Zobrazit překlady</string>
 
     <string name="lyrics_network_error">Chyba sítě. Zkontrolujte připojení k internetu.</string>
 

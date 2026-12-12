@@ -30,6 +30,10 @@
 
     <string name="delimiter_toast_reset">Predvolené oddeľovače boli obnovené</string>
 
+    <string name="folder_state_excluded">Vylúčené</string>
+
+    <string name="folder_state_included">Zahrnuté</string>
+
     <string name="path_delimiters_toolbar_title">Oddeľovače</string>
 
     <string name="word_delimiter_add_title">Pridať slovný oddeľovač</string>

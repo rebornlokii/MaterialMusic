@@ -6,6 +6,8 @@
 
     <string name="home_empty_placeholder_title">Henüz gösterilecek veri yok</string>
 
+    <string name="home_option_dj_mashup">DJ Karışımı</string>
+
     <string name="home_recently_added_play_cd">Son eklenen şarkıları çal</string>
 
     <string name="home_recently_added_title">Son eklenenler</string>

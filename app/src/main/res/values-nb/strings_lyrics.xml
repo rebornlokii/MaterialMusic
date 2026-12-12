@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Midtstill tekst</string>
+
+    <string name="cd_lyrics_align_left">Venstrejuster tekst</string>
+
+    <string name="cd_lyrics_align_right">Høyrejuster tekst</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Kunne ikke hente sangtekster fra serveren</string>
 
     <string name="failed_to_search_for_lyrics">Kunne ikke søke etter sangtekster</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Innebygde sangtekster allerede funnet. Hoppet over netthenting.</string>
 
     <string name="lyrics_fetch_timeout">Tilkoblingen ble tidsavbrutt. Vennligst sjekk internettforbindelsen din.</string>
+
+    <string name="lyrics_more_adjust_sync">Juster synkronisering</string>
+
+    <string name="lyrics_more_alignment">Justering</string>
+
+    <string name="lyrics_more_appearance">Utseende</string>
+
+    <string name="lyrics_more_controls">Kontroller</string>
+
+    <string name="lyrics_more_dialog_reset_message">Er du sikker på at du vil nullstille sangteksten for denne sangen?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Nullstill sangtekst?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Deaktiver immersiv modus (én gang)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Skjul synkroniseringskontroller</string>
+
+    <string name="lyrics_more_keep_screen_on">Hold skjermen på</string>
+
+    <string name="lyrics_more_show_romanization">Vis romanisering</string>
+
+    <string name="lyrics_more_show_translations">Vis oversettelser</string>
 
     <string name="lyrics_network_error">Nettverksfeil. Vennligst sjekk internettforbindelsen din.</string>
 

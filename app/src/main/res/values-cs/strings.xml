@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">Zapnuto</string>
 
+    <string name="action_add_to_queue">Přidat do fronty</string>
+
     <string name="action_copy">Kopírovat</string>
+
+    <string name="action_create">Vytvořit</string>
+
+    <string name="action_done">Hotovo</string>
+
+    <string name="action_export">Exportovat</string>
+
+    <string name="action_merge">Sloučit</string>
+
+    <string name="action_queue_next">Další</string>
+
+    <string name="action_rename">Přejmenovat</string>
 
     <string name="action_reset">Obnovit</string>
 
+    <string name="action_save">Uložit</string>
+
     <string name="action_share">Sdílet</string>
+
+    <string name="action_undo">Zpět</string>
 
     <string name="all_files_access_description">K úpravě metadat skladeb v souborech MP3 potřebuje Meloa přístup ke všem souborům. Díky tomu může zapisovat metadata přímo do skladeb. Povolte přístup na další obrazovce.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Zrušit</string>
 
+    <string name="cd_add_to_playlist">Přidat do playlistu</string>
+
+    <string name="cd_add_to_queue">Přidat do fronty</string>
+
     <string name="cd_album_art_for_title">Obal alba: %1$s</string>
 
     <string name="cd_close">Zavřít</string>
 
+    <string name="cd_cover_art">Obal</string>
+
+    <string name="cd_cover_art_preview">Náhled nového obalu</string>
+
+    <string name="cd_current_song_cover_art">Současný obal skladby</string>
+
+    <string name="cd_drag_handle">Úchyt pro přetažení</string>
+
+    <string name="cd_favorite">Oblíbené</string>
+
     <string name="cd_options">Možnosti</string>
 
+    <string name="cd_pause">Pozastavit</string>
+
+    <string name="cd_play">Přehrát</string>
+
+    <string name="cd_play_next_in_queue">Přehrát jako další ve frontě</string>
+
+    <string name="cd_play_song_action">Přehrát skladbu</string>
+
     <string name="cd_remove">Odebrat</string>
+
+    <string name="cd_repeat">Opakování</string>
+
+    <string name="cd_reset">Obnovit</string>
+
+    <string name="cd_show_controls">Zobrazit ovládání</string>
 
     <string name="cd_shuffle_play">Přehrát náhodně</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Udělit oprávnění</string>
 
     <string name="import_file">Importovat</string>
+
+    <string name="no_internet_dialog_message">Tento obsah vyžaduje připojení k internetu. Zkontrolujte nastavení sítě a zkuste to znovu.</string>
+
+    <string name="no_internet_dialog_title">Bez připojení k internetu</string>
+
+    <string name="offline_screen_message">Pro přístup k tomuto obsahu zkontrolujte připojení k internetu a zkuste to znovu.</string>
+
+    <string name="offline_screen_title">Nejste připojeni k internetu</string>
 
     <string name="search">Hledat</string>
 

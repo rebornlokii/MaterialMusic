@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Rata tengah lirik</string>
+
+    <string name="cd_lyrics_align_left">Rata kiri lirik</string>
+
+    <string name="cd_lyrics_align_right">Rata kanan lirik</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Gagal mengambil lirik dari server</string>
 
     <string name="failed_to_search_for_lyrics">Gagal mencari lirik</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Lirik yang tertanam sudah ditemukan. Pengambilan online dilewati.</string>
 
     <string name="lyrics_fetch_timeout">Koneksi habis waktu. Silakan periksa koneksi internet Anda.</string>
+
+    <string name="lyrics_more_adjust_sync">Sesuaikan sinkronisasi</string>
+
+    <string name="lyrics_more_alignment">Perataan</string>
+
+    <string name="lyrics_more_appearance">Tampilan</string>
+
+    <string name="lyrics_more_controls">Kontrol</string>
+
+    <string name="lyrics_more_dialog_reset_message">Apakah Anda yakin ingin mengatur ulang lirik untuk lagu ini?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Reset lirik?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Nonaktifkan imersif (sekali)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Sembunyikan kontrol sinkronisasi</string>
+
+    <string name="lyrics_more_keep_screen_on">Layar tetap menyala</string>
+
+    <string name="lyrics_more_show_romanization">Tampilkan romanisasi</string>
+
+    <string name="lyrics_more_show_translations">Tampilkan terjemahan</string>
 
     <string name="lyrics_network_error">Kesalahan jaringan. Silakan periksa koneksi internet Anda.</string>
 

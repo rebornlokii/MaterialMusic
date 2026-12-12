@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_delete_all">Slett alle</string>
+
+    <string name="action_play_all">Spill alle</string>
+
+    <string name="cd_add_all_to_queue">Legg alle i kø</string>
+
+    <string name="cd_add_selected_albums_to_queue">Legg valgte album i kø</string>
+
+    <string name="cd_delete_all_songs">Slett alle</string>
+
+    <string name="cd_export_all">Eksporter alle</string>
+
+    <string name="cd_like_all">Lik alle</string>
+
+    <string name="cd_merge_all">Slå sammen alle</string>
+
+    <string name="cd_play_all">Spill alle</string>
+
+    <string name="cd_play_selected_albums">Spill valgte album</string>
+
+    <string name="cd_play_selected_albums_next">Spill valgte album som neste</string>
+
+    <string name="cd_share_all">Del alle</string>
+
+    <string name="cd_share_all_as_zip">Del alle som ZIP</string>
+
+    <string name="cd_unlike_all">Fjern liker-markering på alle</string>
+
+    <string name="multi_selection_genres_count_upper">%1$d SJANGERE</string>
+
+    <string name="multi_selection_genres_queue_hint">Utfør gruppehandlinger på alle sanger i disse sjangerne.</string>
+
+    <string name="multi_selection_playlists_count_upper">%1$d SPILLELISTER</string>
+
+    <string name="multi_selection_selected">valgt</string>
+
+    <string name="multi_selection_songs_count_upper">%1$d SANGER</string>
+</resources>

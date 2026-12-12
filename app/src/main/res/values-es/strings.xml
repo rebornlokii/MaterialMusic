@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">Activado</string>
 
+    <string name="action_add_to_queue">Añadir a la cola</string>
+
     <string name="action_copy">Copiar</string>
+
+    <string name="action_create">Crear</string>
+
+    <string name="action_done">Hecho</string>
+
+    <string name="action_export">Exportar</string>
+
+    <string name="action_merge">Combinar</string>
+
+    <string name="action_queue_next">Siguiente</string>
+
+    <string name="action_rename">Renombrar</string>
 
     <string name="action_reset">Restablecer</string>
 
+    <string name="action_save">Guardar</string>
+
     <string name="action_share">Compartir</string>
+
+    <string name="action_undo">Deshacer</string>
 
     <string name="all_files_access_description">Para editar los metadatos de las canciones (archivos .mp3), Meloa necesita un acceso especial a todos los archivos. Esto nos permite modificar las etiquetas de las pistas directamente. Concede este permiso en la siguiente pantalla para habilitar la edición de metadatos.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">Cancelar</string>
 
+    <string name="cd_add_to_playlist">Añadir a la lista de reproducción</string>
+
+    <string name="cd_add_to_queue">Añadir a la cola</string>
+
     <string name="cd_album_art_for_title">Carátula del álbum para %1$s</string>
 
     <string name="cd_close">Cerrar</string>
 
+    <string name="cd_cover_art">Portada</string>
+
+    <string name="cd_cover_art_preview">Vista previa de la nueva portada</string>
+
+    <string name="cd_current_song_cover_art">Portada actual de la canción</string>
+
+    <string name="cd_drag_handle">Control de arrastre</string>
+
+    <string name="cd_favorite">Favorito</string>
+
     <string name="cd_options">Opciones</string>
 
+    <string name="cd_pause">Pausa</string>
+
+    <string name="cd_play">Reproducir</string>
+
+    <string name="cd_play_next_in_queue">Reproducir a continuación en la cola</string>
+
+    <string name="cd_play_song_action">Reproducir canción</string>
+
     <string name="cd_remove">Quitar</string>
+
+    <string name="cd_repeat">Repetir</string>
+
+    <string name="cd_reset">Restablecer</string>
+
+    <string name="cd_show_controls">Mostrar controles</string>
 
     <string name="cd_shuffle_play">Reproducción aleatoria</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">Conceder permiso</string>
 
     <string name="import_file">Importar</string>
+
+    <string name="no_internet_dialog_message">Este contenido requiere conexión a internet. Comprueba la red e inténtalo de nuevo.</string>
+
+    <string name="no_internet_dialog_title">Sin conexión a internet</string>
+
+    <string name="offline_screen_message">Comprueba tu conexión a internet e inténtalo de nuevo para acceder a este contenido.</string>
+
+    <string name="offline_screen_title">Sin conexión</string>
 
     <string name="ok">Aceptar</string>
 

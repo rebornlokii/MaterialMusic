@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Lyrics zentriert</string>
+
+    <string name="cd_lyrics_align_left">Lyrics linksbündig</string>
+
+    <string name="cd_lyrics_align_right">Lyrics rechtsbündig</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Lyrics konnten nicht geladen werden</string>
 
     <string name="failed_to_search_for_lyrics">Lyrics-Suche fehlgeschlagen</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Eingebettete Lyrics gefunden – Online-Abruf übersprungen.</string>
 
     <string name="lyrics_fetch_timeout">Verbindung unterbrochen – Internetverbindung prüfen.</string>
+
+    <string name="lyrics_more_adjust_sync">Sync anpassen</string>
+
+    <string name="lyrics_more_alignment">Ausrichtung</string>
+
+    <string name="lyrics_more_appearance">Darstellung</string>
+
+    <string name="lyrics_more_controls">Steuerung</string>
+
+    <string name="lyrics_more_dialog_reset_message">Die Lyrics dieses Songs wirklich zurücksetzen?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Lyrics zurücksetzen?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Immersive einmal deaktivieren</string>
+
+    <string name="lyrics_more_hide_sync_controls">Sync-Steuerung verbergen</string>
+
+    <string name="lyrics_more_keep_screen_on">Bildschirm an lassen</string>
+
+    <string name="lyrics_more_show_romanization">Romanisierung anzeigen</string>
+
+    <string name="lyrics_more_show_translations">Übersetzungen anzeigen</string>
 
     <string name="lyrics_network_error">Netzwerkfehler – Internetverbindung prüfen.</string>
 

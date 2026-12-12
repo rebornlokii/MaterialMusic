@@ -4,11 +4,29 @@
 
     <string name="a11y_toggle_on">켜짐</string>
 
+    <string name="action_add_to_queue">대기열에 추가</string>
+
     <string name="action_copy">복사</string>
+
+    <string name="action_create">생성</string>
+
+    <string name="action_done">완료</string>
+
+    <string name="action_export">내보내기</string>
+
+    <string name="action_merge">병합</string>
+
+    <string name="action_queue_next">다음에 재생</string>
+
+    <string name="action_rename">이름 변경</string>
 
     <string name="action_reset">초기화</string>
 
+    <string name="action_save">저장</string>
+
     <string name="action_share">공유</string>
+
+    <string name="action_undo">실행 취소</string>
 
     <string name="all_files_access_description">곡 메타데이터(.mp3 파일)를 편집하려면 Meloa에 모든 파일에 대한 특별 접근 권한이 필요합니다. 이 권한이 있어야 트랙 태그를 직접 수정할 수 있습니다. 다음 화면에서 이 권한을 허용하여 메타데이터 편집을 활성화하세요.</string>
 
@@ -20,13 +38,41 @@
 
     <string name="cancel">취소</string>
 
+    <string name="cd_add_to_playlist">플레이리스트에 추가</string>
+
+    <string name="cd_add_to_queue">대기열에 추가</string>
+
     <string name="cd_album_art_for_title">%1$s의 앨범 아트</string>
 
     <string name="cd_close">닫기</string>
 
+    <string name="cd_cover_art">커버 아트</string>
+
+    <string name="cd_cover_art_preview">새 커버 아트 미리보기</string>
+
+    <string name="cd_current_song_cover_art">현재 곡 커버 아트</string>
+
+    <string name="cd_drag_handle">드래그 핸들</string>
+
+    <string name="cd_favorite">즐겨찾기</string>
+
     <string name="cd_options">옵션</string>
 
+    <string name="cd_pause">일시정지</string>
+
+    <string name="cd_play">재생</string>
+
+    <string name="cd_play_next_in_queue">대기열의 다음에 재생</string>
+
+    <string name="cd_play_song_action">곡 재생</string>
+
     <string name="cd_remove">제거</string>
+
+    <string name="cd_repeat">반복</string>
+
+    <string name="cd_reset">초기화</string>
+
+    <string name="cd_show_controls">컨트롤 표시</string>
 
     <string name="cd_shuffle_play">셔플 재생</string>
 
@@ -53,6 +99,14 @@
     <string name="grant_permission_button">권한 허용</string>
 
     <string name="import_file">가져오기</string>
+
+    <string name="no_internet_dialog_message">이 콘텐츠를 이용하려면 인터넷 연결이 필요합니다. 네트워크 설정을 확인하고 다시 시도해 주세요.</string>
+
+    <string name="no_internet_dialog_title">인터넷 연결 없음</string>
+
+    <string name="offline_screen_message">이 콘텐츠를 이용하려면 인터넷 연결을 확인하고 다시 시도해 주세요.</string>
+
+    <string name="offline_screen_title">오프라인 상태입니다</string>
 
     <string name="ok">확인</string>
 

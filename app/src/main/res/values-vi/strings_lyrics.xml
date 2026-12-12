@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="cd_lyrics_align_center">Căn giữa lời bài hát</string>
+
+    <string name="cd_lyrics_align_left">Căn lề trái lời bài hát</string>
+
+    <string name="cd_lyrics_align_right">Căn lề phải lời bài hát</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Không thể lấy lời bài hát từ máy chủ từ xa</string>
 
     <string name="failed_to_search_for_lyrics">Không thể tìm kiếm lời bài hát</string>
@@ -23,6 +29,28 @@
     <string name="lyrics_embedded_already_available">Đã tìm thấy lời bài hát nhúng. Bỏ qua tìm kiếm trực tuyến.</string>
 
     <string name="lyrics_fetch_timeout">Hết thời gian kết nối. Vui lòng kiểm tra kết nối mạng của bạn.</string>
+
+    <string name="lyrics_more_adjust_sync">Điều chỉnh đồng bộ</string>
+
+    <string name="lyrics_more_alignment">Căn chỉnh lề</string>
+
+    <string name="lyrics_more_appearance">Giao diện</string>
+
+    <string name="lyrics_more_controls">Điều khiển</string>
+
+    <string name="lyrics_more_dialog_reset_message">Bạn có chắc chắn muốn đặt lại lời bài hát cho bài này không?</string>
+
+    <string name="lyrics_more_dialog_reset_title">Đặt lại lời bài hát?</string>
+
+    <string name="lyrics_more_disable_immersive_once">Tắt toàn màn hình (một lần)</string>
+
+    <string name="lyrics_more_hide_sync_controls">Ẩn điều khiển đồng bộ</string>
+
+    <string name="lyrics_more_keep_screen_on">Giữ màn hình luôn sáng</string>
+
+    <string name="lyrics_more_show_romanization">Hiện phiên âm (Romanization)</string>
+
+    <string name="lyrics_more_show_translations">Hiện bản dịch</string>
 
     <string name="lyrics_network_error">Lỗi mạng. Vui lòng kiểm tra kết nối Internet của bạn.</string>
 
