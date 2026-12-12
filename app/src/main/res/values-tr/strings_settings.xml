@@ -1,57 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="backup_confirm_export_pxpl">.pxpl Olarak Dışa Aktar</string>
-
-    <string name="backup_dialog_creating">Yedek Oluşturuluyor</string>
-
-    <string name="backup_dialog_restoring">Yedek Geri Yükleniyor</string>
-
-    <string name="backup_dialog_supporting_export">Yedekleme paketine tam olarak neleri dahil etmek istediğinizi seçin.</string>
-
-    <string name="backup_encrypt_subtitle">Dosyayı bir şifreyle koruyun (AES-256). Geri yükleme için bu şifre gerekir.</string>
-
-    <string name="backup_encrypt_title">Yedeği şifrele</string>
-
-    <string name="backup_encrypted_prompt_body">Bu yedek bir şifreyle korunuyor. Devam etmek için şifreyi girin.</string>
-
-    <string name="backup_encrypted_prompt_title">Şifrelenmiş yedek</string>
-
-    <string name="backup_entries_will_replace">%1$d öge · Mevcut verilerin yerine geçecek</string>
-
-    <string name="backup_exporting">Dışa aktarılıyor</string>
-
-    <string name="backup_history_modules_line">%1$d modül · v%2$s · şema v%3$d</string>
-
-    <string name="backup_how_body">Bölümleri seçin, bir .pxpl dosyası olarak dışa aktarın ve daha sonra içe aktarın. Geri yükleme işlemi yalnızca seçtiğiniz bölümleri değiştirir.</string>
-
-    <string name="backup_how_title">Yedekleme nasıl çalışır?</string>
-
-    <string name="backup_importing">İçe aktarılıyor</string>
-
-    <string name="backup_password_confirm_hint">Şifreyi onaylayın</string>
-
-    <string name="backup_password_hint">Yedek şifresi</string>
-
-    <string name="backup_password_mismatch">Şifreler eşleşmiyor.</string>
-
-    <string name="backup_password_too_short">En az 4 karakter kullanın.</string>
-
-    <string name="backup_sections_selected_format">%2$d bölümden %1$d tanesi seçildi</string>
-
-    <string name="backup_step_format">Adım %1$d / %2$d</string>
-
-    <string name="backup_summary_all">Tüm bölümler seçildi.</string>
-
-    <string name="backup_summary_none">Hiçbir bölüm seçilmedi.</string>
-
-    <string name="backup_summary_partial">%2$d bölümden %1$d tanesi seçildi.</string>
-
-    <string name="backup_transfer_in_progress">Aktarım devam ediyor…</string>
-
-    <string name="backup_unlock">Kilidi aç</string>
-
-    <string name="backup_wrong_password">Şifre yanlış. Tekrar deneyin.</string>
-
     <string name="cd_clear_search">Aramayı temizle</string>
 
     <string name="cd_clear_selection">Seçimi temizle</string>
@@ -64,21 +12,7 @@
 
     <string name="cd_select_all">Tümünü seç</string>
 
-    <string name="confirm">Onayla</string>
-
     <string name="dev_test_crash_message">Geliştirici Seçeneklerinden tetiklenen test çökmesi - Bu, çökme raporlama sistemini test etmek için kasıtlıdır</string>
-
-    <string name="dialog_cannot_undo">Bu işlem geri alınamaz.</string>
-
-    <string name="dialog_palette_progress_format">%1$d / %2$d tamamlandı</string>
-
-    <string name="dialog_palette_regenerate_failed">%1$s için palet yeniden oluşturulamadı</string>
-
-    <string name="dialog_palette_regenerated">%1$s için palet yeniden oluşturuldu</string>
-
-    <string name="dialog_rebuild_database_message">Bu işlem yerel dosyaları MediaStore\'dan yeniden oluşturur; bu şarkılara ait içe aktarılmış yerel şarkı sözleri, favoriler ve özel meta veriler kaldırılır. Navidrome ve Jellyfin şarkıları korunur. Bu işlem geri alınamaz.</string>
-
-    <string name="dialog_rebuild_database_title">Veri tabanı yeniden oluşturulsun mu?</string>
 
     <string name="dialog_regenerate">Yeniden Oluştur</string>
 
@@ -86,33 +20,11 @@
 
     <string name="dialog_regenerate_daily_mix_title">Günlük Miks Yeniden Oluşturulsun mu?</string>
 
-    <string name="dialog_regenerate_palettes_confirm_body">Bu işlem, önbelleğe alınmış tema verilerini temizleyecek ve %1$d benzersiz albüm kapağı için tüm palet stillerini yeniden oluşturacaktır.</string>
-
-    <string name="dialog_regenerate_palettes_progress_body">%1$d benzersiz albüm kapağı için önbelleğe alınmış palet varyasyonları yeniden oluşturuluyor. Büyük kitaplıklarda bu işlem biraz zaman alabilir.</string>
-
-    <string name="dialog_regenerate_palettes_title">Tüm albüm paletleri yeniden oluşturulsun mu?</string>
-
     <string name="dialog_regenerate_stats_body">Bu işlem istatistik önbelleğini temizleyecek ve veri tabanı geçmişinden yeniden hesaplama yapılmasını zorunlu kılacaktır.</string>
 
     <string name="dialog_regenerate_stats_title">İstatistikler Yeniden Oluşturulsun mu?</string>
 
-    <string name="dialog_regenerating_palettes_title">Albüm paletleri yeniden oluşturuluyor…</string>
-
     <string name="dialog_reset_lyrics_title">İçe aktarılan şarkı sözleri sıfırlansın mı?</string>
-
-    <string name="import_backup_hint">İncelemek için bir .pxpl yedekleme dosyası seçin. Bir sonraki adımda hangi bölümlerin geri yükleneceğini seçeceksiniz.</string>
-
-    <string name="import_backup_toolbar_title">Yedeği İçe Aktar</string>
-
-    <string name="import_browse_file">Dosyaya göz at</string>
-
-    <string name="import_inspecting">İnceleniyor…</string>
-
-    <string name="import_no_recent_subtitle">Daha önce içe aktarılan yedeklemeler burada görünecektir.</string>
-
-    <string name="import_no_recent_title">Son yedekleme yok</string>
-
-    <string name="import_recent_backups">Son Yedeklemeler</string>
 
     <string name="label_disabled">Devre Dışı</string>
 
@@ -121,42 +33,6 @@
     <string name="label_off">Kapalı</string>
 
     <string name="label_on">Açık</string>
-
-    <string name="palette_force_regenerate_subtitle">Önbelleğe alınmış tema verilerini temizlemek ve albüm kapağından tüm palet stillerini yeniden oluşturmak için bir şarkı seçin.</string>
-
-    <string name="palette_force_regenerate_title">Albüm Paletini Yeniden Oluşturmaya Zorla</string>
-
-    <string name="palette_regenerating_progress">Palet yeniden oluşturuluyor…</string>
-
-    <string name="playback_speed_custom_action">Tam hız girin</string>
-
-    <string name="playback_speed_custom_error">%1$s× ile %2$s× arasında bir hız girin</string>
-
-    <string name="playback_speed_custom_field_label">Hız</string>
-
-    <string name="playback_speed_custom_supporting">%1$s× ile %2$s× arası, en fazla iki ondalık basamak</string>
-
-    <string name="playback_speed_custom_title">Tam oynatma hızı</string>
-
-    <string name="playback_speed_decrease">Oynatma hızını azalt</string>
-
-    <string name="playback_speed_description">Ses perdesi aynı kalır. Çaldığınız her şeye uygulanır.</string>
-
-    <string name="playback_speed_increase">Oynatma hızını artır</string>
-
-    <string name="playback_speed_multiplier_suffix">×</string>
-
-    <string name="playback_speed_presets">Ön ayarlar</string>
-
-    <string name="playback_speed_state_description">%1$s kat</string>
-
-    <string name="playback_speed_value">%1$s×</string>
-
-    <string name="rebuild">Yeniden Oluştur</string>
-
-    <string name="search_no_songs_match">Aramanızla eşleşen şarkı bulunamadı.</string>
-
-    <string name="search_songs_by_title_artist_album">Başlık, sanatçı veya albüme göre ara</string>
 
     <string name="setcat_about_meloa_subtitle">Uygulama sürümü, katkıda bulunanlar ve daha fazlası.</string>
 
@@ -614,8 +490,6 @@
 
     <string name="settings_top_bar_title">Ayarlar</string>
 
-    <string name="sync_indicator_rebuilding">Veri tabanı yeniden oluşturuluyor</string>
-
     <string name="tab_home">Ana Sayfa</string>
 
     <string name="toast_daily_mix_regeneration_started">Günlük Miks yeniden oluşturma işlemi başlatıldı</string>
@@ -624,120 +498,5 @@
 
     <string name="toast_library_sync_finished">Kitaplık senkronizasyonu tamamlandı</string>
 
-    <string name="toast_rebuilding_database">Veri tabanı yeniden oluşturuluyor…</string>
-
-    <string name="toast_regenerated_palettes_all">%1$d albüm kapağı paleti yeniden oluşturuldu</string>
-
-    <string name="toast_regenerated_palettes_partial">%2$d albüm kapağı paletinden %1$d tanesi yeniden oluşturuldu</string>
-
     <string name="toast_stats_regeneration_started">İstatistikleri yeniden oluşturma işlemi başlatıldı</string>
-
-    <string name="updates_action_allow_installs">Yüklemeye izin ver</string>
-
-    <string name="updates_action_cancel">İptal</string>
-
-    <string name="updates_action_check">Güncellemeleri denetle</string>
-
-    <string name="updates_action_check_again">Tekrar denetle</string>
-
-    <string name="updates_action_dismiss">Kapat</string>
-
-    <string name="updates_action_install">İndir ve yükle</string>
-
-    <string name="updates_action_open_prompt">Yükleme penceresini aç</string>
-
-    <string name="updates_action_release_notes">Sürüm notları</string>
-
-    <string name="updates_action_switch">Nasıl geçilir</string>
-
-    <string name="updates_auto_check_subtitle">Günde bir kez güncelleme ara ve bulunduğunda bildir.</string>
-
-    <string name="updates_auto_check_title">Otomatik denetle</string>
-
-    <string name="updates_channel_alpha">Alfa</string>
-
-    <string name="updates_channel_alpha_description">Birleştirilen her değişiklik için GitHub\'da yayınlanan derleme. Pürüzler olabilir.</string>
-
-    <string name="updates_channel_alpha_source">Alfa · GitHub</string>
-
-    <string name="updates_channel_stable">Kararlı</string>
-
-    <string name="updates_channel_stable_description">github tarafından derlenip imzalanan, test edilmiş sürümler.</string>
-
-    <string name="updates_channel_stable_source">Kararlı · github</string>
-
-    <string name="updates_channel_title">Yayın kanalı</string>
-
-    <string name="updates_error_check">Güncelleme sunucusuna ulaşılamadı. Bağlantını kontrol edip tekrar dene.</string>
-
-    <string name="updates_error_download">İndirme başarısız oldu. Tekrar dene.</string>
-
-    <string name="updates_error_install">Android güncellemeyi yükleyemedi.</string>
-
-    <string name="updates_error_invalid_apk">İndirilen dosya bu uygulama için bir güncelleme değil.</string>
-
-    <string name="updates_error_not_newer">İndirilen derleme yüklü olandan daha yeni değil.</string>
-
-    <string name="updates_error_nothing_published">Bu kanalda bu cihaz için yayınlanmış bir derleme yok.</string>
-
-    <string name="updates_installed_version">Yüklü: %1$s</string>
-
-    <string name="updates_notification_channel">Uygulama güncellemeleri</string>
-
-    <string name="updates_notification_confirm_text">Kurulumu onaylamak için dokun.</string>
-
-    <string name="updates_notification_confirm_title">Meloa güncellemesini tamamla</string>
-
-    <string name="updates_notification_text">Meloa %1$s yüklenmeye hazır.</string>
-
-    <string name="updates_notification_title">Güncelleme var</string>
-
-    <string name="updates_status_available">%1$s sürümü hazır.</string>
-
-    <string name="updates_status_checking">Güncellemeler denetleniyor…</string>
-
-    <string name="updates_status_confirm">%1$s kurulumunu sistem penceresinde onayla.</string>
-
-    <string name="updates_status_downloading">%1$s indiriliyor…</string>
-
-    <string name="updates_status_downloading_progress">%1$s indiriliyor… %%%2$d</string>
-
-    <string name="updates_status_idle">Daha yeni bir derleme olup olmadığını denetle.</string>
-
-    <string name="updates_status_installing">%1$s yükleniyor…</string>
-
-    <string name="updates_status_permission">%1$s güncellemesini bitirmek için Meloa\'in uygulama yüklemesine izin ver.</string>
-
-    <string name="updates_status_reinstall">%1$s sürümü %2$s kanalında. Kanal değiştirmek için uygulamayı yeniden yüklemen gerekir.</string>
-
-    <string name="updates_status_reinstall_signature">%1$s sürümü bu derlemenin üzerine yüklenemez: farklı bir anahtarla imzalanmış ya da paket adı farklı (örneğin bir debug derlemesi).</string>
-
-    <string name="updates_status_up_to_date">En son %1$s derlemesini kullanıyorsun.</string>
-
-    <string name="updates_switch_action_backup">Yedekle</string>
-
-    <string name="updates_switch_action_close">Kapat</string>
-
-    <string name="updates_switch_action_download">APK\'yı indir</string>
-
-    <string name="updates_switch_action_open_github">github sayfasını aç</string>
-
-    <string name="updates_switch_action_uninstall">Kaldır</string>
-
-    <string name="updates_switch_dialog_body">Kararlı derlemeler github\'den, alfa derlemeler GitHub\'dan gelir. Farklı anahtarlarla imzalandıkları için Android biri diğerinin üzerine güncelleme yapamaz. Uygulamayı kaldırmak verilerini siler; önce yedek al.</string>
-
-    <string name="updates_switch_dialog_title">Yeniden yükleme gerekli</string>
-
-    <string name="updates_switch_step_backup">1. Bir yedek oluştur ve dosyayı uygulamanın dışına kaydet.</string>
-
-    <string name="updates_switch_step_download_alpha">2. %1$s APK dosyasını indir.</string>
-
-    <string name="updates_switch_step_download_stable">2. github yüklü değilse yükle ve Meloa\'i orada aç.</string>
-
-    <string name="updates_switch_step_uninstall">3. Bu uygulamayı kaldır, yeni derlemeyi yükle ve yedeğini geri yükle.</string>
-
-    <!-- Updates -->
-    <string name="updates_title">Güncellemeler</string>
-
-    <string name="working_ellipsis">Çalışıyor…</string>
 </resources>

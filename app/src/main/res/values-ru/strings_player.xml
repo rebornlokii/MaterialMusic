@@ -91,6 +91,30 @@
 
     <string name="play_playback">Воспроизвести</string>
 
+    <string name="playback_speed_custom_action">Ввести точную скорость</string>
+
+    <string name="playback_speed_custom_error">Введите скорость от %1$s× до %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Скорость</string>
+
+    <string name="playback_speed_custom_supporting">От %1$s× до %2$s×, не более двух знаков после запятой</string>
+
+    <string name="playback_speed_custom_title">Точная скорость воспроизведения</string>
+
+    <string name="playback_speed_decrease">Уменьшить скорость воспроизведения</string>
+
+    <string name="playback_speed_description">Высота тона не меняется. Применяется ко всему, что вы слушаете.</string>
+
+    <string name="playback_speed_increase">Увеличить скорость воспроизведения</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Пресеты</string>
+
+    <string name="playback_speed_state_description">скорость %1$s×</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">Добавлено в очередь: %1$d альбомов</string>
 
     <string name="player_albums_queued_format">Добавлено в очередь: %1$d альбомов (%2$d треков)</string>

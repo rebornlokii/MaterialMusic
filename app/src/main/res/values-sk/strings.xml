@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Zapnúť</string>
 
+    <string name="confirm">Potvrdiť</string>
+
     <string name="delete_action">Odstrániť</string>
+
+    <string name="dialog_cannot_undo">Túto akciu nemožno vrátiť späť.</string>
 
     <string name="dismiss">Zavrieť</string>
 
@@ -31,4 +35,6 @@
     <string name="import_file">Importovať</string>
 
     <string name="search">Hľadať</string>
+
+    <string name="working_ellipsis">Spracúva sa…</string>
 </resources>

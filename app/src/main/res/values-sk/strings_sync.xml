@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="dialog_rebuild_database_message">Databáza miestnych súborov sa znova vytvorí zo služby MediaStore. Ich importované texty, obľúbené položky a vlastné metadáta sa odstránia. Skladby z Navidrome a Jellyfinu sa zachovajú. Túto akciu nemožno vrátiť späť.</string>
+
+    <string name="dialog_rebuild_database_title">Vytvoriť databázu znova?</string>
+
     <string name="library_background_sync_cache">Čistí sa vyrovnávacia pamäť obalov albumov…</string>
 
     <string name="library_background_sync_cloud">Synchronizujú sa cloudové zdroje…</string>
 
     <string name="library_background_sync_lyrics">Vyhľadávajú sa texty skladieb…</string>
+
+    <string name="rebuild">Vytvoriť znova</string>
 
     <string name="sync_complete">Synchronizácia je hotová</string>
 
@@ -13,6 +19,8 @@
     <string name="sync_files_progress">Súbory: %1$d z %2$d</string>
 
     <string name="sync_in_progress">Knižnica sa synchronizuje…</string>
+
+    <string name="sync_indicator_rebuilding">Databáza sa vytvára znova</string>
 
     <string name="sync_pending">Čaká sa…</string>
 
@@ -25,4 +33,6 @@
     <string name="sync_scanning">Vyhľadávajú sa hudobné súbory…</string>
 
     <string name="syncing_library">Knižnica sa synchronizuje…</string>
+
+    <string name="toast_rebuilding_database">Databáza sa vytvára znova…</string>
 </resources>

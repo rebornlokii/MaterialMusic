@@ -1,57 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="backup_confirm_export_pxpl">Экспорт .pxpl</string>
-
-    <string name="backup_dialog_creating">Создание резервной копии</string>
-
-    <string name="backup_dialog_restoring">Восстановление резервной копии</string>
-
-    <string name="backup_dialog_supporting_export">Выберите, какие данные нужно включить в резервную копию.</string>
-
-    <string name="backup_encrypt_subtitle">Защитите файл паролем (AES-256). Он понадобится для восстановления.</string>
-
-    <string name="backup_encrypt_title">Шифровать резервную копию</string>
-
-    <string name="backup_encrypted_prompt_body">Эта резервная копия защищена паролем. Введите его, чтобы продолжить.</string>
-
-    <string name="backup_encrypted_prompt_title">Зашифрованная резервная копия</string>
-
-    <string name="backup_entries_will_replace">%1$d записей · Текущие данные будут заменены</string>
-
-    <string name="backup_exporting">Экспорт</string>
-
-    <string name="backup_history_modules_line">%1$d модулей · v%2$s · схема v%3$d</string>
-
-    <string name="backup_how_body">Выберите разделы, экспортируйте файл .pxpl и при необходимости импортируйте его позже. При восстановлении будут заменены только выбранные разделы.</string>
-
-    <string name="backup_how_title">Как работает резервное копирование</string>
-
-    <string name="backup_importing">Импорт</string>
-
-    <string name="backup_password_confirm_hint">Подтвердите пароль</string>
-
-    <string name="backup_password_hint">Пароль резервной копии</string>
-
-    <string name="backup_password_mismatch">Пароли не совпадают.</string>
-
-    <string name="backup_password_too_short">Используйте не менее 4 символов.</string>
-
-    <string name="backup_sections_selected_format">Выбрано разделов: %1$d из %2$d</string>
-
-    <string name="backup_step_format">Шаг %1$d из %2$d</string>
-
-    <string name="backup_summary_all">Выбраны все разделы.</string>
-
-    <string name="backup_summary_none">Разделы не выбраны.</string>
-
-    <string name="backup_summary_partial">Выбрано разделов: %1$d из %2$d.</string>
-
-    <string name="backup_transfer_in_progress">Выполняется передача…</string>
-
-    <string name="backup_unlock">Разблокировать</string>
-
-    <string name="backup_wrong_password">Неверный пароль. Повторите попытку.</string>
-
     <string name="cd_clear_search">Очистить поиск</string>
 
     <string name="cd_clear_selection">Очистить выбор</string>
@@ -64,21 +12,7 @@
 
     <string name="cd_select_all">Выбрать всё</string>
 
-    <string name="confirm">Подтвердить</string>
-
     <string name="dev_test_crash_message">Тестовый сбой вызван из параметров разработчика. Это сделано намеренно для проверки системы отчётов об ошибках.</string>
-
-    <string name="dialog_cannot_undo">Это действие нельзя отменить.</string>
-
-    <string name="dialog_palette_progress_format">Завершено %1$d из %2$d</string>
-
-    <string name="dialog_palette_regenerate_failed">Не удалось пересоздать палитру для %1$s</string>
-
-    <string name="dialog_palette_regenerated">Палитра для %1$s успешно пересоздана</string>
-
-    <string name="dialog_rebuild_database_message">Это полностью пересоберёт вашу фонотеку с нуля. Все импортированные тексты, избранное и метаданные будут потеряны. Это действие нельзя отменить.</string>
-
-    <string name="dialog_rebuild_database_title">Пересоздать базу данных?</string>
 
     <string name="dialog_regenerate">Пересоздать</string>
 
@@ -86,33 +20,11 @@
 
     <string name="dialog_regenerate_daily_mix_title">Пересоздать Daily Mix?</string>
 
-    <string name="dialog_regenerate_palettes_confirm_body">Сохранённые данные тем будут очищены, а все стили палитр пересозданы для %1$d уникальных обложек альбомов.</string>
-
-    <string name="dialog_regenerate_palettes_progress_body">Пересоздание сохранённых вариантов палитр для %1$d уникальных обложек альбомов. На больших медиатеках это может занять некоторое время.</string>
-
-    <string name="dialog_regenerate_palettes_title">Пересоздать все палитры альбомов?</string>
-
     <string name="dialog_regenerate_stats_body">Кэш статистики будет очищен, а данные пересчитаны на основе истории в базе данных.</string>
 
     <string name="dialog_regenerate_stats_title">Пересоздать статистику?</string>
 
-    <string name="dialog_regenerating_palettes_title">Пересоздание палитр альбомов…</string>
-
     <string name="dialog_reset_lyrics_title">Сбросить импортированные тексты?</string>
-
-    <string name="import_backup_hint">Выберите файл резервной копии .pxpl для проверки. На следующем шаге вы сможете выбрать разделы для восстановления.</string>
-
-    <string name="import_backup_toolbar_title">Импорт резервной копии</string>
-
-    <string name="import_browse_file">Выбрать файл</string>
-
-    <string name="import_inspecting">Проверка…</string>
-
-    <string name="import_no_recent_subtitle">Здесь будут отображаться ранее импортированные резервные копии.</string>
-
-    <string name="import_no_recent_title">Нет недавних резервных копий</string>
-
-    <string name="import_recent_backups">Недавние резервные копии</string>
 
     <string name="label_disabled">Отключено</string>
 
@@ -121,42 +33,6 @@
     <string name="label_off">Выкл.</string>
 
     <string name="label_on">Вкл.</string>
-
-    <string name="palette_force_regenerate_subtitle">Выберите трек, чтобы очистить сохранённые данные темы и заново создать все стили палитры из обложки альбома.</string>
-
-    <string name="palette_force_regenerate_title">Обновить палитру альбома</string>
-
-    <string name="palette_regenerating_progress">Пересоздание палитры…</string>
-
-    <string name="playback_speed_custom_action">Ввести точную скорость</string>
-
-    <string name="playback_speed_custom_error">Введите скорость от %1$s× до %2$s×</string>
-
-    <string name="playback_speed_custom_field_label">Скорость</string>
-
-    <string name="playback_speed_custom_supporting">От %1$s× до %2$s×, не более двух знаков после запятой</string>
-
-    <string name="playback_speed_custom_title">Точная скорость воспроизведения</string>
-
-    <string name="playback_speed_decrease">Уменьшить скорость воспроизведения</string>
-
-    <string name="playback_speed_description">Высота тона не меняется. Применяется ко всему, что вы слушаете.</string>
-
-    <string name="playback_speed_increase">Увеличить скорость воспроизведения</string>
-
-    <string name="playback_speed_multiplier_suffix">×</string>
-
-    <string name="playback_speed_presets">Пресеты</string>
-
-    <string name="playback_speed_state_description">скорость %1$s×</string>
-
-    <string name="playback_speed_value">%1$s×</string>
-
-    <string name="rebuild">Пересоздать</string>
-
-    <string name="search_no_songs_match">Нет треков, соответствующих запросу.</string>
-
-    <string name="search_songs_by_title_artist_album">Поиск по названию, исполнителю или альбому</string>
 
     <string name="setcat_about_meloa_subtitle">Версия приложения, авторы и др.</string>
 
@@ -614,8 +490,6 @@
 
     <string name="settings_top_bar_title">Настройки</string>
 
-    <string name="sync_indicator_rebuilding">Пересоздание базы данных</string>
-
     <string name="tab_home">Главная</string>
 
     <string name="toast_daily_mix_regeneration_started">Пересоздание Daily Mix начато</string>
@@ -624,119 +498,5 @@
 
     <string name="toast_library_sync_finished">Синхронизация медиатеки завершена</string>
 
-    <string name="toast_rebuilding_database">Пересоздание базы данных…</string>
-
-    <string name="toast_regenerated_palettes_all">Пересоздано палитр обложек: %1$d</string>
-
-    <string name="toast_regenerated_palettes_partial">Пересоздано палитр обложек: %1$d из %2$d</string>
-
     <string name="toast_stats_regeneration_started">Пересоздание статистики начато</string>
-
-    <string name="updates_action_allow_installs">Разрешить установку</string>
-
-    <string name="updates_action_cancel">Отмена</string>
-
-    <string name="updates_action_check">Проверить обновления</string>
-
-    <string name="updates_action_check_again">Проверить снова</string>
-
-    <string name="updates_action_dismiss">Закрыть</string>
-
-    <string name="updates_action_install">Скачать и установить</string>
-
-    <string name="updates_action_open_prompt">Открыть окно установки</string>
-
-    <string name="updates_action_release_notes">Примечания к выпуску</string>
-
-    <string name="updates_action_switch">Как переключиться</string>
-
-    <string name="updates_auto_check_subtitle">Искать обновления раз в день и уведомлять, когда появится новая версия.</string>
-
-    <string name="updates_auto_check_title">Проверять автоматически</string>
-
-    <string name="updates_channel_alpha">Альфа</string>
-
-    <string name="updates_channel_alpha_description">Сборка для каждого принятого изменения, публикуется на GitHub. Возможны шероховатости.</string>
-
-    <string name="updates_channel_alpha_source">Альфа · GitHub</string>
-
-    <string name="updates_channel_stable">Стабильный</string>
-
-    <string name="updates_channel_stable_description">Проверенные выпуски, собранные и подписанные github.</string>
-
-    <string name="updates_channel_stable_source">Стабильный · github</string>
-
-    <string name="updates_channel_title">Канал выпуска</string>
-
-    <string name="updates_error_check">Не удалось связаться с сервером обновлений. Проверьте подключение и повторите попытку.</string>
-
-    <string name="updates_error_download">Не удалось скачать файл. Повторите попытку.</string>
-
-    <string name="updates_error_install">Android не удалось установить обновление.</string>
-
-    <string name="updates_error_invalid_apk">Скачанный файл не является обновлением для этого приложения.</string>
-
-    <string name="updates_error_not_newer">Скачанная сборка не новее установленной.</string>
-
-    <string name="updates_error_nothing_published">Для этого устройства в этом канале пока нет опубликованной сборки.</string>
-
-    <string name="updates_installed_version">Установлена: %1$s</string>
-
-    <string name="updates_notification_channel">Обновления приложения</string>
-
-    <string name="updates_notification_confirm_text">Нажмите, чтобы подтвердить установку.</string>
-
-    <string name="updates_notification_confirm_title">Завершите обновление Meloa</string>
-
-    <string name="updates_notification_text">Meloa %1$s готов к установке.</string>
-
-    <string name="updates_notification_title">Доступно обновление</string>
-
-    <string name="updates_status_available">Доступна версия %1$s.</string>
-
-    <string name="updates_status_checking">Проверка обновлений…</string>
-
-    <string name="updates_status_confirm">Подтвердите установку %1$s в системном окне.</string>
-
-    <string name="updates_status_downloading">Скачивание %1$s…</string>
-
-    <string name="updates_status_downloading_progress">Скачивание %1$s… %2$d%%</string>
-
-    <string name="updates_status_idle">Проверьте, доступна ли более новая сборка.</string>
-
-    <string name="updates_status_installing">Установка %1$s…</string>
-
-    <string name="updates_status_permission">Разрешите Meloa устанавливать приложения, чтобы завершить обновление до %1$s.</string>
-
-    <string name="updates_status_reinstall">Версия %1$s находится в канале «%2$s». Для смены канала нужно переустановить приложение.</string>
-
-    <string name="updates_status_reinstall_signature">Версию %1$s нельзя установить поверх этой сборки: она подписана другим ключом или имеет другое имя пакета (например, это отладочная сборка).</string>
-
-    <string name="updates_status_up_to_date">У вас установлена последняя сборка. Канал: %1$s.</string>
-
-    <string name="updates_switch_action_backup">Создать копию</string>
-
-    <string name="updates_switch_action_close">Закрыть</string>
-
-    <string name="updates_switch_action_download">Скачать APK</string>
-
-    <string name="updates_switch_action_open_github">Открыть страницу github</string>
-
-    <string name="updates_switch_action_uninstall">Удалить</string>
-
-    <string name="updates_switch_dialog_body">Стабильные сборки выходят в github, а альфа-сборки — на GitHub. Они подписаны разными ключами, поэтому Android не может обновить одну сборку другой. При удалении данные приложения стираются, поэтому сначала создайте резервную копию.</string>
-
-    <string name="updates_switch_dialog_title">Требуется переустановка</string>
-
-    <string name="updates_switch_step_backup">1. Создайте резервную копию и сохраните файл вне приложения.</string>
-
-    <string name="updates_switch_step_download_alpha">2. Скачайте APK версии %1$s.</string>
-
-    <string name="updates_switch_step_download_stable">2. Установите github, если его нет, и откройте в нём Meloa.</string>
-
-    <string name="updates_switch_step_uninstall">3. Удалите это приложение, установите новую сборку и восстановите резервную копию.</string>
-
-    <string name="updates_title">Обновления</string>
-
-    <string name="working_ellipsis">Выполняется…</string>
 </resources>

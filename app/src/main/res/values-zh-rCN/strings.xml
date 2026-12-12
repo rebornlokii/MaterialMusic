@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">开启</string>
 
+    <string name="confirm">确认</string>
+
     <string name="delete_action">删除</string>
+
+    <string name="dialog_cannot_undo">此操作无法撤销。</string>
 
     <string name="dismiss">关闭</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">确定</string>
 
     <string name="search">搜索</string>
+
+    <string name="working_ellipsis">处理中…</string>
 </resources>

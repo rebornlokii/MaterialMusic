@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Sonnenblüte</string>
 
     <string name="collage_pattern_vinyl_stack">Vinylstapel</string>
+
+    <string name="dialog_palette_progress_format">%1$d von %2$d fertig</string>
+
+    <string name="dialog_palette_regenerate_failed">Palette für %1$s konnte nicht neu generiert werden</string>
+
+    <string name="dialog_palette_regenerated">Palette für %1$s neu generiert</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Gecachte Farbdaten werden gelöscht und für %1$d Cover neu erstellt.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">%1$d einzigartige Cover werden neu verarbeitet. Bei großen Bibliotheken kann das etwas dauern.</string>
+
+    <string name="dialog_regenerate_palettes_title">Alle Album-Paletten neu generieren?</string>
+
+    <string name="dialog_regenerating_palettes_title">Album-Paletten werden neu generiert…</string>
+
+    <string name="palette_force_regenerate_subtitle">Wähle einen Song aus, um gecachte Theme-Daten zu löschen und alle Palettenstile aus dem Album-Cover neu zu generieren.</string>
+
+    <string name="palette_force_regenerate_title">Album-Palette neu generieren erzwingen</string>
+
+    <string name="palette_regenerating_progress">Palette wird neu generiert…</string>
+
+    <string name="toast_regenerated_palettes_all">%1$d Cover-Paletten neu generiert</string>
+
+    <string name="toast_regenerated_palettes_partial">%1$d von %2$d Cover-Paletten neu generiert</string>
 </resources>

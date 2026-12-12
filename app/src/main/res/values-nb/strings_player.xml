@@ -85,6 +85,30 @@
 
     <string name="play_playback">Spill av</string>
 
+    <string name="playback_speed_custom_action">Angi nøyaktig hastighet</string>
+
+    <string name="playback_speed_custom_error">Angi en hastighet fra %1$s× til %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Hastighet</string>
+
+    <string name="playback_speed_custom_supporting">Fra %1$s× til %2$s×, opptil to desimaler</string>
+
+    <string name="playback_speed_custom_title">Nøyaktig avspillingshastighet</string>
+
+    <string name="playback_speed_decrease">Senk avspillingshastigheten</string>
+
+    <string name="playback_speed_description">Tonehøyden forblir den samme. Gjelder alt du spiller av.</string>
+
+    <string name="playback_speed_increase">Øk avspillingshastigheten</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Forhåndsinnstillinger</string>
+
+    <string name="playback_speed_state_description">hastighet %1$s×</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d album lagt til i kø</string>
 
     <string name="player_albums_queued_format">%1$d album i kø (%2$d sanger)</string>

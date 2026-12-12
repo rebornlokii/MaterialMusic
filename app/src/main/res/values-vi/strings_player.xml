@@ -82,6 +82,30 @@
 
     <string name="play_playback">Phát</string>
 
+    <string name="playback_speed_custom_action">Nhập tốc độ chính xác</string>
+
+    <string name="playback_speed_custom_error">Nhập tốc độ từ %1$s× đến %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Tốc độ</string>
+
+    <string name="playback_speed_custom_supporting">Từ %1$s× đến %2$s×, tối đa hai chữ số thập phân</string>
+
+    <string name="playback_speed_custom_title">Tốc độ phát chính xác</string>
+
+    <string name="playback_speed_decrease">Giảm tốc độ</string>
+
+    <string name="playback_speed_description">Giữ nguyên cao độ cho tất cả bài hát.</string>
+
+    <string name="playback_speed_increase">Tăng tốc độ</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Tốc độ cài đặt sẵn</string>
+
+    <string name="playback_speed_state_description">Tốc độ %1$s×</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">Đã thêm %1$d album vào hàng đợi</string>
 
     <string name="player_albums_queued_format">Đã đưa %1$d album vào hàng đợi (%2$d bài hát)</string>

@@ -85,6 +85,30 @@
 
     <string name="play_playback">Putar</string>
 
+    <string name="playback_speed_custom_action">Masukkan kecepatan persis</string>
+
+    <string name="playback_speed_custom_error">Masukkan kecepatan dari %1$s× hingga %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Kecepatan</string>
+
+    <string name="playback_speed_custom_supporting">Dari %1$s× hingga %2$s×, maksimal dua desimal</string>
+
+    <string name="playback_speed_custom_title">Kecepatan pemutaran persis</string>
+
+    <string name="playback_speed_decrease">Kurangi kecepatan pemutaran</string>
+
+    <string name="playback_speed_description">Nada suara tetap sama. Berlaku untuk semua yang Anda putar.</string>
+
+    <string name="playback_speed_increase">Tambah kecepatan pemutaran</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Preset</string>
+
+    <string name="playback_speed_state_description">%1$s kali</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d album ditambahkan ke antrean</string>
 
     <string name="player_albums_queued_format">%1$d album dimasukkan ke antrean (%2$d lagu)</string>

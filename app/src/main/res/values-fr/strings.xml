@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Allumer</string>
 
+    <string name="confirm">Confirmer</string>
+
     <string name="delete_action">Supprimer</string>
+
+    <string name="dialog_cannot_undo">Cette action ne peut pas être annulée.</string>
 
     <string name="dismiss">Ignorer</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">OK</string>
 
     <string name="search">Rechercher</string>
+
+    <string name="working_ellipsis">Travail en cours…</string>
 </resources>

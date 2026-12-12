@@ -85,6 +85,30 @@
 
     <string name="play_playback">Lire</string>
 
+    <string name="playback_speed_custom_action">Saisir une vitesse exacte</string>
+
+    <string name="playback_speed_custom_error">Saisissez une vitesse comprise entre %1$s× et %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Vitesse</string>
+
+    <string name="playback_speed_custom_supporting">De %1$s× à %2$s×, deux décimales maximum</string>
+
+    <string name="playback_speed_custom_title">Vitesse de lecture exacte</string>
+
+    <string name="playback_speed_decrease">Diminuer la vitesse de lecture</string>
+
+    <string name="playback_speed_description">La hauteur du son reste la même. S\'applique à tout ce que vous écoutez.</string>
+
+    <string name="playback_speed_increase">Augmenter la vitesse de lecture</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Préréglages</string>
+
+    <string name="playback_speed_state_description">%1$s fois</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d albums ajoutés à la file d\'attente</string>
 
     <string name="player_albums_queued_format">%1$d albums mis en file d\'attente (%2$d chansons)</string>

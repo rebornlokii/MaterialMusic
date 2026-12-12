@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Schalter an</string>
 
+    <string name="confirm">Bestätigen</string>
+
     <string name="delete_action">Löschen</string>
+
+    <string name="dialog_cannot_undo">Diese Aktion kann nicht rückgängig gemacht werden.</string>
 
     <string name="dismiss">Schließen</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">OK</string>
 
     <string name="search">Suchen</string>
+
+    <string name="working_ellipsis">Wird bearbeitet…</string>
 </resources>

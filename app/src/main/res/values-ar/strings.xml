@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">تشغيل المفتاح</string>
 
+    <string name="confirm">تأكيد</string>
+
     <string name="delete_action">حذف</string>
+
+    <string name="dialog_cannot_undo">لا يمكن التراجع عن هذا الإجراء لاحقاً.</string>
 
     <string name="dismiss">تجاهل</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">موافق</string>
 
     <string name="search">بحث</string>
+
+    <string name="working_ellipsis">جاري العمل…</string>
 </resources>

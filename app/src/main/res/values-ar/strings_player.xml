@@ -97,6 +97,30 @@
 
     <string name="play_playback">تشغيل</string>
 
+    <string name="playback_speed_custom_action">إدخال سرعة محددة</string>
+
+    <string name="playback_speed_custom_error">أدخل سرعة من %1$s× إلى %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">السرعة</string>
+
+    <string name="playback_speed_custom_supporting">من %1$s× إلى %2$s×، بحد أقصى منزلتين عشريتين</string>
+
+    <string name="playback_speed_custom_title">سرعة تشغيل محددة</string>
+
+    <string name="playback_speed_decrease">خفض سرعة التشغيل</string>
+
+    <string name="playback_speed_description">تبقى طبقة الصوت كما هي. ينطبق على كل ما تشغّله.</string>
+
+    <string name="playback_speed_increase">زيادة سرعة التشغيل</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">الإعدادات المسبقة</string>
+
+    <string name="playback_speed_state_description">السرعة %1$s×</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">تم إدراج %1$d ألبومات في قائمة الانتظار</string>
 
     <string name="player_albums_queued_format">تم إدراج %1$d ألبومات في قائمة الانتظار (%2$d أغنية)</string>

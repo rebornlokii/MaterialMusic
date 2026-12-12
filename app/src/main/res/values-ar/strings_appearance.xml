@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">تفتّح مشمس</string>
 
     <string name="collage_pattern_vinyl_stack">كومة أسطوانات</string>
+
+    <string name="dialog_palette_progress_format">اكتمل %1$d من أصل %2$d</string>
+
+    <string name="dialog_palette_regenerate_failed">تعذر إعادة توليد لوحة الألوان لـ %1$s</string>
+
+    <string name="dialog_palette_regenerated">تم إعادة توليد لوحة الألوان لـ %1$s</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">سيؤدي هذا إلى مسح بيانات السمات المخزنة مؤقتاً وإعادة بناء جميع أنماط لوحات الألوان لـ %1$d من أغلفة الألبومات الفريدة.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">إعادة بناء متغيرات الألوان المخزنة مؤقتاً لـ %1$d من أغلفة الألبومات الفريدة. قد يستغرق هذا الإجراء بعض الوقت في المكتبات الكبيرة.</string>
+
+    <string name="dialog_regenerate_palettes_title">إعادة توليد جميع لوحات ألوان الألبومات؟</string>
+
+    <string name="dialog_regenerating_palettes_title">جاري إعادة توليد لوحات ألوان الألبومات…</string>
+
+    <string name="palette_force_regenerate_subtitle">اختر أغنية لمسح بيانات المظهر المخزنة مؤقتاً وإعادة توليد جميع أنماط الألوان من غلاف الألبوم.</string>
+
+    <string name="palette_force_regenerate_title">فرض إعادة توليد لوحة ألوان الألبوم</string>
+
+    <string name="palette_regenerating_progress">جاري إعادة توليد لوحة الألوان…</string>
+
+    <string name="toast_regenerated_palettes_all">تم إعادة توليد %1$d من لوحات ألوان الألبومات</string>
+
+    <string name="toast_regenerated_palettes_partial">تم إعادة توليد %1$d من أصل %2$d من لوحات ألوان الألبومات</string>
 </resources>

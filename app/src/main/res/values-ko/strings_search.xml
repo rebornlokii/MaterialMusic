@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">검색 결과와 일치하는 노래가 없습니다.</string>
+
+    <string name="search_songs_by_title_artist_album">제목, 아티스트 또는 앨범으로 검색</string>
+</resources>

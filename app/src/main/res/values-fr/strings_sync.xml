@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="dialog_rebuild_database_message">Cela reconstruira complètement votre bibliothèque musicale à partir de zéro. Toutes les paroles importées, les favoris et les métadonnées personnalisées seront perdus. Cette action ne peut pas être annulée.</string>
+
+    <string name="dialog_rebuild_database_title">Reconstruire la base de données ?</string>
+
     <string name="library_background_sync_cache">Nettoyage du cache des pochettes d\'album…</string>
 
     <string name="library_background_sync_cloud">Synchronisation des sources cloud…</string>
 
     <string name="library_background_sync_lyrics">Analyse des paroles…</string>
+
+    <string name="rebuild">Reconstruire</string>
 
     <string name="sync_complete">Synchronisation terminée</string>
 
@@ -13,6 +19,8 @@
     <string name="sync_files_progress">%1$d sur %2$d fichiers</string>
 
     <string name="sync_in_progress">Synchronisation de la bibliothèque…</string>
+
+    <string name="sync_indicator_rebuilding">Reconstruction de la base de données</string>
 
     <string name="sync_pending">En attente…</string>
 
@@ -25,4 +33,6 @@
     <string name="sync_scanning">Analyse des fichiers musicaux…</string>
 
     <string name="syncing_library">Synchronisation de la bibliothèque…</string>
+
+    <string name="toast_rebuilding_database">Reconstruction de la base de données…</string>
 </resources>

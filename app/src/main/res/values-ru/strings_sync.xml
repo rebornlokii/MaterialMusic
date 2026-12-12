@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="dialog_rebuild_database_message">Это полностью пересоберёт вашу фонотеку с нуля. Все импортированные тексты, избранное и метаданные будут потеряны. Это действие нельзя отменить.</string>
+
+    <string name="dialog_rebuild_database_title">Пересоздать базу данных?</string>
+
     <string name="library_background_sync_cache">Очистка кэша обложек альбомов…</string>
 
     <string name="library_background_sync_cloud">Синхронизация облачных источников…</string>
 
     <string name="library_background_sync_lyrics">Сканирование текстов песен…</string>
+
+    <string name="rebuild">Пересоздать</string>
 
     <string name="sync_complete">Синхронизация завершена</string>
 
@@ -13,6 +19,8 @@
     <string name="sync_files_progress">%1$d из %2$d файлов</string>
 
     <string name="sync_in_progress">Синхронизация библиотеки…</string>
+
+    <string name="sync_indicator_rebuilding">Пересоздание базы данных</string>
 
     <string name="sync_pending">Ожидание…</string>
 
@@ -25,4 +33,6 @@
     <string name="sync_scanning">Сканирование музыкальных файлов…</string>
 
     <string name="syncing_library">Синхронизация библиотеки…</string>
+
+    <string name="toast_rebuilding_database">Пересоздание базы данных…</string>
 </resources>

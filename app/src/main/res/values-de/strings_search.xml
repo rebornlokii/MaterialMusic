@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">Keine passenden Songs gefunden.</string>
+
+    <string name="search_songs_by_title_artist_album">Nach Titel, Künstler oder Album suchen</string>
+</resources>

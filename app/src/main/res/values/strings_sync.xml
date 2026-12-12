@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="dialog_rebuild_database_message">This will rebuild local files from MediaStore and remove local imported lyrics, favorites, and custom metadata for those songs. Navidrome and Jellyfin songs are preserved. This action cannot be undone.</string>
+
+    <string name="dialog_rebuild_database_title">Rebuild database?</string>
+
     <string name="library_background_sync_cache">Cleaning album art cache…</string>
 
     <string name="library_background_sync_cloud">Syncing cloud sources…</string>
 
     <string name="library_background_sync_lyrics">Scanning lyrics…</string>
+
+    <string name="rebuild">Rebuild</string>
 
     <string name="sync_complete">Sync complete</string>
 
@@ -13,6 +19,8 @@
     <string name="sync_files_progress">%1$d of %2$d files</string>
 
     <string name="sync_in_progress">Syncing library…</string>
+
+    <string name="sync_indicator_rebuilding">Rebuilding database</string>
 
     <string name="sync_pending">Waiting…</string>
 
@@ -25,4 +33,6 @@
     <string name="sync_scanning">Scanning music files…</string>
 
     <string name="syncing_library">Syncing library…</string>
+
+    <string name="toast_rebuilding_database">Rebuilding database…</string>
 </resources>

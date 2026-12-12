@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Güneşli Çiçek</string>
 
     <string name="collage_pattern_vinyl_stack">Plak Yığını</string>
+
+    <string name="dialog_palette_progress_format">%1$d / %2$d tamamlandı</string>
+
+    <string name="dialog_palette_regenerate_failed">%1$s için palet yeniden oluşturulamadı</string>
+
+    <string name="dialog_palette_regenerated">%1$s için palet yeniden oluşturuldu</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Bu işlem, önbelleğe alınmış tema verilerini temizleyecek ve %1$d benzersiz albüm kapağı için tüm palet stillerini yeniden oluşturacaktır.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">%1$d benzersiz albüm kapağı için önbelleğe alınmış palet varyasyonları yeniden oluşturuluyor. Büyük kitaplıklarda bu işlem biraz zaman alabilir.</string>
+
+    <string name="dialog_regenerate_palettes_title">Tüm albüm paletleri yeniden oluşturulsun mu?</string>
+
+    <string name="dialog_regenerating_palettes_title">Albüm paletleri yeniden oluşturuluyor…</string>
+
+    <string name="palette_force_regenerate_subtitle">Önbelleğe alınmış tema verilerini temizlemek ve albüm kapağından tüm palet stillerini yeniden oluşturmak için bir şarkı seçin.</string>
+
+    <string name="palette_force_regenerate_title">Albüm Paletini Yeniden Oluşturmaya Zorla</string>
+
+    <string name="palette_regenerating_progress">Palet yeniden oluşturuluyor…</string>
+
+    <string name="toast_regenerated_palettes_all">%1$d albüm kapağı paleti yeniden oluşturuldu</string>
+
+    <string name="toast_regenerated_palettes_partial">%2$d albüm kapağı paletinden %1$d tanesi yeniden oluşturuldu</string>
 </resources>

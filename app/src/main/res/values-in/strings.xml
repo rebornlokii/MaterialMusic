@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Nyalakan</string>
 
+    <string name="confirm">Konfirmasi</string>
+
     <string name="delete_action">Hapus</string>
+
+    <string name="dialog_cannot_undo">Tindakan ini tidak dapat dibatalkan.</string>
 
     <string name="dismiss">Tutup</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">OK</string>
 
     <string name="search">Cari</string>
+
+    <string name="working_ellipsis">Bekerja…</string>
 </resources>

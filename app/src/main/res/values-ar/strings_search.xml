@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">لا توجد أغانٍ تطابق بحثك.</string>
+
+    <string name="search_songs_by_title_artist_album">البحث حسب العنوان، أو الفنان، أو الألبوم</string>
+</resources>

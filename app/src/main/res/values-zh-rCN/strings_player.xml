@@ -82,6 +82,30 @@
 
     <string name="play_playback">播放</string>
 
+    <string name="playback_speed_custom_action">输入精确速度</string>
+
+    <string name="playback_speed_custom_error">请输入 %1$s× 至 %2$s× 之间的速度</string>
+
+    <string name="playback_speed_custom_field_label">速度</string>
+
+    <string name="playback_speed_custom_supporting">%1$s× 至 %2$s×，最多两位小数</string>
+
+    <string name="playback_speed_custom_title">精确播放速度</string>
+
+    <string name="playback_speed_decrease">降低播放速度</string>
+
+    <string name="playback_speed_description">音调保持不变。适用于播放的所有内容。</string>
+
+    <string name="playback_speed_increase">提高播放速度</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">预设</string>
+
+    <string name="playback_speed_state_description">%1$s 倍</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d 个专辑已加入队列</string>
 
     <string name="player_albums_queued_format">已加入 %1$d 个专辑（共%2$d首歌曲）</string>

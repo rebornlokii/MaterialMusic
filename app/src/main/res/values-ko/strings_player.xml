@@ -82,6 +82,30 @@
 
     <string name="play_playback">재생</string>
 
+    <string name="playback_speed_custom_action">정확한 속도 입력</string>
+
+    <string name="playback_speed_custom_error">%1$s×에서 %2$s× 사이의 속도를 입력하세요</string>
+
+    <string name="playback_speed_custom_field_label">속도</string>
+
+    <string name="playback_speed_custom_supporting">%1$s×부터 %2$s×까지, 소수점 둘째 자리까지</string>
+
+    <string name="playback_speed_custom_title">정확한 재생 속도</string>
+
+    <string name="playback_speed_decrease">재생 속도 낮추기</string>
+
+    <string name="playback_speed_description">음높이는 그대로 유지됩니다. 재생하는 모든 항목에 적용됩니다.</string>
+
+    <string name="playback_speed_increase">재생 속도 높이기</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">프리셋</string>
+
+    <string name="playback_speed_state_description">%1$s배</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">앨범 %1$d개가 대기열에 추가되었습니다</string>
 
     <string name="player_albums_queued_format">%1$d개의 앨범 대기열 추가 (%2$d곡)</string>

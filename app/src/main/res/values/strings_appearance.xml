@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Sunny Bloom</string>
 
     <string name="collage_pattern_vinyl_stack">Vinyl Stack</string>
+
+    <string name="dialog_palette_progress_format">%1$d of %2$d completed</string>
+
+    <string name="dialog_palette_regenerate_failed">Could not regenerate palette for %1$s</string>
+
+    <string name="dialog_palette_regenerated">Palette regenerated for %1$s</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">This will clear cached theme data and rebuild all palette styles for %1$d unique album arts.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">Rebuilding cached palette variants for %1$d unique album arts. This can take a while on large libraries.</string>
+
+    <string name="dialog_regenerate_palettes_title">Regenerate all album palettes?</string>
+
+    <string name="dialog_regenerating_palettes_title">Regenerating album palettes…</string>
+
+    <string name="palette_force_regenerate_subtitle">Select a song to clear cached theme data and regenerate all palette styles from the album art.</string>
+
+    <string name="palette_force_regenerate_title">Force Regenerate Album Palette</string>
+
+    <string name="palette_regenerating_progress">Regenerating palette…</string>
+
+    <string name="toast_regenerated_palettes_all">Regenerated %1$d album art palettes</string>
+
+    <string name="toast_regenerated_palettes_partial">Regenerated %1$d of %2$d album art palettes</string>
 </resources>

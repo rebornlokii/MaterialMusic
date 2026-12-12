@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Slunečný květ</string>
 
     <string name="collage_pattern_vinyl_stack">Hromádka vinylů</string>
+
+    <string name="dialog_palette_progress_format">Dokončeno: %1$d z %2$d</string>
+
+    <string name="dialog_palette_regenerate_failed">Paletu pro %1$s se nepodařilo vytvořit znovu</string>
+
+    <string name="dialog_palette_regenerated">Paleta byla vytvořena znovu pro %1$s</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Vymažou se data motivů z mezipaměti a znovu se vytvoří všechny styly palet pro %1$d různých obalů alb.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">Obnovují se varianty palet v mezipaměti pro %1$d různých obalů alb. U velké knihovny to může chvíli trvat.</string>
+
+    <string name="dialog_regenerate_palettes_title">Vytvořit znovu všechny palety obalů alb?</string>
+
+    <string name="dialog_regenerating_palettes_title">Obnovování palet obalů alb…</string>
+
+    <string name="palette_force_regenerate_subtitle">Vyberte skladbu. Data motivu v mezipaměti se vymažou a podle obalu alba se znovu vytvoří všechny styly palet.</string>
+
+    <string name="palette_force_regenerate_title">Vynutit obnovu palety alba</string>
+
+    <string name="palette_regenerating_progress">Obnovování palety…</string>
+
+    <string name="toast_regenerated_palettes_all">Obnovené palety obalů alb: %1$d</string>
+
+    <string name="toast_regenerated_palettes_partial">Obnovené palety obalů alb: %1$d z %2$d</string>
 </resources>

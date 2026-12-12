@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">Tidak ada lagu yang cocok dengan pencarian Anda.</string>
+
+    <string name="search_songs_by_title_artist_album">Cari berdasarkan judul, artis, atau album</string>
+</resources>

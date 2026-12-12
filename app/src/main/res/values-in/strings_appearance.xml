@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Mekar Cerah</string>
 
     <string name="collage_pattern_vinyl_stack">Tumpukan Vinil</string>
+
+    <string name="dialog_palette_progress_format">%1$d dari %2$d selesai</string>
+
+    <string name="dialog_palette_regenerate_failed">Tidak dapat meregenerasi palet untuk %1$s</string>
+
+    <string name="dialog_palette_regenerated">Palet diregenerasi untuk %1$s</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Ini akan membersihkan data tema yang dicache dan membangun kembali semua gaya palet untuk %1$d sampul album unik.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">Membangun kembali varian palet yang dicache untuk %1$d sampul album unik. Ini mungkin memakan waktu lama pada pustaka besar.</string>
+
+    <string name="dialog_regenerate_palettes_title">Regenerasi semua palet album?</string>
+
+    <string name="dialog_regenerating_palettes_title">Meregenerasi palet album…</string>
+
+    <string name="palette_force_regenerate_subtitle">Pilih lagu untuk membersihkan data tema yang dicache dan meregenerasi semua gaya palet dari sampul album.</string>
+
+    <string name="palette_force_regenerate_title">Paksa Regenerasi Palet Album</string>
+
+    <string name="palette_regenerating_progress">Meregenerasi palet…</string>
+
+    <string name="toast_regenerated_palettes_all">Berhasil meregenerasi %1$d palet sampul album</string>
+
+    <string name="toast_regenerated_palettes_partial">Meregenerasi %1$d dari %2$d palet sampul album</string>
 </resources>

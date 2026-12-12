@@ -85,6 +85,30 @@
 
     <string name="play_playback">Reproducir</string>
 
+    <string name="playback_speed_custom_action">Introducir velocidad exacta</string>
+
+    <string name="playback_speed_custom_error">Introduce una velocidad de %1$s× a %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Velocidad</string>
+
+    <string name="playback_speed_custom_supporting">De %1$s× a %2$s×, hasta dos decimales</string>
+
+    <string name="playback_speed_custom_title">Velocidad de reproducción exacta</string>
+
+    <string name="playback_speed_decrease">Reducir la velocidad de reproducción</string>
+
+    <string name="playback_speed_description">El tono no cambia. Se aplica a todo lo que reproduces.</string>
+
+    <string name="playback_speed_increase">Aumentar la velocidad de reproducción</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Preajustes</string>
+
+    <string name="playback_speed_state_description">velocidad %1$s×</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d álbumes añadidos a la cola</string>
 
     <string name="player_albums_queued_format">%1$d álbumes en cola (%2$d canciones)</string>

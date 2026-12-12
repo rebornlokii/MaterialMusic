@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Slnečný kvet</string>
 
     <string name="collage_pattern_vinyl_stack">Kopa platní</string>
+
+    <string name="dialog_palette_progress_format">Dokončené: %1$d z %2$d</string>
+
+    <string name="dialog_palette_regenerate_failed">Paletu pre %1$s sa nepodarilo obnoviť</string>
+
+    <string name="dialog_palette_regenerated">Paleta pre %1$s bola obnovená</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Údaje motívov z vyrovnávacej pamäte sa vymažú a všetky štýly paliet pre obaly albumov sa znova vytvoria (počet: %1$d).</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">Znova sa vytvárajú uložené varianty paliet pre obaly albumov (počet: %1$d). Pri veľkých knižniciach to môže chvíľu trvať.</string>
+
+    <string name="dialog_regenerate_palettes_title">Obnoviť všetky palety albumov?</string>
+
+    <string name="dialog_regenerating_palettes_title">Obnovujú sa palety albumov…</string>
+
+    <string name="palette_force_regenerate_subtitle">Vyberte skladbu, ktorej údaje motívu sa majú odstrániť z vyrovnávacej pamäte a všetky štýly paliet znova vytvoriť z obalu albumu.</string>
+
+    <string name="palette_force_regenerate_title">Vynútiť obnovu palety albumu</string>
+
+    <string name="palette_regenerating_progress">Paleta sa vytvára znova…</string>
+
+    <string name="toast_regenerated_palettes_all">Počet obnovených paliet obalov albumov: %1$d</string>
+
+    <string name="toast_regenerated_palettes_partial">Obnovené palety obalov albumov: %1$d z %2$d</string>
 </resources>

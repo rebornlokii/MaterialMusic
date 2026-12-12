@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">Không có bài hát nào khớp với tìm kiếm</string>
+
+    <string name="search_songs_by_title_artist_album">Tìm theo tiêu đề, nghệ sĩ hoặc album</string>
+</resources>

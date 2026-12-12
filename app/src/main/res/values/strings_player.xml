@@ -85,6 +85,31 @@
 
     <string name="play_playback">Play</string>
 
+    <string name="playback_speed_custom_action">Enter exact speed</string>
+
+    <string name="playback_speed_custom_error">Enter a speed from %1$s× to %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Speed</string>
+
+    <string name="playback_speed_custom_supporting">From %1$s× to %2$s×, up to two decimals</string>
+
+    <string name="playback_speed_custom_title">Exact playback speed</string>
+
+    <string name="playback_speed_decrease">Decrease playback speed</string>
+
+    <!-- Playback speed -->
+    <string name="playback_speed_description">Pitch stays the same. Applies to everything you play.</string>
+
+    <string name="playback_speed_increase">Increase playback speed</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Presets</string>
+
+    <string name="playback_speed_state_description">%1$s× speed</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d albums added to queue</string>
 
     <string name="player_albums_queued_format">%1$d albums queued (%2$d songs)</string>

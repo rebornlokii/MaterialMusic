@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">햇살 꽃</string>
 
     <string name="collage_pattern_vinyl_stack">레코드 더미</string>
+
+    <string name="dialog_palette_progress_format">%2$d개 중 %1$d개 완료</string>
+
+    <string name="dialog_palette_regenerate_failed">%1$s의 팔레트를 재생성할 수 없습니다</string>
+
+    <string name="dialog_palette_regenerated">%1$s의 팔레트가 재생성되었습니다</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">캐시된 테마 데이터를 지우고 %1$d개의 고유한 앨범 아트에 대해 모든 팔레트 스타일을 다시 빌드합니다.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">%1$d개의 고유한 앨범 아트에 대해 캐시된 팔레트 변형을 다시 빌드합니다. 라이브러리가 큰 경우 시간이 걸릴 수 있습니다.</string>
+
+    <string name="dialog_regenerate_palettes_title">모든 앨범 팔레트를 재생성하시겠습니까?</string>
+
+    <string name="dialog_regenerating_palettes_title">앨범 팔레트 재생성 중…</string>
+
+    <string name="palette_force_regenerate_subtitle">곡을 선택하여 캐시된 테마 데이터를 지우고 앨범 아트에서 모든 팔레트 스타일을 재생성합니다.</string>
+
+    <string name="palette_force_regenerate_title">앨범 팔레트 강제 재생성</string>
+
+    <string name="palette_regenerating_progress">팔레트 재생성 중…</string>
+
+    <string name="toast_regenerated_palettes_all">%1$d개의 앨범 아트 팔레트가 재생성되었습니다</string>
+
+    <string name="toast_regenerated_palettes_partial">%2$d개 중 %1$d개의 앨범 아트 팔레트가 재생성되었습니다</string>
 </resources>

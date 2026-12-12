@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Aç</string>
 
+    <string name="confirm">Onayla</string>
+
     <string name="delete_action">Sil</string>
+
+    <string name="dialog_cannot_undo">Bu işlem geri alınamaz.</string>
 
     <string name="dismiss">Kapat</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">Tamam</string>
 
     <string name="search">Ara</string>
+
+    <string name="working_ellipsis">Çalışıyor…</string>
 </resources>

@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Bật công tắc</string>
 
+    <string name="confirm">Xác nhận</string>
+
     <string name="delete_action">Xóa</string>
+
+    <string name="dialog_cannot_undo">Hành động này không thể hoàn tác.</string>
 
     <string name="dismiss">Bỏ qua</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">OK</string>
 
     <string name="search">Tìm kiếm</string>
+
+    <string name="working_ellipsis">Đang xử lý…</string>
 </resources>

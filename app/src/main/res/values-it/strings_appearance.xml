@@ -19,4 +19,28 @@
     <string name="collage_pattern_sunny_bloom">Fioritura solare</string>
 
     <string name="collage_pattern_vinyl_stack">Pila di vinili</string>
+
+    <string name="dialog_palette_progress_format">%1$d di %2$d completati</string>
+
+    <string name="dialog_palette_regenerate_failed">Impossibile rigenerare la palette per %1$s</string>
+
+    <string name="dialog_palette_regenerated">Palette rigenerata per %1$s</string>
+
+    <string name="dialog_regenerate_palettes_confirm_body">Questo cancellerà i dati tema in cache e ricostruirà tutti gli stili palette per %1$d copertine album uniche.</string>
+
+    <string name="dialog_regenerate_palettes_progress_body">Ricostruzione varianti palette in cache per %1$d copertine album uniche. Questo può richiedere tempo su librerie grandi.</string>
+
+    <string name="dialog_regenerate_palettes_title">Rigenerare tutte le palette album?</string>
+
+    <string name="dialog_regenerating_palettes_title">Rigenerazione palette album…</string>
+
+    <string name="palette_force_regenerate_subtitle">Seleziona un brano per cancellare i dati tema in cache e rigenerare tutti gli stili palette dalla copertina album.</string>
+
+    <string name="palette_force_regenerate_title">Forza rigenerazione palette album</string>
+
+    <string name="palette_regenerating_progress">Rigenerazione palette…</string>
+
+    <string name="toast_regenerated_palettes_all">Rigenerate %1$d palette copertine album</string>
+
+    <string name="toast_regenerated_palettes_partial">Rigenerate %1$d di %2$d palette copertine album</string>
 </resources>

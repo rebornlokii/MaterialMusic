@@ -85,6 +85,30 @@
 
     <string name="play_playback">Oynat</string>
 
+    <string name="playback_speed_custom_action">Tam hız girin</string>
+
+    <string name="playback_speed_custom_error">%1$s× ile %2$s× arasında bir hız girin</string>
+
+    <string name="playback_speed_custom_field_label">Hız</string>
+
+    <string name="playback_speed_custom_supporting">%1$s× ile %2$s× arası, en fazla iki ondalık basamak</string>
+
+    <string name="playback_speed_custom_title">Tam oynatma hızı</string>
+
+    <string name="playback_speed_decrease">Oynatma hızını azalt</string>
+
+    <string name="playback_speed_description">Ses perdesi aynı kalır. Çaldığınız her şeye uygulanır.</string>
+
+    <string name="playback_speed_increase">Oynatma hızını artır</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Ön ayarlar</string>
+
+    <string name="playback_speed_state_description">%1$s kat</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d albüm kuyruğa eklendi</string>
 
     <string name="player_albums_queued_format">%1$d albüm kuyruğa alındı (%2$d şarkı)</string>

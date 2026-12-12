@@ -18,7 +18,11 @@
 
     <string name="cd_switch_on">Switch on</string>
 
+    <string name="confirm">Confirm</string>
+
     <string name="delete_action">Delete</string>
+
+    <string name="dialog_cannot_undo">This action cannot be undone.</string>
 
     <string name="dismiss">Dismiss</string>
 
@@ -35,4 +39,6 @@
     <string name="ok">OK</string>
 
     <string name="search">Search</string>
+
+    <string name="working_ellipsis">Working…</string>
 </resources>

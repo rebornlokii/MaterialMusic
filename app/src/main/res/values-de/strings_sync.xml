@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="dialog_rebuild_database_message">Dadurch werden die lokalen Dateien aus dem MediaStore neu aufgebaut und importierte Lyrics, Favoriten und eigene Metadaten dieser Songs entfernt. Songs aus Navidrome und Jellyfin bleiben erhalten. Das lässt sich nicht rückgängig machen.</string>
+
+    <string name="dialog_rebuild_database_title">Datenbank neu aufbauen?</string>
+
     <string name="library_background_sync_cache">Cover-Cache wird bereinigt…</string>
 
     <string name="library_background_sync_cloud">Cloud-Quellen werden synchronisiert…</string>
 
     <string name="library_background_sync_lyrics">Lyrics werden gescannt…</string>
+
+    <string name="rebuild">Neu aufbauen</string>
 
     <string name="sync_complete">Sync abgeschlossen</string>
 
@@ -13,6 +19,8 @@
     <string name="sync_files_progress">%1$d von %2$d Dateien</string>
 
     <string name="sync_in_progress">Bibliothek wird synchronisiert…</string>
+
+    <string name="sync_indicator_rebuilding">Datenbank wird neu aufgebaut</string>
 
     <string name="sync_pending">Warten…</string>
 
@@ -25,4 +33,6 @@
     <string name="sync_scanning">Musikdateien werden gescannt…</string>
 
     <string name="syncing_library">Bibliothek wird synchronisiert…</string>
+
+    <string name="toast_rebuilding_database">Datenbank wird neu aufgebaut…</string>
 </resources>

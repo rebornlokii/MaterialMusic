@@ -1,57 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="backup_confirm_export_pxpl">Exportovať .pxpl</string>
-
-    <string name="backup_dialog_creating">Vytvára sa záloha</string>
-
-    <string name="backup_dialog_restoring">Obnovuje sa záloha</string>
-
-    <string name="backup_dialog_supporting_export">Vyberte, čo sa má zahrnúť do zálohy.</string>
-
-    <string name="backup_encrypt_subtitle">Chráňte súbor heslom (AES-256). Pri obnovení ho budete potrebovať.</string>
-
-    <string name="backup_encrypt_title">Zašifrovať zálohu</string>
-
-    <string name="backup_encrypted_prompt_body">Táto záloha je chránená heslom. Ak chcete pokračovať, zadajte ho.</string>
-
-    <string name="backup_encrypted_prompt_title">Zašifrovaná záloha</string>
-
-    <string name="backup_entries_will_replace">Počet položiek: %1$d · Nahradia aktuálne údaje</string>
-
-    <string name="backup_exporting">Exportuje sa</string>
-
-    <string name="backup_history_modules_line">Moduly: %1$d · v%2$s · Schéma v%3$d</string>
-
-    <string name="backup_how_body">Vyberte sekcie, exportujte súbor .pxpl a neskôr ho importujte. Obnovenie nahradí len vybrané sekcie.</string>
-
-    <string name="backup_how_title">Ako funguje zálohovanie</string>
-
-    <string name="backup_importing">Importuje sa</string>
-
-    <string name="backup_password_confirm_hint">Potvrďte heslo</string>
-
-    <string name="backup_password_hint">Heslo zálohy</string>
-
-    <string name="backup_password_mismatch">Heslá sa nezhodujú.</string>
-
-    <string name="backup_password_too_short">Použite aspoň 4 znaky.</string>
-
-    <string name="backup_sections_selected_format">Vybrané sekcie: %1$d z %2$d</string>
-
-    <string name="backup_step_format">Krok %1$d z %2$d</string>
-
-    <string name="backup_summary_all">Sú vybrané všetky sekcie.</string>
-
-    <string name="backup_summary_none">Nie sú vybrané žiadne sekcie.</string>
-
-    <string name="backup_summary_partial">Vybrané sekcie: %1$d z %2$d.</string>
-
-    <string name="backup_transfer_in_progress">Prebieha prenos…</string>
-
-    <string name="backup_unlock">Odomknúť</string>
-
-    <string name="backup_wrong_password">Nesprávne heslo. Skúste to znova.</string>
-
     <string name="cd_clear_search">Vymazať hľadaný výraz</string>
 
     <string name="cd_clear_selection">Zrušiť výber</string>
@@ -64,21 +12,7 @@
 
     <string name="cd_select_all">Vybrať všetko</string>
 
-    <string name="confirm">Potvrdiť</string>
-
     <string name="dev_test_crash_message">V možnostiach pre vývojárov sa úmyselne spustil skúšobný pád na overenie systému hlásenia pádov.</string>
-
-    <string name="dialog_cannot_undo">Túto akciu nemožno vrátiť späť.</string>
-
-    <string name="dialog_palette_progress_format">Dokončené: %1$d z %2$d</string>
-
-    <string name="dialog_palette_regenerate_failed">Paletu pre %1$s sa nepodarilo obnoviť</string>
-
-    <string name="dialog_palette_regenerated">Paleta pre %1$s bola obnovená</string>
-
-    <string name="dialog_rebuild_database_message">Databáza miestnych súborov sa znova vytvorí zo služby MediaStore. Ich importované texty, obľúbené položky a vlastné metadáta sa odstránia. Skladby z Navidrome a Jellyfinu sa zachovajú. Túto akciu nemožno vrátiť späť.</string>
-
-    <string name="dialog_rebuild_database_title">Vytvoriť databázu znova?</string>
 
     <string name="dialog_regenerate">Vytvoriť znova</string>
 
@@ -86,33 +20,11 @@
 
     <string name="dialog_regenerate_daily_mix_title">Vytvoriť nový denný mix?</string>
 
-    <string name="dialog_regenerate_palettes_confirm_body">Údaje motívov z vyrovnávacej pamäte sa vymažú a všetky štýly paliet pre obaly albumov sa znova vytvoria (počet: %1$d).</string>
-
-    <string name="dialog_regenerate_palettes_progress_body">Znova sa vytvárajú uložené varianty paliet pre obaly albumov (počet: %1$d). Pri veľkých knižniciach to môže chvíľu trvať.</string>
-
-    <string name="dialog_regenerate_palettes_title">Obnoviť všetky palety albumov?</string>
-
     <string name="dialog_regenerate_stats_body">Vyrovnávacia pamäť štatistík sa vymaže a štatistiky sa prepočítajú podľa histórie v databáze.</string>
 
     <string name="dialog_regenerate_stats_title">Prepočítať štatistiky?</string>
 
-    <string name="dialog_regenerating_palettes_title">Obnovujú sa palety albumov…</string>
-
     <string name="dialog_reset_lyrics_title">Odstrániť importované texty?</string>
-
-    <string name="import_backup_hint">Vyberte súbor zálohy .pxpl. V nasledujúcom kroku vyberiete sekcie, ktoré sa majú obnoviť.</string>
-
-    <string name="import_backup_toolbar_title">Importovať zálohu</string>
-
-    <string name="import_browse_file">Vyhľadať súbor</string>
-
-    <string name="import_inspecting">Kontroluje sa…</string>
-
-    <string name="import_no_recent_subtitle">Tu sa zobrazia predtým importované zálohy.</string>
-
-    <string name="import_no_recent_title">Žiadne nedávne zálohy</string>
-
-    <string name="import_recent_backups">Nedávne zálohy</string>
 
     <string name="label_disabled">Zakázané</string>
 
@@ -121,38 +33,6 @@
     <string name="label_off">Vypnuté</string>
 
     <string name="label_on">Zapnuté</string>
-
-    <string name="palette_force_regenerate_subtitle">Vyberte skladbu, ktorej údaje motívu sa majú odstrániť z vyrovnávacej pamäte a všetky štýly paliet znova vytvoriť z obalu albumu.</string>
-
-    <string name="palette_force_regenerate_title">Vynútiť obnovu palety albumu</string>
-
-    <string name="palette_regenerating_progress">Paleta sa vytvára znova…</string>
-
-    <string name="playback_speed_custom_action">Zadať presnú rýchlosť</string>
-
-    <string name="playback_speed_custom_error">Zadajte rýchlosť od %1$s× do %2$s×</string>
-
-    <string name="playback_speed_custom_field_label">Rýchlosť</string>
-
-    <string name="playback_speed_custom_supporting">Od %1$s× do %2$s×, najviac dve desatinné miesta</string>
-
-    <string name="playback_speed_custom_title">Presná rýchlosť prehrávania</string>
-
-    <string name="playback_speed_decrease">Znížiť rýchlosť prehrávania</string>
-
-    <string name="playback_speed_description">Výška tónu sa nemení. Platí pre všetko, čo prehráte.</string>
-
-    <string name="playback_speed_increase">Zvýšiť rýchlosť prehrávania</string>
-
-    <string name="playback_speed_presets">Predvoľby</string>
-
-    <string name="playback_speed_state_description">Rýchlosť %1$s×</string>
-
-    <string name="rebuild">Vytvoriť znova</string>
-
-    <string name="search_no_songs_match">Vyhľadávaniu nezodpovedajú žiadne skladby.</string>
-
-    <string name="search_songs_by_title_artist_album">Hľadať podľa názvu, interpreta alebo albumu</string>
 
     <string name="setcat_about_meloa_subtitle">Verzia aplikácie, autori a ďalšie informácie.</string>
 
@@ -616,8 +496,6 @@
 
     <string name="settings_top_bar_title">Nastavenia</string>
 
-    <string name="sync_indicator_rebuilding">Databáza sa vytvára znova</string>
-
     <string name="tab_home">Domov</string>
 
     <string name="toast_daily_mix_regeneration_started">Spustilo sa vytváranie denného mixu</string>
@@ -626,123 +504,5 @@
 
     <string name="toast_library_sync_finished">Synchronizácia knižnice je hotová</string>
 
-    <string name="toast_rebuilding_database">Databáza sa vytvára znova…</string>
-
-    <string name="toast_regenerated_palettes_all">Počet obnovených paliet obalov albumov: %1$d</string>
-
-    <string name="toast_regenerated_palettes_partial">Obnovené palety obalov albumov: %1$d z %2$d</string>
-
     <string name="toast_stats_regeneration_started">Spustil sa prepočet štatistík</string>
-
-    <string name="updates_action_allow_installs">Povoliť inštaláciu</string>
-
-    <string name="updates_action_cancel">Zrušiť</string>
-
-    <string name="updates_action_check">Skontrolovať aktualizácie</string>
-
-    <string name="updates_action_check_again">Skontrolovať znova</string>
-
-    <string name="updates_action_dismiss">Zavrieť</string>
-
-    <string name="updates_action_install">Stiahnuť a nainštalovať</string>
-
-    <string name="updates_action_open_prompt">Otvoriť výzvu na inštaláciu</string>
-
-    <string name="updates_action_release_notes">Poznámky k vydaniu</string>
-
-    <string name="updates_action_switch">Ako prejsť na iný kanál</string>
-
-    <string name="updates_auto_check_subtitle">Raz denne skontrolovať aktualizácie a upozorniť vás, keď je niektorá k dispozícii.</string>
-
-    <string name="updates_auto_check_title">Kontrolovať automaticky</string>
-
-    <string name="updates_channel_alpha">Alfa</string>
-
-    <string name="updates_channel_alpha_description">Na GitHube sa po každej zlúčenej zmene vydá nová zostava. Môže obsahovať chyby.</string>
-
-    <string name="updates_channel_alpha_source">Alfa · GitHub</string>
-
-    <string name="updates_channel_stable">Stabilná</string>
-
-    <string name="updates_channel_stable_description">Otestované vydania zostavené a podpísané službou F-Droid.</string>
-
-    <string name="updates_channel_stable_source">Stabilná · F-Droid</string>
-
-    <string name="updates_channel_title">Kanál vydaní</string>
-
-    <string name="updates_check_row_title">Skontrolovať aktualizácie</string>
-
-    <string name="updates_error_check">Nepodarilo sa pripojiť k aktualizačnému serveru. Skontrolujte pripojenie a skúste to znova.</string>
-
-    <string name="updates_error_download">Sťahovanie zlyhalo. Skúste to znova.</string>
-
-    <string name="updates_error_install">Android nedokázal nainštalovať aktualizáciu.</string>
-
-    <string name="updates_error_invalid_apk">Stiahnutý súbor nie je aktualizáciou tejto aplikácie.</string>
-
-    <string name="updates_error_not_newer">Stiahnutá zostava nie je novšia ako nainštalovaná.</string>
-
-    <string name="updates_error_nothing_published">Pre toto zariadenie zatiaľ na tomto kanáli nevyšla žiadna zostava.</string>
-
-    <string name="updates_installed_version">Nainštalovaná verzia: %1$s</string>
-
-    <string name="updates_notification_channel">Aktualizácie aplikácie</string>
-
-    <string name="updates_notification_confirm_text">Ťuknutím potvrďte inštaláciu.</string>
-
-    <string name="updates_notification_confirm_title">Dokončite aktualizáciu aplikácie Meloa</string>
-
-    <string name="updates_notification_text">Meloa %1$s je pripravený na inštaláciu.</string>
-
-    <string name="updates_notification_title">Je dostupná aktualizácia</string>
-
-    <string name="updates_settings_subtitle">Kontrola verzie a kanál vydaní</string>
-
-    <string name="updates_status_available">Je dostupná verzia %1$s.</string>
-
-    <string name="updates_status_checking">Kontrolujú sa aktualizácie…</string>
-
-    <string name="updates_status_confirm">V systémovej výzve potvrďte inštaláciu verzie %1$s.</string>
-
-    <string name="updates_status_downloading">Sťahuje sa %1$s…</string>
-
-    <string name="updates_status_downloading_progress">Sťahuje sa %1$s… %2$d %%</string>
-
-    <string name="updates_status_idle">Zistite, či je k dispozícii novšia zostava.</string>
-
-    <string name="updates_status_installing">Inštaluje sa %1$s…</string>
-
-    <string name="updates_status_permission">Povoľte aplikácii Meloa inštalovať aplikácie, aby sa dokončila aktualizácia na verziu %1$s.</string>
-
-    <string name="updates_status_reinstall">Verzia %1$s je na kanáli %2$s. Na zmenu kanála treba aplikáciu preinštalovať.</string>
-
-    <string name="updates_status_reinstall_signature">Verziu %1$s nemožno nainštalovať cez aktuálnu zostavu, pretože je podpísaná iným kľúčom alebo používa iný názov balíka (napríklad ladiaca zostava).</string>
-
-    <string name="updates_status_up_to_date">Máte najnovšiu zostavu z kanála %1$s.</string>
-
-    <string name="updates_switch_action_backup">Zálohovať</string>
-
-    <string name="updates_switch_action_close">Zavrieť</string>
-
-    <string name="updates_switch_action_download">Stiahnuť APK</string>
-
-    <string name="updates_switch_action_open_fdroid">Otvoriť stránku F-Droid</string>
-
-    <string name="updates_switch_action_uninstall">Odinštalovať</string>
-
-    <string name="updates_switch_dialog_body">Stabilné zostavy pochádzajú z F-Droidu, alfa zostavy z GitHubu. Sú podpísané rôznymi kľúčmi, preto v Androide nemožno jednu aktualizovať druhou. Odinštalovaním sa vymažú údaje aplikácie, najprv si preto vytvorte zálohu.</string>
-
-    <string name="updates_switch_dialog_title">Vyžaduje sa preinštalovanie</string>
-
-    <string name="updates_switch_step_backup">1. Vytvorte zálohu a uložte súbor mimo aplikácie.</string>
-
-    <string name="updates_switch_step_download_alpha">2. Stiahnite súbor APK verzie %1$s.</string>
-
-    <string name="updates_switch_step_download_stable">2. Ak ešte nemáte F-Droid, nainštalujte ho a otvorte v ňom Meloa.</string>
-
-    <string name="updates_switch_step_uninstall">3. Odinštalujte túto aplikáciu, nainštalujte novú zostavu a obnovte zálohu.</string>
-
-    <string name="updates_title">Aktualizácie</string>
-
-    <string name="working_ellipsis">Spracúva sa…</string>
 </resources>

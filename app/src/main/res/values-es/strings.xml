@@ -16,7 +16,11 @@
 
     <string name="cd_switch_on">Activar</string>
 
+    <string name="confirm">Confirmar</string>
+
     <string name="delete_action">Eliminar</string>
+
+    <string name="dialog_cannot_undo">Esta acción no se puede deshacer.</string>
 
     <string name="dismiss">Descartar</string>
 
@@ -33,4 +37,6 @@
     <string name="ok">Aceptar</string>
 
     <string name="search">Buscar</string>
+
+    <string name="working_ellipsis">Trabajando…</string>
 </resources>

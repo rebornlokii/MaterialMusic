@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">Nessun brano corrisponde alla tua ricerca.</string>
+
+    <string name="search_songs_by_title_artist_album">Cerca per titolo, artista o album</string>
+</resources>

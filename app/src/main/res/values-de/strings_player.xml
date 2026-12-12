@@ -85,6 +85,30 @@
 
     <string name="play_playback">Abspielen</string>
 
+    <string name="playback_speed_custom_action">Genaue Geschwindigkeit eingeben</string>
+
+    <string name="playback_speed_custom_error">Gib eine Geschwindigkeit von %1$s× bis %2$s× ein</string>
+
+    <string name="playback_speed_custom_field_label">Geschwindigkeit</string>
+
+    <string name="playback_speed_custom_supporting">Von %1$s× bis %2$s×, bis zu zwei Nachkommastellen</string>
+
+    <string name="playback_speed_custom_title">Genaue Wiedergabegeschwindigkeit</string>
+
+    <string name="playback_speed_decrease">Wiedergabegeschwindigkeit verringern</string>
+
+    <string name="playback_speed_description">Die Tonhöhe bleibt gleich. Gilt für alles, was du abspielst.</string>
+
+    <string name="playback_speed_increase">Wiedergabegeschwindigkeit erhöhen</string>
+
+    <string name="playback_speed_multiplier_suffix">×</string>
+
+    <string name="playback_speed_presets">Presets</string>
+
+    <string name="playback_speed_state_description">%1$s-fach</string>
+
+    <string name="playback_speed_value">%1$s×</string>
+
     <string name="player_albums_added_to_queue_format">%1$d Alben zur Queue hinzugefügt</string>
 
     <string name="player_albums_queued_format">%1$d Alben in der Queue (%2$d Songs)</string>

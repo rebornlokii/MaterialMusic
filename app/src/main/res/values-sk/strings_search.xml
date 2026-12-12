@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_no_songs_match">Vyhľadávaniu nezodpovedajú žiadne skladby.</string>
+
+    <string name="search_songs_by_title_artist_album">Hľadať podľa názvu, interpreta alebo albumu</string>
+</resources>

@@ -89,6 +89,26 @@
 
     <string name="play_playback">Přehrát</string>
 
+    <string name="playback_speed_custom_action">Zadat přesnou rychlost</string>
+
+    <string name="playback_speed_custom_error">Zadejte rychlost od %1$s× do %2$s×</string>
+
+    <string name="playback_speed_custom_field_label">Rychlost</string>
+
+    <string name="playback_speed_custom_supporting">Od %1$s× do %2$s×, nejvýše dvě desetinná místa</string>
+
+    <string name="playback_speed_custom_title">Přesná rychlost přehrávání</string>
+
+    <string name="playback_speed_decrease">Zpomalit přehrávání</string>
+
+    <string name="playback_speed_description">Výška tónu zůstane stejná. Platí pro vše, co přehráváte.</string>
+
+    <string name="playback_speed_increase">Zrychlit přehrávání</string>
+
+    <string name="playback_speed_presets">Předvolby</string>
+
+    <string name="playback_speed_state_description">Rychlost %1$s×</string>
+
     <string name="player_albums_added_to_queue_format">Do fronty přidáno alb: %1$d</string>
 
     <string name="player_albums_queued_format">Ve frontě: %1$d alb (skladeb: %2$d)</string>
