@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">Uygulama Sürümü</string>
+
+    <string name="backup_cd_clear_selection">Seçimi temizle</string>
+
+    <string name="backup_cd_select_all">Tümünü seç</string>
+
     <string name="backup_confirm_export_pxpl">.pxpl Olarak Dışa Aktar</string>
+
+    <string name="backup_created">Oluşturulma</string>
+
+    <string name="backup_details">Yedek Ayrıntıları</string>
+
+    <string name="backup_device">Cihaz</string>
 
     <string name="backup_dialog_creating">Yedek Oluşturuluyor</string>
 
@@ -15,6 +27,8 @@
     <string name="backup_encrypted_prompt_body">Bu yedek bir şifreyle korunuyor. Devam etmek için şifreyi girin.</string>
 
     <string name="backup_encrypted_prompt_title">Şifrelenmiş yedek</string>
+
+    <string name="backup_entries_replace_current">%1$d öge · Mevcut verilerin yerine geçecek</string>
 
     <string name="backup_entries_will_replace">%1$d öge · Mevcut verilerin yerine geçecek</string>
 
@@ -34,6 +48,8 @@
 
     <string name="backup_manifest_schema_v">v%1$d</string>
 
+    <string name="backup_modules_selected">%2$d modülden %1$d tanesi seçildi</string>
+
     <string name="backup_password_confirm_hint">Şifreyi onaylayın</string>
 
     <string name="backup_password_hint">Yedek şifresi</string>
@@ -50,6 +66,14 @@
 
     <string name="backup_progress_starting_task">Geri yükleme görevi başlatılıyor.</string>
 
+    <string name="backup_restore_modules">Modülleri Geri Yükle</string>
+
+    <string name="backup_restore_selected">Seçilenleri Geri Yükle</string>
+
+    <string name="backup_restoring">Geri yükleniyor</string>
+
+    <string name="backup_schema">Şema</string>
+
     <string name="backup_sections_selected_format">%2$d bölümden %1$d tanesi seçildi</string>
 
     <string name="backup_step_format">Adım %1$d / %2$d</string>
@@ -61,6 +85,10 @@
     <string name="backup_summary_partial">%2$d bölümden %1$d tanesi seçildi.</string>
 
     <string name="backup_transfer_in_progress">Aktarım devam ediyor…</string>
+
+    <string name="backup_transfer_progress">Aktarım devam ediyor…</string>
+
+    <string name="backup_unknown">Bilinmeyen</string>
 
     <string name="backup_unlock">Kilidi aç</string>
 

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">Версия приложения</string>
+
+    <string name="backup_cd_clear_selection">Сбросить выбор</string>
+
+    <string name="backup_cd_select_all">Выбрать всё</string>
+
     <string name="backup_confirm_export_pxpl">Экспорт .pxpl</string>
+
+    <string name="backup_created">Создано</string>
+
+    <string name="backup_details">Сведения о резервной копии</string>
+
+    <string name="backup_device">Устройство</string>
 
     <string name="backup_dialog_creating">Создание резервной копии</string>
 
@@ -15,6 +27,8 @@
     <string name="backup_encrypted_prompt_body">Эта резервная копия защищена паролем. Введите его, чтобы продолжить.</string>
 
     <string name="backup_encrypted_prompt_title">Зашифрованная резервная копия</string>
+
+    <string name="backup_entries_replace_current">%1$d записей · Текущие данные будут заменены</string>
 
     <string name="backup_entries_will_replace">%1$d записей · Текущие данные будут заменены</string>
 
@@ -34,6 +48,8 @@
 
     <string name="backup_manifest_schema_v">v%1$d</string>
 
+    <string name="backup_modules_selected">Выбрано модулей: %1$d из %2$d</string>
+
     <string name="backup_password_confirm_hint">Подтвердите пароль</string>
 
     <string name="backup_password_hint">Пароль резервной копии</string>
@@ -50,6 +66,14 @@
 
     <string name="backup_progress_starting_task">Запуск задачи восстановления.</string>
 
+    <string name="backup_restore_modules">Модули восстановления</string>
+
+    <string name="backup_restore_selected">Восстановить выбранное</string>
+
+    <string name="backup_restoring">Восстановление</string>
+
+    <string name="backup_schema">Схема</string>
+
     <string name="backup_sections_selected_format">Выбрано разделов: %1$d из %2$d</string>
 
     <string name="backup_step_format">Шаг %1$d из %2$d</string>
@@ -61,6 +85,10 @@
     <string name="backup_summary_partial">Выбрано разделов: %1$d из %2$d.</string>
 
     <string name="backup_transfer_in_progress">Выполняется передача…</string>
+
+    <string name="backup_transfer_progress">Выполняется передача…</string>
+
+    <string name="backup_unknown">Неизвестно</string>
 
     <string name="backup_unlock">Разблокировать</string>
 

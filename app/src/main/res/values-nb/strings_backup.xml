@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">App-versjon</string>
+
+    <string name="backup_cd_clear_selection">Tøm valg</string>
+
+    <string name="backup_cd_select_all">Velg alle</string>
+
     <string name="backup_confirm_export_pxpl">Eksporter .pxpl</string>
+
+    <string name="backup_created">Opprettet</string>
+
+    <string name="backup_details">Detaljer om sikkerhetskopi</string>
+
+    <string name="backup_device">Enhet</string>
 
     <string name="backup_dialog_creating">Oppretter sikkerhetskopi</string>
 
@@ -15,6 +27,8 @@
     <string name="backup_encrypted_prompt_body">Denne sikkerhetskopien er beskyttet med et passord. Skriv det inn for å fortsette.</string>
 
     <string name="backup_encrypted_prompt_title">Kryptert sikkerhetskopi</string>
+
+    <string name="backup_entries_replace_current">%1$d oppføringer · Vil erstatte gjeldende data</string>
 
     <string name="backup_entries_will_replace">%1$d oppføringer · Vil erstatte gjeldende data</string>
 
@@ -34,6 +48,8 @@
 
     <string name="backup_manifest_schema_v">v%1$d</string>
 
+    <string name="backup_modules_selected">%1$d av %2$d moduler valgt</string>
+
     <string name="backup_password_confirm_hint">Bekreft passord</string>
 
     <string name="backup_password_hint">Passord for sikkerhetskopi</string>
@@ -50,6 +66,14 @@
 
     <string name="backup_progress_starting_task">Starter gjenopprettingsoppgave.</string>
 
+    <string name="backup_restore_modules">Gjenopprett moduler</string>
+
+    <string name="backup_restore_selected">Gjenopprett valgte</string>
+
+    <string name="backup_restoring">Gjenoppretter</string>
+
+    <string name="backup_schema">Skjema</string>
+
     <string name="backup_sections_selected_format">%1$d av %2$d seksjoner valgt</string>
 
     <string name="backup_step_format">Trinn %1$d av %2$d</string>
@@ -61,6 +85,10 @@
     <string name="backup_summary_partial">Valgt %1$d av %2$d seksjoner.</string>
 
     <string name="backup_transfer_in_progress">Overføring pågår…</string>
+
+    <string name="backup_transfer_progress">Overføring pågår…</string>
+
+    <string name="backup_unknown">Ukjent</string>
 
     <string name="backup_unlock">Lås opp</string>
 

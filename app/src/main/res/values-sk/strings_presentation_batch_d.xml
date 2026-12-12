@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">Aktualizovať</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">Zbaliť %1$s</string>
-
-    <string name="presentation_batch_d_cd_expand_title">Rozbaliť %1$s</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">Otvoriť album %1$s</string>
-
-    <string name="presentation_batch_d_cd_play_title">Prehrať %1$s</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">Prehrať skladby interpreta náhodne</string>
-
-    <string name="presentation_batch_d_change_photo">Zmeniť fotografiu</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">Upraviť obrázok interpreta</string>
 
     <string name="presentation_batch_d_loading">Načítava sa…</string>
 
@@ -41,8 +29,6 @@
     <string name="presentation_batch_d_mashup_volume">Hlasitosť</string>
 
     <string name="presentation_batch_d_open_settings_cd">Nastavenia</string>
-
-    <string name="presentation_batch_d_reset_to_default">Obnoviť predvolené</string>
 
     <string name="presentation_batch_d_view_grid">Mriežka</string>
 

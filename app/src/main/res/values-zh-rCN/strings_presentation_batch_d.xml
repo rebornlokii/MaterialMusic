@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">更新</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">收起 %1$s</string>
-
-    <string name="presentation_batch_d_cd_expand_title">展开 %1$s</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">打开专辑 %1$s</string>
-
-    <string name="presentation_batch_d_cd_play_title">播放 %1$s</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">随机播放该艺术家</string>
-
-    <string name="presentation_batch_d_change_photo">更换图片</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">编辑艺术家封面</string>
 
     <string name="presentation_batch_d_loading">正在加载…</string>
 
@@ -43,8 +31,6 @@
     <string name="presentation_batch_d_mashup_volume">音量</string>
 
     <string name="presentation_batch_d_open_settings_cd">设置</string>
-
-    <string name="presentation_batch_d_reset_to_default">恢复默认</string>
 
     <string name="presentation_batch_d_view_grid">网格</string>
 

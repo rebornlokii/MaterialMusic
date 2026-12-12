@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">App-Version</string>
+
+    <string name="backup_cd_clear_selection">Auswahl aufheben</string>
+
+    <string name="backup_cd_select_all">Alle auswählen</string>
+
     <string name="backup_confirm_export_pxpl">.pxpl exportieren</string>
+
+    <string name="backup_created">Erstellt</string>
+
+    <string name="backup_details">Backup-Details</string>
+
+    <string name="backup_device">Gerät</string>
 
     <string name="backup_dialog_creating">Backup wird erstellt</string>
 
@@ -15,6 +27,8 @@
     <string name="backup_encrypted_prompt_body">Dieses Backup ist mit einem Passwort geschützt. Gib es ein, um fortzufahren.</string>
 
     <string name="backup_encrypted_prompt_title">Verschlüsseltes Backup</string>
+
+    <string name="backup_entries_replace_current">%1$d Einträge · aktuelle Daten werden ersetzt</string>
 
     <string name="backup_entries_will_replace">%1$d Einträge · aktuelle Daten werden ersetzt</string>
 
@@ -34,6 +48,8 @@
 
     <string name="backup_manifest_schema_v">v%1$d</string>
 
+    <string name="backup_modules_selected">%1$d von %2$d Modulen ausgewählt</string>
+
     <string name="backup_password_confirm_hint">Passwort bestätigen</string>
 
     <string name="backup_password_hint">Backup-Passwort</string>
@@ -50,6 +66,14 @@
 
     <string name="backup_progress_starting_task">Wiederherstellungsaufgabe wird gestartet.</string>
 
+    <string name="backup_restore_modules">Module wiederherstellen</string>
+
+    <string name="backup_restore_selected">Ausgewählte wiederherstellen</string>
+
+    <string name="backup_restoring">Wiederherstellen</string>
+
+    <string name="backup_schema">Schema</string>
+
     <string name="backup_sections_selected_format">%1$d von %2$d Bereichen ausgewählt</string>
 
     <string name="backup_step_format">Schritt %1$d von %2$d</string>
@@ -61,6 +85,10 @@
     <string name="backup_summary_partial">%1$d von %2$d Bereichen ausgewählt.</string>
 
     <string name="backup_transfer_in_progress">Übertragung läuft…</string>
+
+    <string name="backup_transfer_progress">Übertragung läuft…</string>
+
+    <string name="backup_unknown">Unbekannt</string>
 
     <string name="backup_unlock">Entsperren</string>
 

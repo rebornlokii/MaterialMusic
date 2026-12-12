@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">Cập nhật</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">Thu gọn %1$s</string>
-
-    <string name="presentation_batch_d_cd_expand_title">Mở rộng %1$s</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">Mở album %1$s</string>
-
-    <string name="presentation_batch_d_cd_play_title">Phát %1$s</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">Phát ngẫu nhiên nghệ sĩ</string>
-
-    <string name="presentation_batch_d_change_photo">Đổi ảnh</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">Chỉnh sửa ảnh nghệ sĩ</string>
 
     <string name="presentation_batch_d_loading">Đang tải…</string>
 
@@ -43,8 +31,6 @@
     <string name="presentation_batch_d_mashup_volume">Âm lượng</string>
 
     <string name="presentation_batch_d_open_settings_cd">Cài đặt</string>
-
-    <string name="presentation_batch_d_reset_to_default">Đặt lại về mặc định</string>
 
     <string name="presentation_batch_d_view_grid">Lưới</string>
 

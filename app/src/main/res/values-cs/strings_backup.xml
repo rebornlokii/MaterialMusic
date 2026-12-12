@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">Verze aplikace</string>
+
+    <string name="backup_cd_clear_selection">Zrušit výběr</string>
+
+    <string name="backup_cd_select_all">Vybrat vše</string>
+
     <string name="backup_confirm_export_pxpl">Exportovat .pxpl</string>
+
+    <string name="backup_created">Vytvořeno</string>
+
+    <string name="backup_details">Podrobnosti o záloze</string>
+
+    <string name="backup_device">Zařízení</string>
 
     <string name="backup_dialog_creating">Vytváření zálohy</string>
 
@@ -16,6 +28,8 @@
 
     <string name="backup_encrypted_prompt_title">Zašifrovaná záloha</string>
 
+    <string name="backup_entries_replace_current">Položek: %1$d · nahradí aktuální data</string>
+
     <string name="backup_entries_will_replace">Položek: %1$d · nahradí aktuální data</string>
 
     <string name="backup_exporting">Exportování</string>
@@ -29,6 +43,8 @@
     <string name="backup_importing">Importování</string>
 
     <string name="backup_invalid_format">Neplatná záloha: %1$s</string>
+
+    <string name="backup_modules_selected">Vybráno modulů: %1$d z %2$d</string>
 
     <string name="backup_password_confirm_hint">Potvrdit heslo</string>
 
@@ -46,6 +62,14 @@
 
     <string name="backup_progress_starting_task">Spouštění obnovení.</string>
 
+    <string name="backup_restore_modules">Obnovit moduly</string>
+
+    <string name="backup_restore_selected">Obnovit vybrané</string>
+
+    <string name="backup_restoring">Obnovování</string>
+
+    <string name="backup_schema">Schéma</string>
+
     <string name="backup_sections_selected_format">Vybráno sekcí: %1$d z %2$d</string>
 
     <string name="backup_step_format">Krok %1$d z %2$d</string>
@@ -57,6 +81,10 @@
     <string name="backup_summary_partial">Vybráno sekcí: %1$d z %2$d.</string>
 
     <string name="backup_transfer_in_progress">Probíhá přenos…</string>
+
+    <string name="backup_transfer_progress">Probíhá přenos…</string>
+
+    <string name="backup_unknown">Neznámé</string>
 
     <string name="backup_unlock">Odemknout</string>
 

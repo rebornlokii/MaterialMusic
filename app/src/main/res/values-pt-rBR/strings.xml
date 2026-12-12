@@ -62,8 +62,6 @@
 
     <string name="ok">OK</string>
 
-    <string name="presentation_batch_d_cd_open_album_title">Abrir álbum %1$s</string>
-
     <string name="queue_name_all_songs_shuffled">Todas as músicas (ordem aleatória)</string>
 
     <string name="queue_name_liked_songs">Músicas favoritas</string>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="backup_app_version">Phiên bản ứng dụng</string>
+
+    <string name="backup_cd_clear_selection">Bỏ chọn tất cả</string>
+
+    <string name="backup_cd_select_all">Chọn tất cả</string>
+
     <string name="backup_confirm_export_pxpl">Xuất tệp sao lưu .pxpl</string>
+
+    <string name="backup_created">Ngày tạo</string>
+
+    <string name="backup_details">Chi tiết bản sao lưu</string>
+
+    <string name="backup_device">Thiết bị</string>
 
     <string name="backup_dialog_creating">Đang tạo bản sao lưu…</string>
 
@@ -15,6 +27,8 @@
     <string name="backup_encrypted_prompt_body">Vui lòng nhập mật khẩu để mở khóa và khôi phục bản sao lưu này.</string>
 
     <string name="backup_encrypted_prompt_title">Bản sao lưu đã được mã hóa</string>
+
+    <string name="backup_entries_replace_current">%1$d mục · Sẽ thay thế dữ liệu hiện có</string>
 
     <string name="backup_entries_will_replace">%1$d mục · Sẽ thay thế dữ liệu hiện tại</string>
 
@@ -34,6 +48,8 @@
 
     <string name="backup_manifest_schema_v">v%1$d</string>
 
+    <string name="backup_modules_selected">Đã chọn %1$d trên %2$d mục</string>
+
     <string name="backup_password_confirm_hint">Xác nhận mật khẩu</string>
 
     <string name="backup_password_hint">Mật khẩu</string>
@@ -50,6 +66,14 @@
 
     <string name="backup_progress_starting_task">Đang bắt đầu sao lưu…</string>
 
+    <string name="backup_restore_modules">Các mục khôi phục</string>
+
+    <string name="backup_restore_selected">Khôi phục các mục đã chọn</string>
+
+    <string name="backup_restoring">Đang khôi phục dữ liệu…</string>
+
+    <string name="backup_schema">Cấu trúc (Schema)</string>
+
     <string name="backup_sections_selected_format">%1$d / %2$d mục đã chọn</string>
 
     <string name="backup_step_format">Bước %1$d / %2$d</string>
@@ -61,6 +85,10 @@
     <string name="backup_summary_partial">Đã chọn %1$d trên %2$d mục.</string>
 
     <string name="backup_transfer_in_progress">Đang xử lý dữ liệu…</string>
+
+    <string name="backup_transfer_progress">Tiến độ truyền dữ liệu</string>
+
+    <string name="backup_unknown">Chưa có thông tin</string>
 
     <string name="backup_unlock">Mở khóa</string>
 

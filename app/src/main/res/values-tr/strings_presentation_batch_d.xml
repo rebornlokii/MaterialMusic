@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">Güncelle</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">%1$s Daralt</string>
-
-    <string name="presentation_batch_d_cd_expand_title">%1$s Genişlet</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">%1$s albümünü aç</string>
-
-    <string name="presentation_batch_d_cd_play_title">%1$s Oynat</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">Sanatçıyı karışık çal</string>
-
-    <string name="presentation_batch_d_change_photo">Fotoğrafı değiştir</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">Sanatçı resmini düzenle</string>
 
     <string name="presentation_batch_d_loading">Yükleniyor…</string>
 
@@ -43,8 +31,6 @@
     <string name="presentation_batch_d_mashup_volume">Ses</string>
 
     <string name="presentation_batch_d_open_settings_cd">Ayarlar</string>
-
-    <string name="presentation_batch_d_reset_to_default">Varsayılana sıfırla</string>
 
     <string name="presentation_batch_d_view_grid">Izgara</string>
 

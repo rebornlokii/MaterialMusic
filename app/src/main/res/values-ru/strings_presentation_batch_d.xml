@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">Обновить</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">Свернуть %1$s</string>
-
-    <string name="presentation_batch_d_cd_expand_title">Развернуть %1$s</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">Открыть альбом %1$s</string>
-
-    <string name="presentation_batch_d_cd_play_title">Воспроизвести %1$s</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">Перемешать треки исполнителя</string>
-
-    <string name="presentation_batch_d_change_photo">Изменить фото</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">Изменить изображение исполнителя</string>
 
     <string name="presentation_batch_d_loading">Загрузка…</string>
 
@@ -43,8 +31,6 @@
     <string name="presentation_batch_d_mashup_volume">Громкость</string>
 
     <string name="presentation_batch_d_open_settings_cd">Настройки</string>
-
-    <string name="presentation_batch_d_reset_to_default">Сбросить по умолчанию</string>
 
     <string name="presentation_batch_d_view_grid">Сетка</string>
 

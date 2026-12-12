@@ -2,19 +2,7 @@
 <resources>
     <string name="presentation_batch_d_action_update">Mettre à jour</string>
 
-    <string name="presentation_batch_d_cd_collapse_title">Réduire %1$s</string>
-
-    <string name="presentation_batch_d_cd_expand_title">Développer %1$s</string>
-
-    <string name="presentation_batch_d_cd_open_album_title">Ouvrir l\'album %1$s</string>
-
-    <string name="presentation_batch_d_cd_play_title">Lire %1$s</string>
-
     <string name="presentation_batch_d_cd_shuffle_play_artist">Lecture aléatoire de l\'artiste</string>
-
-    <string name="presentation_batch_d_change_photo">Changer la photo</string>
-
-    <string name="presentation_batch_d_edit_artist_image_cd">Modifier l\'image de l\'artiste</string>
 
     <string name="presentation_batch_d_loading">Chargement…</string>
 
@@ -43,8 +31,6 @@
     <string name="presentation_batch_d_mashup_volume">Volume</string>
 
     <string name="presentation_batch_d_open_settings_cd">Paramètres</string>
-
-    <string name="presentation_batch_d_reset_to_default">Réinitialiser par défaut</string>
 
     <string name="presentation_batch_d_view_grid">Grille</string>
 
