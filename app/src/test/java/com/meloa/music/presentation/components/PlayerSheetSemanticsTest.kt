@@ -207,9 +207,9 @@ class PlayerSheetSemanticsTest {
         val FORMAT_ARG = Regex("""%\d+\$[a-z]""")
         val RESOURCE_ID_SAFE = Regex("[a-z_]+")
 
-        const val COMPONENTS_DIR = "com/material/music/presentation/components"
+        const val COMPONENTS_DIR = "com/meloa/music/presentation/components"
         const val BENCHMARK_SOURCE =
-            "src/main/java/com/material/music/baselineprofile/PlayerSheetAnimationBenchmarks.kt"
+            "src/main/java/com/meloa/music/baselineprofile/PlayerSheetAnimationBenchmarks.kt"
 
         /** A label or TalkBack text given as an English literal: `contentDesc = "Shuffle"`, `isX -> "Loading…"`. */
         val HARDCODED_LABEL = Regex(

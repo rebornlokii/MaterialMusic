@@ -98,8 +98,8 @@ class MusicServiceTemporaryForegroundSourceTest {
     private fun sourceFile(relativePath: String): File {
         val workingDirectory = File(System.getProperty("user.dir") ?: ".")
         return sequenceOf(
-            File(workingDirectory, "src/main/java/com/material/music/$relativePath"),
-            File(workingDirectory, "app/src/main/java/com/material/music/$relativePath"),
+            File(workingDirectory, "src/main/java/com/meloa/music/$relativePath"),
+            File(workingDirectory, "app/src/main/java/com/meloa/music/$relativePath"),
         ).firstOrNull(File::isFile)
             ?: error("Could not locate source $relativePath from $workingDirectory")
     }
