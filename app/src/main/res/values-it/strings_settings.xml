@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Reimpostare testi importati?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Scansione completa</string>
+
     <string name="label_disabled">Disabilitato</string>
 
     <string name="label_enabled">Abilitato</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Spento</string>
 
     <string name="label_on">Attivo</string>
+
+    <string name="rebuild_database">Ricostruisci database</string>
+
+    <string name="refresh_library_subtitle">Scansiona l\'intera libreria per file nuovi e modificati.</string>
+
+    <string name="refresh_library_title">Aggiorna libreria</string>
 
     <string name="setcat_about_meloa_subtitle">Versione app, crediti e altro.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Sincronizzazione libreria completata</string>
 
     <string name="toast_stats_regeneration_started">Rigenerazione statistiche avviata</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

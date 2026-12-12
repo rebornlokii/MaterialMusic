@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Сбросить импортированные тексты?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Полное сканирование</string>
+
     <string name="label_disabled">Отключено</string>
 
     <string name="label_enabled">Включено</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Выкл.</string>
 
     <string name="label_on">Вкл.</string>
+
+    <string name="rebuild_database">Пересоздать базу данных</string>
+
+    <string name="refresh_library_subtitle">Сканировать медиатеку на наличие новых и изменённых файлов.</string>
+
+    <string name="refresh_library_title">Обновить медиатеку</string>
 
     <string name="setcat_about_meloa_subtitle">Версия приложения, авторы и др.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Синхронизация медиатеки завершена</string>
 
     <string name="toast_stats_regeneration_started">Пересоздание статистики начато</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

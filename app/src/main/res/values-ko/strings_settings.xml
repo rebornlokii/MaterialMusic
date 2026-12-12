@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">가져온 가사를 초기화하시겠습니까?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">전체 재스캔</string>
+
     <string name="label_disabled">비활성화됨</string>
 
     <string name="label_enabled">활성화됨</string>
@@ -33,6 +37,12 @@
     <string name="label_off">꺼짐</string>
 
     <string name="label_on">켜짐</string>
+
+    <string name="rebuild_database">데이터베이스 다시 구축</string>
+
+    <string name="refresh_library_subtitle">새 파일 및 수정된 파일을 찾기 위해 전체 라이브러리를 스캔합니다.</string>
+
+    <string name="refresh_library_title">라이브러리 새로고침</string>
 
     <string name="setcat_about_meloa_subtitle">앱 버전, 제작진 등.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">라이브러리 동기화 완료</string>
 
     <string name="toast_stats_regeneration_started">통계 재생성 시작됨</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

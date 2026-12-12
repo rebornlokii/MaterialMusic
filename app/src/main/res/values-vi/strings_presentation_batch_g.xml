@@ -456,37 +456,7 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Thư mục</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">Tùy chọn lời bài hát</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">Tĩnh</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">Đã đồng bộ</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1fgi</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0gi</string>
-
     <string name="presentation_batch_g_no">Không</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">Xóa</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">Ghim</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">Đổi tên</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">Bỏ ghim</string>
-
-    <string name="presentation_batch_g_presets_empty">Chưa có cài đặt sẵn tùy chỉnh nào.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">Cài đặt sẵn đã lưu</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">Ảnh đại diện</string>
 
@@ -639,12 +609,6 @@ Dấu gạch chéo ngược (\) có thể dùng để thoát ký tự phân tác
     <string name="presentation_batch_g_stats_track_concentration_subtitle">Mức độ tập trung vào các bài hát hàng đầu</string>
 
     <string name="presentation_batch_g_stats_week_label">Tuần %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">Phát nhạc từ tài khoản đám mây của bạn</string>
-
-    <string name="presentation_batch_g_streaming_title">Phát trực tuyến đám mây</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">Bản gỡ lỗi (Debug)</string>
 

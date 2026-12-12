@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">بث الموسيقى مباشرة من حساباتك السحابية</string>
+
+    <string name="streaming_title">البث السحابي</string>
+
     <string name="toast_added_to_queue">تمت الإضافة إلى قائمة الانتظار</string>
 
     <string name="toast_playing_next">سيتم التشغيل تالياً</string>

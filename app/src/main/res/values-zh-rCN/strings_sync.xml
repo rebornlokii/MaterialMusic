@@ -24,9 +24,31 @@
 
     <string name="sync_pending">等待中…</string>
 
+    <string name="sync_percent">%1$d%%</string>
+
+    <string name="sync_phase_cleaning_cache">清理专辑封面缓存</string>
+
+    <string name="sync_phase_completing">完成同步</string>
+
+    <string name="sync_phase_preparing">准备同步</string>
+
+    <string name="sync_phase_processing_tracks">处理曲目</string>
+
+    <string name="sync_phase_reading_mediastore">读取媒体存储</string>
+
+    <string name="sync_phase_saving_db">保存至数据库</string>
+
+    <string name="sync_phase_scanning_lrc">扫描歌词文件</string>
+
+    <string name="sync_phase_syncing_cloud">同步云端数据源</string>
+
     <string name="sync_preparing_library">正在准备曲库…</string>
 
     <string name="sync_processing">正在处理文件…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d%%（%3$d/%4$d）</string>
+
+    <string name="sync_progress_indeterminate">%1$s…</string>
 
     <string name="sync_scanned_count">已扫描 %1$d / %2$d 首歌曲</string>
 

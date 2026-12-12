@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Bersihkan</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Radius Sudut</string>
-
     <string name="presentation_batch_b_more_options">Opsi Lainnya</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Cocokkan sudut bentuk navbar dengan sudut fisik perangkat Anda untuk tampilan yang mulus.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Sesuaikan Radius Sudut</string>
 
     <string name="presentation_batch_b_reorder">Urutkan ulang</string>
 

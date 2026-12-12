@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Tøm</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Hjørneradius</string>
-
     <string name="presentation_batch_b_more_options">Flere alternativer</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Match NavBar-hjørnene med enhetens fysiske hjørner for et sømløst utseende.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Juster hjørneradius</string>
 
     <string name="presentation_batch_b_reorder">Endre rekkefølge</string>
 

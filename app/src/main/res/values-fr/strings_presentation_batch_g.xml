@@ -604,37 +604,7 @@ La barre oblique inverse (\) permet d\'échapper les délimiteurs de caractères
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Dossiers</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">Options des paroles</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">Statiques</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">Synchronisées</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1fs</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0s</string>
-
     <string name="presentation_batch_g_no">Non</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">Supprimer</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">Épingler</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">Renommer</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">Désépingler</string>
-
-    <string name="presentation_batch_g_presets_empty">Aucun préréglage personnalisé enregistré pour le moment.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">Préréglages enregistrés</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">?</string>
 
@@ -787,12 +757,6 @@ La barre oblique inverse (\) permet d\'échapper les délimiteurs de caractères
     <string name="presentation_batch_g_stats_track_concentration_subtitle">Comment votre temps d\'écoute est réparti sur vos titres préférés.</string>
 
     <string name="presentation_batch_g_stats_week_label">Semaine %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">Diffusez de la musique depuis vos comptes cloud</string>
-
-    <string name="presentation_batch_g_streaming_title">Streaming Cloud</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">Débogage</string>
 

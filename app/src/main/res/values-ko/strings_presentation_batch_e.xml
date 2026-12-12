@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">숨겨짐</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">기본값으로 초기화</string>
-
-    <string name="presentation_batch_e_cd_visible">표시됨</string>
-
     <string name="presentation_batch_e_deselect_all">모두 선택 해제</string>
-
-    <string name="presentation_batch_e_manage_presets_title">프리셋 관리</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">드래그하여 순서 변경 • 눈 아이콘을 눌러 표시/숨기기</string>
-
-    <string name="presentation_batch_e_reset_presets_message">프리셋 순서와 표시 여부가 기본값으로 복원됩니다. 계속하시겠습니까?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">프리셋 초기화</string>
 </resources>

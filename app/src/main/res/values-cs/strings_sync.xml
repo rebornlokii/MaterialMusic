@@ -24,9 +24,29 @@
 
     <string name="sync_pending">Čekání…</string>
 
+    <string name="sync_percent">%1$d %%</string>
+
+    <string name="sync_phase_cleaning_cache">Čištění mezipaměti obalů alb</string>
+
+    <string name="sync_phase_completing">Dokončování synchronizace</string>
+
+    <string name="sync_phase_preparing">Příprava synchronizace</string>
+
+    <string name="sync_phase_processing_tracks">Zpracování skladeb</string>
+
+    <string name="sync_phase_reading_mediastore">Čtení z MediaStore</string>
+
+    <string name="sync_phase_saving_db">Ukládání do databáze</string>
+
+    <string name="sync_phase_scanning_lrc">Hledání souborů s texty</string>
+
+    <string name="sync_phase_syncing_cloud">Synchronizace cloudových zdrojů</string>
+
     <string name="sync_preparing_library">Příprava knihovny…</string>
 
     <string name="sync_processing">Zpracování souborů…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d %% (%3$d/%4$d)</string>
 
     <string name="sync_scanned_count">Prohledané skladby: %1$d z %2$d</string>
 

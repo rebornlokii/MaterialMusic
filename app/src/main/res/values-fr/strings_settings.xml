@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Réinitialiser les paroles importées ?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Analyse complète</string>
+
     <string name="label_disabled">Désactivé</string>
 
     <string name="label_enabled">Activé</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Désactivé</string>
 
     <string name="label_on">Activé</string>
+
+    <string name="rebuild_database">Reconstruire la base de données</string>
+
+    <string name="refresh_library_subtitle">Analyser toute la bibliothèque à la recherche de fichiers nouveaux et modifiés.</string>
+
+    <string name="refresh_library_title">Actualiser la bibliothèque</string>
 
     <string name="setcat_about_meloa_subtitle">Version de l\'application, crédits, etc.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Synchronisation de la bibliothèque terminée</string>
 
     <string name="toast_stats_regeneration_started">Régénération des statistiques démarrée</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

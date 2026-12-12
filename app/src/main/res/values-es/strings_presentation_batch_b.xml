@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Limpiar</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Radio de esquina</string>
-
     <string name="presentation_batch_b_more_options">Más opciones</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Haz coincidir las esquinas de la barra de navegación con las esquinas físicas de tu dispositivo para un aspecto impecable.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Ajustar radio de esquinas</string>
 
     <string name="presentation_batch_b_reorder">Reordenar</string>
 

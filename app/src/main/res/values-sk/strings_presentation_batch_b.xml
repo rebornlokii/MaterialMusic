@@ -4,13 +4,7 @@
 
     <string name="presentation_batch_b_clear">Vymazať</string>
 
-    <string name="presentation_batch_b_corner_radius_label">Zaoblenie rohov</string>
-
     <string name="presentation_batch_b_more_options">Ďalšie možnosti</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Prispôsobte zaoblenie navigačnej lišty rohom zariadenia, aby spolu ladili.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Upraviť zaoblenie rohov</string>
 
     <string name="presentation_batch_b_reorder">Zmeniť poradie</string>
 

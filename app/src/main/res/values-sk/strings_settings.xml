@@ -26,6 +26,8 @@
 
     <string name="dialog_reset_lyrics_title">Odstrániť importované texty?</string>
 
+    <string name="full_rescan">Úplné prehľadanie</string>
+
     <string name="label_disabled">Zakázané</string>
 
     <string name="label_enabled">Povolené</string>
@@ -33,6 +35,12 @@
     <string name="label_off">Vypnuté</string>
 
     <string name="label_on">Zapnuté</string>
+
+    <string name="rebuild_database">Vytvoriť databázu znova</string>
+
+    <string name="refresh_library_subtitle">Vyhľadať nové a zmenené súbory v celej knižnici.</string>
+
+    <string name="refresh_library_title">Obnoviť knižnicu</string>
 
     <string name="setcat_about_meloa_subtitle">Verzia aplikácie, autori a ďalšie informácie.</string>
 

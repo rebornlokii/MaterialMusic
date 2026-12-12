@@ -604,37 +604,7 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">폴더</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">가사 옵션</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">정적</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">동기화됨</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1f초</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0초</string>
-
     <string name="presentation_batch_g_no">아니요</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">삭제</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">고정</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">이름 변경</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">고정 해제</string>
-
-    <string name="presentation_batch_g_presets_empty">저장된 사용자 지정 프리셋이 없습니다.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">저장된 프리셋</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 
@@ -787,12 +757,6 @@
     <string name="presentation_batch_g_stats_track_concentration_subtitle">감상 시간이 상위 트랙들에 어떻게 분포되어 있는지 보여줍니다.</string>
 
     <string name="presentation_batch_g_stats_week_label">%1$d주차</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">클라우드 계정에서 음악 스트리밍</string>
-
-    <string name="presentation_batch_g_streaming_title">클라우드 스트리밍</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">디버그</string>
 

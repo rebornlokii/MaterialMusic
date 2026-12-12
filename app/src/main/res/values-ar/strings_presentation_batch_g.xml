@@ -604,37 +604,7 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">المجلدات</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">خيارات كلمات الأغاني</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">ثابتة</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">متزامنة</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.٥</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.١</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.٥</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.١</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1f ث</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">٠ ثانية</string>
-
     <string name="presentation_batch_g_no">لا</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">حذف</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">تثبيت</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">إعادة تسمية</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">إلغاء التثبيت</string>
-
-    <string name="presentation_batch_g_presets_empty">لم يتم حفظ تفضيلات مخصصة بعد.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">التفضيلات المسبقة المحفوظة</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 
@@ -787,12 +757,6 @@
     <string name="presentation_batch_g_stats_track_concentration_subtitle">كيفية توزيع وقت استماعك على المسارات الأعلى لديك.</string>
 
     <string name="presentation_batch_g_stats_week_label">الأسبوع %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">بث الموسيقى مباشرة من حساباتك السحابية</string>
-
-    <string name="presentation_batch_g_streaming_title">البث السحابي</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">تصحيح</string>
 

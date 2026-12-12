@@ -24,9 +24,31 @@
 
     <string name="sync_pending">In attesa…</string>
 
+    <string name="sync_percent">%1$d%%</string>
+
+    <string name="sync_phase_cleaning_cache">Pulizia della cache delle copertine in corso</string>
+
+    <string name="sync_phase_completing">Completamento della sincronizzazione in corso</string>
+
+    <string name="sync_phase_preparing">Preparazione sincronizzazione</string>
+
+    <string name="sync_phase_processing_tracks">Elaborazione tracce in corso</string>
+
+    <string name="sync_phase_reading_mediastore">Lettura di MediaStore</string>
+
+    <string name="sync_phase_saving_db">Salvataggio nel database in corso</string>
+
+    <string name="sync_phase_scanning_lrc">Scansione dei file di testo in corso</string>
+
+    <string name="sync_phase_syncing_cloud">Sincronizzazione delle sorgenti cloud in corso</string>
+
     <string name="sync_preparing_library">Preparazione della libreria…</string>
 
     <string name="sync_processing">Elaborazione file in corso…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
+
+    <string name="sync_progress_indeterminate">%1$s…</string>
 
     <string name="sync_scanned_count">Scansionati %1$d di %2$d brani</string>
 

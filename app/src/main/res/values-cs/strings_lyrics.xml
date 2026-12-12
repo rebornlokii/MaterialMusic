@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Zarovnat text doprava</string>
 
+    <string name="cd_refresh_lyrics">Aktualizovat texty skladeb</string>
+
+    <string name="exp_blur_strength">Síla rozostření</string>
+
+    <string name="exp_blur_strength_subtitle">Upravte intenzitu rozostření.</string>
+
+    <string name="exp_blur_strength_value">%1$.1f×</string>
+
+    <string name="exp_lyric_blur_subtitle">Rozostří neaktivní řádky textu.</string>
+
+    <string name="exp_lyric_blur_title">Rozostření textu skladby</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Text skladby se nepodařilo stáhnout</string>
 
     <string name="failed_to_search_for_lyrics">Text skladby se nepodařilo vyhledat</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Zobrazí doprovodné vokály menším písmem pod hlavním řádkem</string>
 
     <string name="lyrics_background_vocals_title">Doprovodné vokály</string>
+
+    <string name="lyrics_cd_options">Možnosti textu skladby</string>
 
     <string name="lyrics_copied">Text skladby byl zkopírován do schránky</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Řádek byl zkopírován do schránky</string>
 
+    <string name="lyrics_mode_static">Statický</string>
+
+    <string name="lyrics_mode_synced">Synchronizovaný</string>
+
     <string name="lyrics_more_adjust_sync">Upravit časování</string>
 
     <string name="lyrics_more_alignment">Zarovnání</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Text skladby se nenašel</string>
 
+    <string name="lyrics_offset_minus_half">−0,5</string>
+
+    <string name="lyrics_offset_minus_point_one">−0,1</string>
+
+    <string name="lyrics_offset_plus_half">+0,5</string>
+
+    <string name="lyrics_offset_plus_point_one">+0,1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1f s</string>
+
+    <string name="lyrics_offset_zero">0 s</string>
+
     <string name="lyrics_provided_by">Zdroj textu:</string>
 
     <string name="lyrics_remote_disabled">Online texty skladeb jsou v nastavení vypnuté.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Chyba serveru (kód %d). Zkuste to později.</string>
 
     <string name="no_lyrics_to_save">Není k dispozici žádný text k uložení</string>
+
+    <string name="refresh_lyrics_processing">Zpracované skladby: %1$d z %2$d</string>
+
+    <string name="refresh_lyrics_subtitle">Automaticky stáhne texty všech skladeb z LRCLIB.</string>
+
+    <string name="refresh_lyrics_title">Aktualizovat texty skladeb</string>
 
     <string name="reset_imported_lyrics">Odstranit importované texty skladeb</string>
 

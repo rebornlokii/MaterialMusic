@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">클라우드 계정에서 음악 스트리밍</string>
+
+    <string name="streaming_title">클라우드 스트리밍</string>
+
     <string name="toast_added_to_queue">대기열에 추가됨</string>
 
     <string name="toast_playing_next">다음에 재생됨</string>

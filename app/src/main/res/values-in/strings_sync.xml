@@ -24,9 +24,31 @@
 
     <string name="sync_pending">Menunggu…</string>
 
+    <string name="sync_percent">%1$d%%</string>
+
+    <string name="sync_phase_cleaning_cache">Membersihkan cache sampul album</string>
+
+    <string name="sync_phase_completing">Menyelesaikan sinkronisasi</string>
+
+    <string name="sync_phase_preparing">Mempersiapkan sinkronisasi</string>
+
+    <string name="sync_phase_processing_tracks">Memproses lagu</string>
+
+    <string name="sync_phase_reading_mediastore">Membaca MediaStore</string>
+
+    <string name="sync_phase_saving_db">Menyimpan ke database</string>
+
+    <string name="sync_phase_scanning_lrc">Memindai file lirik</string>
+
+    <string name="sync_phase_syncing_cloud">Menyinkronkan sumber cloud</string>
+
     <string name="sync_preparing_library">Mempersiapkan pustaka Anda…</string>
 
     <string name="sync_processing">Memproses file…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
+
+    <string name="sync_progress_indeterminate">%1$s…</string>
 
     <string name="sync_scanned_count">Memindai %1$d dari %2$d lagu</string>
 

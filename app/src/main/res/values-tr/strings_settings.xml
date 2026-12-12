@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">İçe aktarılan şarkı sözleri sıfırlansın mı?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Tam Yeniden Tarama</string>
+
     <string name="label_disabled">Devre Dışı</string>
 
     <string name="label_enabled">Etkin</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Kapalı</string>
 
     <string name="label_on">Açık</string>
+
+    <string name="rebuild_database">Veri Tabanını Yeniden Oluştur</string>
+
+    <string name="refresh_library_subtitle">Yeni ve değiştirilmiş dosyalar için kitaplığın tamamını tarayın.</string>
+
+    <string name="refresh_library_title">Kitaplığı Yenile</string>
 
     <string name="setcat_about_meloa_subtitle">Uygulama sürümü, katkıda bulunanlar ve daha fazlası.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Kitaplık senkronizasyonu tamamlandı</string>
 
     <string name="toast_stats_regeneration_started">İstatistikleri yeniden oluşturma işlemi başlatıldı</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

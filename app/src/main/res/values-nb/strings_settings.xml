@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Nullstill importerte sangtekster?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Full reskanning</string>
+
     <string name="label_disabled">Deaktivert</string>
 
     <string name="label_enabled">Aktivert</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Av</string>
 
     <string name="label_on">På</string>
+
+    <string name="rebuild_database">Gjenoppbygg database</string>
+
+    <string name="refresh_library_subtitle">Skann hele biblioteket etter nye og endrede filer.</string>
+
+    <string name="refresh_library_title">Oppdater bibliotek</string>
 
     <string name="setcat_about_meloa_subtitle">App-versjon, bidragsytere med mer.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Biblioteksynkronisering fullført</string>
 
     <string name="toast_stats_regeneration_started">Regenerering av statistikk startet</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

@@ -604,37 +604,7 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Папки</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">Параметры текста песни</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">Статический</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">Синхронизированный</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1fс</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0с</string>
-
     <string name="presentation_batch_g_no">Нет</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">Удалить</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">Закрепить</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">Переименовать</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">Открепить</string>
-
-    <string name="presentation_batch_g_presets_empty">Пользовательские пресеты ещё не сохранены.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">Сохранённые пресеты</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 
@@ -787,12 +757,6 @@
     <string name="presentation_batch_g_stats_track_concentration_subtitle">Как распределяется время прослушивания между вашими самыми популярными треками.</string>
 
     <string name="presentation_batch_g_stats_week_label">Неделя %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">Слушайте музыку из своих облачных аккаунтов</string>
-
-    <string name="presentation_batch_g_streaming_title">Облачный стриминг</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">Отладочная</string>
 

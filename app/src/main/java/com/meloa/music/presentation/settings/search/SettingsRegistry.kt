@@ -150,8 +150,8 @@ object SettingsRegistry {
             SettingSpec(
                 id = "library_refresh",
                 itemKey = "item_library_refresh",
-                titleRes = R.string.presentation_batch_f_refresh_library_title,
-                subtitleRes = R.string.presentation_batch_f_refresh_library_subtitle,
+                titleRes = R.string.refresh_library_title,
+                subtitleRes = R.string.refresh_library_subtitle,
                 category = SettingsCategory.LIBRARY,
                 subscreenRoute = Screen.SettingsCategory.createRoute("library"),
                 type = SettingType.ACTION,
@@ -307,8 +307,8 @@ object SettingsRegistry {
             SettingSpec(
                 id = "lyrics_animated_blur",
                 itemKey = "item_lyrics_animated_blur",
-                titleRes = R.string.presentation_batch_f_exp_lyric_blur_title,
-                subtitleRes = R.string.presentation_batch_f_exp_lyric_blur_subtitle,
+                titleRes = R.string.exp_lyric_blur_title,
+                subtitleRes = R.string.exp_lyric_blur_subtitle,
                 category = SettingsCategory.PLAYBACK,
                 subscreenRoute = Screen.LyricsSettings.createRoute(),
                 type = SettingType.SWITCH,

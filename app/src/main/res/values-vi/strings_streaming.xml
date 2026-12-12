@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Bảng điều khiển Subsonic</string>
 
+    <string name="streaming_subtitle">Phát nhạc từ tài khoản đám mây của bạn</string>
+
+    <string name="streaming_title">Phát trực tuyến đám mây</string>
+
     <string name="toast_added_to_queue">Đã thêm vào hàng đợi</string>
 
     <string name="toast_playing_next">Sẽ phát tiếp theo</string>

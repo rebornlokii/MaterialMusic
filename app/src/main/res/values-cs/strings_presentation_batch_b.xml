@@ -4,13 +4,7 @@
 
     <string name="presentation_batch_b_clear">Vymazat</string>
 
-    <string name="presentation_batch_b_corner_radius_label">Zaoblení rohů</string>
-
     <string name="presentation_batch_b_more_options">Další možnosti</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Přizpůsobte zaoblení navigační lišty rohům zařízení, aby vzhled působil jednotně.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Upravit zaoblení rohů</string>
 
     <string name="presentation_batch_b_reorder">Změnit pořadí</string>
 

@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Cancella</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Raggio angoli</string>
-
     <string name="presentation_batch_b_more_options">Altre opzioni</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Abbina gli angoli della barra di navigazione con quelli del tuo dispositivo per un aspetto senza soluzione di continuità.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Regola raggio angoli</string>
 
     <string name="presentation_batch_b_reorder">Riordina</string>
 

@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">가사 오른쪽 정렬</string>
 
+    <string name="cd_refresh_lyrics">가사 새로고침</string>
+
+    <string name="exp_blur_strength">블러 강도</string>
+
+    <string name="exp_blur_strength_subtitle">블러 효과의 강도를 조정합니다.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">비활성 가사에 피사체 심도 블러를 적용합니다.</string>
+
+    <string name="exp_lyric_blur_title">가사 블러 효과</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">원격 서버에서 가사를 가져오지 못했습니다</string>
 
     <string name="failed_to_search_for_lyrics">가사 검색 실패</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">배경 보컬을 본 가사 아래에 작은 글씨로 표시합니다</string>
 
     <string name="lyrics_background_vocals_title">배경 보컬</string>
+
+    <string name="lyrics_cd_options">가사 옵션</string>
 
     <string name="lyrics_copied">가사가 클립보드에 복사되었습니다</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">가사 한 줄이 클립보드에 복사되었습니다</string>
 
+    <string name="lyrics_mode_static">정적</string>
+
+    <string name="lyrics_mode_synced">동기화됨</string>
+
     <string name="lyrics_more_adjust_sync">동기화 조정</string>
 
     <string name="lyrics_more_alignment">정렬</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">가사를 찾을 수 없음</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1f초</string>
+
+    <string name="lyrics_offset_zero">0초</string>
+
     <string name="lyrics_provided_by">가사 제공:</string>
 
     <string name="lyrics_remote_disabled">설정에서 온라인 가사가 비활성화되어 있습니다.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">서버 오류(코드 %d)가 발생했습니다. 나중에 다시 시도해 주세요.</string>
 
     <string name="no_lyrics_to_save">저장할 가사가 없습니다</string>
+
+    <string name="refresh_lyrics_processing">곡 %1$d / %2$d 처리 중</string>
+
+    <string name="refresh_lyrics_subtitle">lrclib을 사용하여 모든 곡의 가사를 자동으로 가져옵니다.</string>
+
+    <string name="refresh_lyrics_title">가사 새로고침</string>
 
     <string name="reset_imported_lyrics">가져온 가사 초기화</string>
 

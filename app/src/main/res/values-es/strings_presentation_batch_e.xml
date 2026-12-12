@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Oculto</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Restablecer valores por defecto</string>
-
-    <string name="presentation_batch_e_cd_visible">Visible</string>
-
     <string name="presentation_batch_e_deselect_all">Deseleccionar todo</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Gestionar preajustes</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Arrastra para reordenar • Toca el ojo para mostrar u ocultar</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Se restaurará el orden y la visibilidad predeterminados de los preajustes. ¿Continuar?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Restablecer preajustes</string>
 </resources>

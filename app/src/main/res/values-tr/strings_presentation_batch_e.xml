@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Gizli</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Varsayılana sıfırla</string>
-
-    <string name="presentation_batch_e_cd_visible">Görünür</string>
-
     <string name="presentation_batch_e_deselect_all">Tüm seçimi kaldır</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Ön ayarları yönet</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Yeniden sıralamak için sürükleyin • Göstermek veya gizlemek için göze dokunun</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Bu işlem, varsayılan ön ayar sırasını ve görünürlüğünü geri yükleyecektir. Devam edilsin mi?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Ön ayarları sıfırla</string>
 </resources>

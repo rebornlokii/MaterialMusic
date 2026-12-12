@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">Diffusez de la musique depuis vos comptes cloud</string>
+
+    <string name="streaming_title">Streaming Cloud</string>
+
     <string name="toast_added_to_queue">Ajouté à la file d\'attente</string>
 
     <string name="toast_playing_next">Passera ensuite</string>

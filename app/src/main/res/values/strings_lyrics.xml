@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Align lyrics right</string>
 
+    <string name="cd_refresh_lyrics">Refresh lyrics</string>
+
+    <string name="exp_blur_strength">Blur Strength</string>
+
+    <string name="exp_blur_strength_subtitle">Adjust the intensity of the blur effect.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Applies a depth-of-field blur to inactive lyrics.</string>
+
+    <string name="exp_lyric_blur_title">Lyric Blur Effect</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Failed to fetch lyrics from remote</string>
 
     <string name="failed_to_search_for_lyrics">Failed to search for lyrics</string>
@@ -29,6 +41,8 @@
     <string name="lyrics_background_vocals_subtitle">Show backing vocals in smaller text under the main line</string>
 
     <string name="lyrics_background_vocals_title">Background vocals</string>
+
+    <string name="lyrics_cd_options">Lyrics options</string>
 
     <!-- Shown below Android 13, which confirms clipboard writes itself -->
     <string name="lyrics_copied">Lyrics copied to clipboard</string>
@@ -64,6 +78,10 @@
 
     <string name="lyrics_line_copied">Line copied to clipboard</string>
 
+    <string name="lyrics_mode_static">Static</string>
+
+    <string name="lyrics_mode_synced">Synced</string>
+
     <string name="lyrics_more_adjust_sync">Adjust sync</string>
 
     <string name="lyrics_more_alignment">Alignment</string>
@@ -93,6 +111,18 @@
 
     <string name="lyrics_not_found">Lyrics not found</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fs</string>
+
+    <string name="lyrics_offset_zero">0s</string>
+
     <string name="lyrics_provided_by">Lyrics provided by</string>
 
     <string name="lyrics_remote_disabled">Online lyrics are disabled in settings.</string>
@@ -104,6 +134,12 @@
     <string name="lyrics_server_error">Server error (code %d). Please try again later.</string>
 
     <string name="no_lyrics_to_save">No lyrics available to save</string>
+
+    <string name="refresh_lyrics_processing">Processing %1$d of %2$d songs</string>
+
+    <string name="refresh_lyrics_subtitle">Automatically fetch lyrics for all songs using lrclib.</string>
+
+    <string name="refresh_lyrics_title">Refresh Lyrics</string>
 
     <string name="reset_imported_lyrics">Reset imported lyrics</string>
 

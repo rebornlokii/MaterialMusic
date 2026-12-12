@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Скрытый</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Сбросить по умолчанию</string>
-
-    <string name="presentation_batch_e_cd_visible">Видимый</string>
-
     <string name="presentation_batch_e_deselect_all">Снять выделение</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Управление пресетами</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Перетащите для изменения порядка • Нажмите на глаз, чтобы показать или скрыть</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Это восстановит порядок и видимость пресетов по умолчанию. Продолжить?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Сбросить пресеты</string>
 </resources>

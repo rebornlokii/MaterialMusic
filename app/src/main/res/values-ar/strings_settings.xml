@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">إعادة تعيين كلمات الأغاني المستوردة؟</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">إعادة فحص كاملة</string>
+
     <string name="label_disabled">مُعطل</string>
 
     <string name="label_enabled">مُمكن</string>
@@ -33,6 +37,12 @@
     <string name="label_off">معطل</string>
 
     <string name="label_on">مفعل</string>
+
+    <string name="rebuild_database">إعادة بناء قاعدة البيانات</string>
+
+    <string name="refresh_library_subtitle">فحص المكتبة بأكملها بحثاً عن الملفات الجديدة والمعدلة.</string>
+
+    <string name="refresh_library_title">تحديث المكتبة</string>
 
     <string name="setcat_about_meloa_subtitle">إصدار التطبيق، الحقوق والمساهمين، والمزيد.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">انتهت مزامنة المكتبة</string>
 
     <string name="toast_stats_regeneration_started">بدأت عملية إعادة توليد الإحصائيات</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

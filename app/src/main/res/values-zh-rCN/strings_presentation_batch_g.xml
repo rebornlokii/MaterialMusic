@@ -604,37 +604,7 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">文件夹</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">歌词选项</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">静态歌词</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">同步歌词</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−0.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−0.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+0.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+0.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1f 秒</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0秒</string>
-
     <string name="presentation_batch_g_no">否</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">删除</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">置顶</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">重命名</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">取消置顶</string>
-
-    <string name="presentation_batch_g_presets_empty">暂无保存的自定义预设。</string>
-
-    <string name="presentation_batch_g_presets_saved_title">已保存预设</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">？</string>
 
@@ -787,12 +757,6 @@
     <string name="presentation_batch_g_stats_track_concentration_subtitle">你的收听时长在热门曲目之间的分布情况。</string>
 
     <string name="presentation_batch_g_stats_week_label">第 %1$d 周</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">从你的云端账号播放音乐</string>
-
-    <string name="presentation_batch_g_streaming_title">云端串流</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">调试版</string>
 

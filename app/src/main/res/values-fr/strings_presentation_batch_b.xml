@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Effacer</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Rayon des coins</string>
-
     <string name="presentation_batch_b_more_options">Plus d\'options</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Faites correspondre les angles de la barre de navigation avec les angles physiques de votre appareil pour un rendu uniforme.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Ajuster le rayon des angles</string>
 
     <string name="presentation_batch_b_reorder">Réorganiser</string>
 

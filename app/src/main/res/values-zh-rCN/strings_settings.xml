@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">确定重置导入歌词？</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">完整重新扫描</string>
+
     <string name="label_disabled">已禁用</string>
 
     <string name="label_enabled">已启用</string>
@@ -33,6 +37,12 @@
     <string name="label_off">关闭</string>
 
     <string name="label_on">开启</string>
+
+    <string name="rebuild_database">重建数据库</string>
+
+    <string name="refresh_library_subtitle">扫描整个音乐库，查找新增与修改过的文件。</string>
+
+    <string name="refresh_library_title">刷新音乐库</string>
 
     <string name="setcat_about_meloa_subtitle">版本、致谢等更多信息</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">曲库同步完成</string>
 
     <string name="toast_stats_regeneration_started">开始重建播放统计</string>
+
+    <string name="unknown_short">？</string>
 </resources>

@@ -24,9 +24,31 @@
 
     <string name="sync_pending">انتظار…</string>
 
+    <string name="sync_percent">%1$d%%</string>
+
+    <string name="sync_phase_cleaning_cache">جاري تنظيف ذاكرة التخزين المؤقت لأغلفة الألبومات</string>
+
+    <string name="sync_phase_completing">جاري إتمام المزامنة</string>
+
+    <string name="sync_phase_preparing">جاري تحضير المزامنة</string>
+
+    <string name="sync_phase_processing_tracks">جاري معالجة المسارات</string>
+
+    <string name="sync_phase_reading_mediastore">جاري قراءة مخزن الوسائط (MediaStore)</string>
+
+    <string name="sync_phase_saving_db">جاري الحفظ في قاعدة البيانات</string>
+
+    <string name="sync_phase_scanning_lrc">جاري فحص ملفات كلمات الأغاني (LRC)</string>
+
+    <string name="sync_phase_syncing_cloud">جاري مزامنة المصادر السحابية</string>
+
     <string name="sync_preparing_library">جاري تحضير مكتبتك…</string>
 
     <string name="sync_processing">جاري معالجة الملفات…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
+
+    <string name="sync_progress_indeterminate">%1$s…</string>
 
     <string name="sync_scanned_count">تم فحص %1$d من أصل %2$d أغنية</string>
 

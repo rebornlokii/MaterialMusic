@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">从你的云端账号播放音乐</string>
+
+    <string name="streaming_title">云端串流</string>
+
     <string name="toast_added_to_queue">已加入播放队列</string>
 
     <string name="toast_playing_next">将在下一首播放</string>

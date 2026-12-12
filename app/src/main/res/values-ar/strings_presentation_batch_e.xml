@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">مخفي</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">إعادة تعيين للوضع الافتراضي</string>
-
-    <string name="presentation_batch_e_cd_visible">مرئي</string>
-
     <string name="presentation_batch_e_deselect_all">إلغاء تحديد الكل</string>
-
-    <string name="presentation_batch_e_manage_presets_title">إدارة الإعدادات المسبقة</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">اسحب لإعادة الترتيب • انقر على أيقونة العين للإظهار أو الإخفاء</string>
-
-    <string name="presentation_batch_e_reset_presets_message">سيؤدي هذا إلى استعادة الترتيب الافتراضي وظهور الإعدادات المسبقة. هل تريد المتابعة؟</string>
-
-    <string name="presentation_batch_e_reset_presets_title">إعادة تعيين الإعدادات المسبقة</string>
 </resources>

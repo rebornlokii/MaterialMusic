@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">مسح</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">نصف قطر الزوايا</string>
-
     <string name="presentation_batch_b_more_options">المزيد من الخيارات</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">قم بمطابقة زوايا شريط التنقل مع الزوايا الفيزيائية لجهازك للحصول على مظهر متناسق وانسيابي.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">ضبط نصف قطر الزوايا</string>
 
     <string name="presentation_batch_b_reorder">إعادة ترتيب</string>
 

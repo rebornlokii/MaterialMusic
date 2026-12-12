@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Lyrics rechtsbündig</string>
 
+    <string name="cd_refresh_lyrics">Lyrics aktualisieren</string>
+
+    <string name="exp_blur_strength">Blur-Stärke</string>
+
+    <string name="exp_blur_strength_subtitle">Intensität des Blur-Effekts anpassen.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Inaktive Lyrics mit Tiefenschärfe-Blur versehen.</string>
+
+    <string name="exp_lyric_blur_title">Lyrics-Blur-Effekt</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Lyrics konnten nicht geladen werden</string>
 
     <string name="failed_to_search_for_lyrics">Lyrics-Suche fehlgeschlagen</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Backing Vocals in kleinerer Schrift unter der Hauptzeile anzeigen</string>
 
     <string name="lyrics_background_vocals_title">Hintergrundgesang</string>
+
+    <string name="lyrics_cd_options">Lyrics-Optionen</string>
 
     <string name="lyrics_copied">Lyrics in die Zwischenablage kopiert</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Zeile in die Zwischenablage kopiert</string>
 
+    <string name="lyrics_mode_static">Statisch</string>
+
+    <string name="lyrics_mode_synced">Synchronisiert</string>
+
     <string name="lyrics_more_adjust_sync">Sync anpassen</string>
 
     <string name="lyrics_more_alignment">Ausrichtung</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Keine Lyrics gefunden</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fs</string>
+
+    <string name="lyrics_offset_zero">0s</string>
+
     <string name="lyrics_provided_by">Lyrics von</string>
 
     <string name="lyrics_remote_disabled">Online-Lyrics sind in den Einstellungen deaktiviert.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Serverfehler (Code %d) – später nochmal versuchen.</string>
 
     <string name="no_lyrics_to_save">Keine Lyrics zum Speichern</string>
+
+    <string name="refresh_lyrics_processing">%1$d von %2$d Songs werden verarbeitet</string>
+
+    <string name="refresh_lyrics_subtitle">Lyrics für alle Songs automatisch über lrclib laden.</string>
+
+    <string name="refresh_lyrics_title">Lyrics aktualisieren</string>
 
     <string name="reset_imported_lyrics">Lyrics zurücksetzen</string>
 

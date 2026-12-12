@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Masqué</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Réinitialiser aux valeurs par défaut</string>
-
-    <string name="presentation_batch_e_cd_visible">Visible</string>
-
     <string name="presentation_batch_e_deselect_all">Tout désélectionner</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Gérer les préréglages</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Faites glisser pour réordonner • Appuyez sur l\'œil pour afficher ou masquer</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Cela restaurera l\'ordre et la visibilité des préréglages par défaut. Continuer ?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Réinitialiser les préréglages</string>
 </resources>

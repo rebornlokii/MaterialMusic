@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Очистить</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Радиус скругления</string>
-
     <string name="presentation_batch_b_more_options">Дополнительные параметры</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Подберите радиус скругления панели навигации под физические углы устройства для более цельного внешнего вида.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Настройка скругления</string>
 
     <string name="presentation_batch_b_reorder">Изменить порядок</string>
 

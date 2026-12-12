@@ -159,7 +159,7 @@ fun HomeGradientTopBar(
                 ) {
                     Icon(
                           imageVector = Icons.Rounded.Cloud,
-                          contentDescription = stringResource(R.string.presentation_batch_g_streaming_title)
+                          contentDescription = stringResource(R.string.streaming_title)
                     )
                 }
                 FilledIconButton(

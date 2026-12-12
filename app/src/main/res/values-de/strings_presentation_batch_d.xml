@@ -16,50 +16,6 @@
 
     <string name="presentation_batch_d_edit_artist_image_cd">Künstlerbild bearbeiten</string>
 
-    <string name="presentation_batch_d_eq_band_bass">Bass</string>
-
-    <string name="presentation_batch_d_eq_band_bass_low">Bass / Tief</string>
-
-    <string name="presentation_batch_d_eq_band_high_mids">Obere Mitten</string>
-
-    <string name="presentation_batch_d_eq_band_low_mids">Untere Mitten</string>
-
-    <string name="presentation_batch_d_eq_band_mid_high">Mitten / Hoch</string>
-
-    <string name="presentation_batch_d_eq_band_treble">Höhen</string>
-
-    <string name="presentation_batch_d_eq_bass_boost">Bass Boost</string>
-
-    <string name="presentation_batch_d_eq_change_view_mode_cd">Ansichtsmodus wechseln</string>
-
-    <string name="presentation_batch_d_eq_custom_preset_cd">Eigenes Preset</string>
-
-    <string name="presentation_batch_d_eq_disable_cd">Equalizer deaktivieren</string>
-
-    <string name="presentation_batch_d_eq_edit_presets_cd">Presets bearbeiten</string>
-
-    <string name="presentation_batch_d_eq_edit_tab_title">Bearbeiten</string>
-
-    <string name="presentation_batch_d_eq_effect_not_supported">Nicht unterstützt</string>
-
-    <string name="presentation_batch_d_eq_effect_not_supported_device">Auf diesem Gerät nicht unterstützt</string>
-
-    <string name="presentation_batch_d_eq_enable_cd">Equalizer aktivieren</string>
-
-    <string name="presentation_batch_d_eq_frequency_response">Frequenzgang</string>
-
-    <string name="presentation_batch_d_eq_loudness">Lautstärke</string>
-
-    <string name="presentation_batch_d_eq_page_n">Seite %1$d</string>
-
-    <string name="presentation_batch_d_eq_presets_cd">Presets</string>
-
-    <string name="presentation_batch_d_eq_unit_hz">Hz</string>
-
-    <string name="presentation_batch_d_eq_virtualizer">Virtualizer</string>
-
-    <string name="presentation_batch_d_eq_volume">Lautstärke</string>
-
     <string name="presentation_batch_d_loading">Laden…</string>
 
     <string name="presentation_batch_d_mashup_artist_placeholder">…</string>
@@ -89,62 +45,6 @@
     <string name="presentation_batch_d_open_settings_cd">Einstellungen</string>
 
     <string name="presentation_batch_d_reset_to_default">Zurücksetzen</string>
-
-    <string name="presentation_batch_d_transition_active_status">Aktiver Status</string>
-
-    <string name="presentation_batch_d_transition_curves_subtitle">Audiokurve feinjustieren</string>
-
-    <string name="presentation_batch_d_transition_curves_title">Lautstärkekurven</string>
-
-    <string name="presentation_batch_d_transition_custom_override_body">Aktivieren, um eigene Regeln nur für diese Playlist zu setzen.</string>
-
-    <string name="presentation_batch_d_transition_custom_override_title">Eigene Überschreibung</string>
-
-    <string name="presentation_batch_d_transition_duration_subtitle_format">%1$ds Überlappung gesamt</string>
-
-    <string name="presentation_batch_d_transition_duration_title">Übergangsdauer</string>
-
-    <string name="presentation_batch_d_transition_fade_in">Fade In</string>
-
-    <string name="presentation_batch_d_transition_fade_out">Fade Out</string>
-
-    <string name="presentation_batch_d_transition_intro_global">Gilt für alle Quellen – sofern nicht von einer Playlist überschrieben.</string>
-
-    <string name="presentation_batch_d_transition_intro_playlist">Standardverhalten für diese Playlist festlegen</string>
-
-    <string name="presentation_batch_d_transition_mode_crossfade">Crossfade</string>
-
-    <string name="presentation_batch_d_transition_mode_none">Kein Übergang</string>
-
-    <string name="presentation_batch_d_transition_overlap_explanation_format">Titel überlappen sich für %1$ds</string>
-
-    <string name="presentation_batch_d_transition_reset_cd">Zurücksetzen</string>
-
-    <string name="presentation_batch_d_transition_save_cd">Speichern</string>
-
-    <string name="presentation_batch_d_transition_snackbar_saved">Änderungen gespeichert</string>
-
-    <string name="presentation_batch_d_transition_snackbar_using_global">Globale Standards werden verwendet</string>
-
-    <string name="presentation_batch_d_transition_status_custom_override">Eigene Überschreibung</string>
-
-    <string name="presentation_batch_d_transition_status_following_global">Folgt Global</string>
-
-    <string name="presentation_batch_d_transition_status_global_default">Globaler Standard</string>
-
-    <string name="presentation_batch_d_transition_status_playlist_default">Playlist-Standard</string>
-
-    <string name="presentation_batch_d_transition_style_subtitle">Wie Titel ineinander übergehen</string>
-
-    <string name="presentation_batch_d_transition_style_title">Übergangsstil</string>
-
-    <string name="presentation_batch_d_transition_title_global">Globale Übergänge</string>
-
-    <string name="presentation_batch_d_transition_title_playlist_rules">Playlist-Regeln</string>
-
-    <string name="presentation_batch_d_transition_visualizer_current">Aktueller Song</string>
-
-    <string name="presentation_batch_d_transition_visualizer_next">Nächster Song</string>
 
     <string name="presentation_batch_d_view_grid">Raster</string>
 

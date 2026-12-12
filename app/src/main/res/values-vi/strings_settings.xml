@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Đặt lại toàn bộ lời bài hát?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Quét lại toàn bộ</string>
+
     <string name="label_disabled">Đã tắt</string>
 
     <string name="label_enabled">Đã bật</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Tắt</string>
 
     <string name="label_on">Bật</string>
+
+    <string name="rebuild_database">Xây dựng lại cơ sở dữ liệu</string>
+
+    <string name="refresh_library_subtitle">Quét toàn bộ thư viện để tìm các tệp mới và đã chỉnh sửa.</string>
+
+    <string name="refresh_library_title">Làm mới thư viện</string>
 
     <string name="setcat_about_meloa_subtitle">Phiên bản, mã nguồn mở và đóng góp</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Đồng bộ thư viện hoàn tất</string>
 
     <string name="toast_stats_regeneration_started">Đang tính toán lại số liệu thống kê…</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

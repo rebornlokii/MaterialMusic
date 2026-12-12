@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="accuracy_current">Gjeldende</string>
+
+    <string name="accuracy_more_accurate">Mer nøyaktig</string>
+
+    <string name="accuracy_summary_balanced">%1$d • Balansert</string>
+
+    <string name="accuracy_summary_current">0 • Gjeldende</string>
+
+    <string name="accuracy_summary_precise">%1$d • Presis</string>
+
+    <string name="accuracy_summary_subtle">%1$d • Subtil</string>
+
+    <string name="apply">Bruk</string>
+
     <string name="collage_pattern_arrow_fanfare">Pilfanfare</string>
 
     <string name="collage_pattern_cosmic_swirl">Kosmisk virvel</string>
@@ -20,6 +34,16 @@
 
     <string name="collage_pattern_vinyl_stack">Vinylstabel</string>
 
+    <string name="color_accuracy_subtitle">0 beholder gjeldende innstilling. Høyere verdier holder seg nærmere albumkunstens dominerende fargetone.</string>
+
+    <string name="color_accuracy_title">Fargenøyaktighet</string>
+
+    <string name="colors_title">Farger</string>
+
+    <string name="corner_dp_format">%1$d dp</string>
+
+    <string name="corner_radius_label">Hjørneradius</string>
+
     <string name="dialog_palette_progress_format">%1$d av %2$d fullført</string>
 
     <string name="dialog_palette_regenerate_failed">Kunne ikke regenerere palett for %1$s</string>
@@ -34,6 +58,10 @@
 
     <string name="dialog_regenerating_palettes_title">Regenererer album-paletter…</string>
 
+    <string name="navbar_adjust_subtitle">Match NavBar-hjørnene med enhetens fysiske hjørner for et sømløst utseende.</string>
+
+    <string name="navbar_adjust_title">Juster hjørneradius</string>
+
     <string name="navigation_rail_collapse">Skjul navigasjon</string>
 
     <string name="navigation_rail_expand">Vis navigasjon</string>
@@ -42,7 +70,27 @@
 
     <string name="palette_force_regenerate_title">Tving regenerering av album-palett</string>
 
+    <string name="palette_label_expressive">Expressive</string>
+
+    <string name="palette_label_fruit_salad">Fruit Salad</string>
+
+    <string name="palette_label_tonal_spot">Tonal Spot</string>
+
+    <string name="palette_label_vibrant">Vibrant</string>
+
     <string name="palette_regenerating_progress">Regenererer palett…</string>
+
+    <string name="palette_style_expressive_desc">Dristige fargeforskyvninger og kontrast.</string>
+
+    <string name="palette_style_fruit_salad_desc">Lekne roterte aksenter.</string>
+
+    <string name="palette_style_heading">Palettstil</string>
+
+    <string name="palette_style_subtitle">Velg albumfarger for spiller-UI.</string>
+
+    <string name="palette_style_tonal_spot_desc">Balansert og rolig.</string>
+
+    <string name="palette_style_vibrant_desc">Høy metning av aksenter.</string>
 
     <string name="toast_regenerated_palettes_all">Regenererte %1$d paletter</string>
 

@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Høyrejuster tekst</string>
 
+    <string name="cd_refresh_lyrics">Oppdater sangtekster</string>
+
+    <string name="exp_blur_strength">Uskarphetsintensitet</string>
+
+    <string name="exp_blur_strength_subtitle">Juster intensiteten på uskarphetseffekten.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Bruker en dybdeskarphet-uskarphet på inaktive sangtekster.</string>
+
+    <string name="exp_lyric_blur_title">Uskarphet for sangtekst</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Kunne ikke hente sangtekster fra serveren</string>
 
     <string name="failed_to_search_for_lyrics">Kunne ikke søke etter sangtekster</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Vis bakgrunnsvokal med mindre tekst under hovedlinjen</string>
 
     <string name="lyrics_background_vocals_title">Bakgrunnsvokal</string>
+
+    <string name="lyrics_cd_options">Alternativer for tekst</string>
 
     <string name="lyrics_copied">Sangteksten er kopiert til utklippstavlen</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Linjen er kopiert til utklippstavlen</string>
 
+    <string name="lyrics_mode_static">Statisk</string>
+
+    <string name="lyrics_mode_synced">Synkronisert</string>
+
     <string name="lyrics_more_adjust_sync">Juster synkronisering</string>
 
     <string name="lyrics_more_alignment">Justering</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Sangtekster ikke funnet</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fs</string>
+
+    <string name="lyrics_offset_zero">0s</string>
+
     <string name="lyrics_provided_by">Sangtekster levert av</string>
 
     <string name="lyrics_remote_disabled">Sangtekster fra nett er slått av i innstillingene.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Serverfeil (kode %d). Vennligst prøv igjen senere.</string>
 
     <string name="no_lyrics_to_save">Ingen sangtekster tilgjengelig å lagre</string>
+
+    <string name="refresh_lyrics_processing">Behandler %1$d av %2$d sanger</string>
+
+    <string name="refresh_lyrics_subtitle">Hent sangtekster automatisk for alle sanger med lrclib.</string>
+
+    <string name="refresh_lyrics_title">Oppdater sangtekster</string>
 
     <string name="reset_imported_lyrics">Nullstill importerte sangtekster</string>
 

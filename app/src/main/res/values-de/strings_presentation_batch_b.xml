@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Löschen</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Eckenradius</string>
-
     <string name="presentation_batch_b_more_options">Weitere Optionen</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">NavBar-Ecken an die Geräteecken anpassen – für ein stimmiges Aussehen.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Eckenradius anpassen</string>
 
     <string name="presentation_batch_b_reorder">Sortieren</string>
 

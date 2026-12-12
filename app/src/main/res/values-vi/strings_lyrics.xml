@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Căn lề phải lời bài hát</string>
 
+    <string name="cd_refresh_lyrics">Làm mới lời bài hát</string>
+
+    <string name="exp_blur_strength">Độ mờ</string>
+
+    <string name="exp_blur_strength_subtitle">Điều chỉnh cường độ làm mờ nền</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Làm mờ các dòng lời bài hát không hoạt động</string>
+
+    <string name="exp_lyric_blur_title">Làm mờ nền lời bài hát</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Không thể lấy lời bài hát từ máy chủ từ xa</string>
 
     <string name="failed_to_search_for_lyrics">Không thể tìm kiếm lời bài hát</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Hiển thị phần hát bè với cỡ chữ nhỏ hơn bên dưới dòng chính</string>
 
     <string name="lyrics_background_vocals_title">Hát bè / Hát nền</string>
+
+    <string name="lyrics_cd_options">Tùy chọn lời bài hát</string>
 
     <string name="lyrics_copied">Đã sao chép lời bài hát vào bộ nhớ tạm</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Đã sao chép dòng vào bộ nhớ tạm</string>
 
+    <string name="lyrics_mode_static">Tĩnh</string>
+
+    <string name="lyrics_mode_synced">Đã đồng bộ</string>
+
     <string name="lyrics_more_adjust_sync">Điều chỉnh đồng bộ</string>
 
     <string name="lyrics_more_alignment">Căn chỉnh lề</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Không tìm thấy lời bài hát</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fgi</string>
+
+    <string name="lyrics_offset_zero">0gi</string>
+
     <string name="lyrics_provided_by">Lời bài hát cung cấp bởi</string>
 
     <string name="lyrics_remote_disabled">Lời bài hát trực tuyến đã bị tắt trong cài đặt.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Lỗi máy chủ (mã %d). Vui lòng thử lại sau.</string>
 
     <string name="no_lyrics_to_save">Không có lời bài hát nào để lưu</string>
+
+    <string name="refresh_lyrics_processing">Đang xử lý %1$d trên %2$d bài hát</string>
+
+    <string name="refresh_lyrics_subtitle">Tự động tải lời bài hát cho tất cả các bài bằng lrclib.</string>
+
+    <string name="refresh_lyrics_title">Làm mới lời bài hát</string>
 
     <string name="reset_imported_lyrics">Đặt lại lời bài hát đã nhập</string>
 

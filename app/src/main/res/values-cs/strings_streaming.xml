@@ -86,6 +86,10 @@
 
     <string name="error_share_song_format">Skladbu se nepodařilo sdílet: %1$s</string>
 
+    <string name="streaming_subtitle">Streamujte hudbu ze svých cloudových účtů</string>
+
+    <string name="streaming_title">Streamování z cloudu</string>
+
     <string name="toast_added_to_queue">Přidáno do fronty</string>
 
     <string name="toast_playing_next">Přehraje se jako další</string>

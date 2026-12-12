@@ -604,37 +604,7 @@ Mit einem Backslash (\) lassen sich Zeichen-Trennzeichen maskieren.</string>
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Ordner</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">Lyrics-Optionen</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">Statisch</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">Synchronisiert</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+.5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+.1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1fs</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0s</string>
-
     <string name="presentation_batch_g_no">Nein</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">Löschen</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">Anheften</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">Umbenennen</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">Lösen</string>
-
-    <string name="presentation_batch_g_presets_empty">Noch keine eigenen Presets gespeichert.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">Gespeicherte Presets</string>
 
     <string name="presentation_batch_g_stats_avatar_placeholder">\?</string>
 
@@ -787,12 +757,6 @@ Mit einem Backslash (\) lassen sich Zeichen-Trennzeichen maskieren.</string>
     <string name="presentation_batch_g_stats_track_concentration_subtitle">Wie sich die Hörzeit auf die Top-Titel verteilt.</string>
 
     <string name="presentation_batch_g_stats_week_label">Woche %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">Musik aus deinen Cloud-Accounts streamen</string>
-
-    <string name="presentation_batch_g_streaming_title">Cloud-Streaming</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d%%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">Debug</string>
 

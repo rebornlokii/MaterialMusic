@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Xóa</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Bán kính góc</string>
-
     <string name="presentation_batch_b_more_options">Tùy chọn khác</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Khớp các góc của thanh điều hướng với các góc bo của thiết bị để tạo cảm giác liền mạch.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Điều chỉnh bán kính góc</string>
 
     <string name="presentation_batch_b_reorder">Sắp xếp lại</string>
 

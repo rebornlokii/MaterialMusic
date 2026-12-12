@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Skjult</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Nullstill til standard</string>
-
-    <string name="presentation_batch_e_cd_visible">Synlig</string>
-
     <string name="presentation_batch_e_deselect_all">Velg bort alle</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Administrer forhåndsinnstillinger</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Dra for å endre rekkefølge • Trykk på øyet for å vise/skjule</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Dette vil gjenopprette standard rekkefølge og synlighet. Fortsette?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Nullstill forhåndsinnstillinger</string>
 </resources>

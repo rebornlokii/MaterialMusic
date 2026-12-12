@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">Bulut hesaplarınızdan müzik akışı yapın</string>
+
+    <string name="streaming_title">Bulut Akışı</string>
+
     <string name="toast_added_to_queue">Sıraya eklendi</string>
 
     <string name="toast_playing_next">Sırada oynatılacak</string>

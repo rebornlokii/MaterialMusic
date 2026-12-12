@@ -2628,7 +2628,7 @@ private fun BackupHistoryCard(
     onSelect: () -> Unit,
     onRemove: () -> Unit
 ) {
-    val unknownShort = stringResource(R.string.presentation_batch_f_unknown_short)
+    val unknownShort = stringResource(R.string.unknown_short)
     val dateText = remember(entry.createdAt) {
         val sdf = java.text.SimpleDateFormat("MMM d, yyyy 'at' h:mm a", java.util.Locale.getDefault())
         sdf.format(java.util.Date(entry.createdAt))
@@ -2687,7 +2687,7 @@ private fun BackupHistoryCard(
                     Text(
                         text = dateText +
                             if (sizeText.isNotEmpty()) {
-                                stringResource(R.string.presentation_batch_f_dot_space_suffix, sizeText)
+                                stringResource(R.string.dot_space_suffix, sizeText)
                             } else {
                                 ""
                             },

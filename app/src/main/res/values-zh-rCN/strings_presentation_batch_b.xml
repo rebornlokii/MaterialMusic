@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">清空</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">圆角半径</string>
-
     <string name="presentation_batch_b_more_options">更多选项</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">让导航栏圆角匹配设备物理圆角，实现无缝视觉效果。</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">调整圆角大小</string>
 
     <string name="presentation_batch_b_reorder">重排顺序</string>
 

@@ -24,9 +24,31 @@
 
     <string name="sync_pending">Đang chờ đồng bộ…</string>
 
+    <string name="sync_percent">%1$d%%</string>
+
+    <string name="sync_phase_cleaning_cache">Đang dọn dẹp bộ nhớ đệm ảnh bìa</string>
+
+    <string name="sync_phase_completing">Đang hoàn tất đồng bộ</string>
+
+    <string name="sync_phase_preparing">Đang chuẩn bị đồng bộ</string>
+
+    <string name="sync_phase_processing_tracks">Đang xử lý bài hát</string>
+
+    <string name="sync_phase_reading_mediastore">Đang đọc MediaStore</string>
+
+    <string name="sync_phase_saving_db">Đang lưu vào cơ sở dữ liệu</string>
+
+    <string name="sync_phase_scanning_lrc">Đang quét tệp lời bài hát</string>
+
+    <string name="sync_phase_syncing_cloud">Đang đồng bộ nguồn đám mây</string>
+
     <string name="sync_preparing_library">Đang chuẩn bị thư viện…</string>
 
     <string name="sync_processing">Đang xử lý các bài hát…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d%% (%3$d/%4$d)</string>
+
+    <string name="sync_progress_indeterminate">%1$s…</string>
 
     <string name="sync_scanned_count">Đã quét %1$d trên %2$d bài hát</string>
 

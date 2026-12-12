@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Importierte Lyrics zurücksetzen?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Vollständiger Rescan</string>
+
     <string name="label_disabled">Deaktiviert</string>
 
     <string name="label_enabled">Aktiviert</string>
@@ -33,6 +37,12 @@
     <string name="label_off">Aus</string>
 
     <string name="label_on">An</string>
+
+    <string name="rebuild_database">Datenbank neu aufbauen</string>
+
+    <string name="refresh_library_subtitle">Bibliothek auf neue und geänderte Dateien scannen.</string>
+
+    <string name="refresh_library_title">Bibliothek aktualisieren</string>
 
     <string name="setcat_about_meloa_subtitle">Version, Credits und mehr.</string>
 
@@ -499,4 +509,6 @@
     <string name="toast_library_sync_finished">Bibliothek synchronisiert</string>
 
     <string name="toast_stats_regeneration_started">Statistik-Regeneration gestartet</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

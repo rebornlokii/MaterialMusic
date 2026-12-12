@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Clear</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Corner Radius</string>
-
     <string name="presentation_batch_b_more_options">More Options</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Match the navbar shape\'s corners with your device\'s physical corners for a seamless look.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Adjust Corner Radius</string>
 
     <string name="presentation_batch_b_reorder">Reorder</string>
 

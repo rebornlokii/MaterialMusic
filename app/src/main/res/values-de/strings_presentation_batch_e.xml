@@ -1,18 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="presentation_batch_e_cd_hidden">Ausgeblendet</string>
-
-    <string name="presentation_batch_e_cd_reset_presets_default">Auf Standard zurücksetzen</string>
-
-    <string name="presentation_batch_e_cd_visible">Sichtbar</string>
-
     <string name="presentation_batch_e_deselect_all">Alle abwählen</string>
-
-    <string name="presentation_batch_e_manage_presets_title">Presets verwalten</string>
-
-    <string name="presentation_batch_e_presets_drag_hint">Ziehen zum Neuanordnen • Auf das Auge tippen zum Ein-/Ausblenden</string>
-
-    <string name="presentation_batch_e_reset_presets_message">Dadurch werden die Standard-Presetreihenfolge und Sichtbarkeit wiederhergestellt. Fortfahren?</string>
-
-    <string name="presentation_batch_e_reset_presets_title">Presets zurücksetzen</string>
 </resources>

@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="accuracy_current">Hiện tại</string>
+
+    <string name="accuracy_more_accurate">Chính xác hơn</string>
+
+    <string name="accuracy_summary_balanced">%1$d • Cân bằng</string>
+
+    <string name="accuracy_summary_current">0 • Hiện tại</string>
+
+    <string name="accuracy_summary_precise">%1$d • Chính xác</string>
+
+    <string name="accuracy_summary_subtle">%1$d • Tinh tế</string>
+
+    <string name="apply">Áp dụng</string>
+
     <string name="collage_pattern_arrow_fanfare">Mũi tên rực rỡ</string>
 
     <string name="collage_pattern_cosmic_swirl">Xoáy vũ trụ</string>
@@ -20,6 +34,16 @@
 
     <string name="collage_pattern_vinyl_stack">Chồng đĩa than</string>
 
+    <string name="color_accuracy_subtitle">Độ chính xác khi trích xuất màu sắc từ ảnh bìa album</string>
+
+    <string name="color_accuracy_title">Độ chính xác màu</string>
+
+    <string name="colors_title">Màu sắc</string>
+
+    <string name="corner_dp_format">%1$d dp</string>
+
+    <string name="corner_radius_label">Bán kính góc</string>
+
     <string name="dialog_palette_progress_format">%1$d trên %2$d ảnh</string>
 
     <string name="dialog_palette_regenerate_failed">Không thể tạo lại bảng màu cho %1$s</string>
@@ -34,6 +58,10 @@
 
     <string name="dialog_regenerating_palettes_title">Đang tạo lại bảng màu…</string>
 
+    <string name="navbar_adjust_subtitle">Khớp các góc của thanh điều hướng với các góc bo của thiết bị để tạo cảm giác liền mạch.</string>
+
+    <string name="navbar_adjust_title">Điều chỉnh bán kính góc</string>
+
     <string name="navigation_rail_collapse">Thu gọn thanh điều hướng</string>
 
     <string name="navigation_rail_expand">Mở rộng thanh điều hướng</string>
@@ -42,7 +70,27 @@
 
     <string name="palette_force_regenerate_title">Tạo lại bảng màu ảnh bìa</string>
 
+    <string name="palette_label_expressive">Biểu cảm (Expressive)</string>
+
+    <string name="palette_label_fruit_salad">Fruit Salad</string>
+
+    <string name="palette_label_tonal_spot">Tonal Spot</string>
+
+    <string name="palette_label_vibrant">Sôi động (Vibrant)</string>
+
     <string name="palette_regenerating_progress">Đang tạo lại bảng màu…</string>
+
+    <string name="palette_style_expressive_desc">Kết hợp các gam màu tương phản đầy sáng tạo</string>
+
+    <string name="palette_style_fruit_salad_desc">Phối màu tươi mới và bắt mắt</string>
+
+    <string name="palette_style_heading">Kiểu bảng màu</string>
+
+    <string name="palette_style_subtitle">Chọn thuật toán phối màu Material You</string>
+
+    <string name="palette_style_tonal_spot_desc">Bảng màu mặc định của Material You, cân bằng và quen thuộc</string>
+
+    <string name="palette_style_vibrant_desc">Màu sắc rực rỡ và độ bão hòa cao</string>
 
     <string name="toast_regenerated_palettes_all">Đã tạo lại %1$d bảng màu ảnh bìa album</string>
 

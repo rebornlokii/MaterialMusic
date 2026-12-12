@@ -4,15 +4,7 @@
 
     <string name="presentation_batch_b_clear">Temizle</string>
 
-    <string name="presentation_batch_b_corner_dp_format">%1$d dp</string>
-
-    <string name="presentation_batch_b_corner_radius_label">Köşe Yarıçapı</string>
-
     <string name="presentation_batch_b_more_options">Daha Fazla Seçenek</string>
-
-    <string name="presentation_batch_b_navbar_adjust_subtitle">Kusursuz bir görünüm için gezinme çubuğunun köşelerini cihazınızın fiziksel köşeleriyle eşleştirin.</string>
-
-    <string name="presentation_batch_b_navbar_adjust_title">Köşe Yarıçapını Ayarla</string>
 
     <string name="presentation_batch_b_reorder">Yeniden sırala</string>
 

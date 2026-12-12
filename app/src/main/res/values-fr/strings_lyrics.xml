@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Aligner les paroles à droite</string>
 
+    <string name="cd_refresh_lyrics">Actualiser les paroles</string>
+
+    <string name="exp_blur_strength">Intensité du flou</string>
+
+    <string name="exp_blur_strength_subtitle">Ajuster l\'intensité de l\'effet de flou.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Applique un flou de profondeur de champ aux paroles inactives.</string>
+
+    <string name="exp_lyric_blur_title">Effet de flou des paroles</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Échec de la récupération des paroles en ligne</string>
 
     <string name="failed_to_search_for_lyrics">Échec de la recherche de paroles</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Affiche les chœurs en plus petit sous la ligne principale</string>
 
     <string name="lyrics_background_vocals_title">Chœurs</string>
+
+    <string name="lyrics_cd_options">Options des paroles</string>
 
     <string name="lyrics_copied">Paroles copiées dans le presse-papiers</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Ligne copiée dans le presse-papiers</string>
 
+    <string name="lyrics_mode_static">Statiques</string>
+
+    <string name="lyrics_mode_synced">Synchronisées</string>
+
     <string name="lyrics_more_adjust_sync">Ajuster la synchronisation</string>
 
     <string name="lyrics_more_alignment">Alignement</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Paroles non trouvées</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fs</string>
+
+    <string name="lyrics_offset_zero">0s</string>
+
     <string name="lyrics_provided_by">Paroles fournies par</string>
 
     <string name="lyrics_remote_disabled">Les paroles en ligne sont désactivées dans les paramètres.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Erreur serveur (code %d). Veuillez réessayer plus tard.</string>
 
     <string name="no_lyrics_to_save">Aucune parole disponible à enregistrer</string>
+
+    <string name="refresh_lyrics_processing">Traitement de %1$d sur %2$d chansons</string>
+
+    <string name="refresh_lyrics_subtitle">Récupérer automatiquement les paroles pour toutes les chansons via lrclib.</string>
+
+    <string name="refresh_lyrics_title">Actualiser les paroles</string>
 
     <string name="reset_imported_lyrics">Réinitialiser les paroles importées</string>
 

@@ -24,9 +24,29 @@
 
     <string name="sync_pending">Čaká sa…</string>
 
+    <string name="sync_percent">%1$d %%</string>
+
+    <string name="sync_phase_cleaning_cache">Čistí sa vyrovnávacia pamäť obalov albumov</string>
+
+    <string name="sync_phase_completing">Dokončuje sa synchronizácia</string>
+
+    <string name="sync_phase_preparing">Pripravuje sa synchronizácia</string>
+
+    <string name="sync_phase_processing_tracks">Spracúvajú sa skladby</string>
+
+    <string name="sync_phase_reading_mediastore">Načítavajú sa údaje z MediaStore</string>
+
+    <string name="sync_phase_saving_db">Ukladá sa do databázy</string>
+
+    <string name="sync_phase_scanning_lrc">Vyhľadávajú sa súbory s textami skladieb</string>
+
+    <string name="sync_phase_syncing_cloud">Synchronizujú sa cloudové zdroje</string>
+
     <string name="sync_preparing_library">Pripravuje sa vaša knižnica…</string>
 
     <string name="sync_processing">Súbory sa spracúvajú…</string>
+
+    <string name="sync_progress_detailed">%1$s • %2$d %% (%3$d/%4$d)</string>
 
     <string name="sync_scanned_count">Skontrolované skladby: %1$d z %2$d</string>
 

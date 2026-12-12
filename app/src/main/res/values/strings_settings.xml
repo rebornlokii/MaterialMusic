@@ -26,6 +26,10 @@
 
     <string name="dialog_reset_lyrics_title">Reset imported lyrics?</string>
 
+    <string name="dot_space_suffix"> · %1$s</string>
+
+    <string name="full_rescan">Full Rescan</string>
+
     <string name="label_disabled">Disabled</string>
 
     <string name="label_enabled">Enabled</string>
@@ -35,6 +39,12 @@
     <string name="label_on">On</string>
 
     <string name="language_zh_rCN" translatable="false">简体中文</string>
+
+    <string name="rebuild_database">Rebuild Database</string>
+
+    <string name="refresh_library_subtitle">Scan entire library for new and modified files.</string>
+
+    <string name="refresh_library_title">Refresh Library</string>
 
     <string name="setcat_about_meloa_subtitle">App version, credits, and more.</string>
 
@@ -549,4 +559,6 @@
     <string name="toast_library_sync_finished">Library sync finished</string>
 
     <string name="toast_stats_regeneration_started">Stats regeneration started</string>
+
+    <string name="unknown_short">\?</string>
 </resources>

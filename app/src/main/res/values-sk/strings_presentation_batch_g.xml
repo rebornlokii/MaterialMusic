@@ -586,37 +586,7 @@
 
     <string name="presentation_batch_g_file_explorer_mode_folders">Priečinky</string>
 
-    <string name="presentation_batch_g_lyrics_cd_options">Možnosti textu skladby</string>
-
-    <string name="presentation_batch_g_lyrics_mode_static">Bez časovania</string>
-
-    <string name="presentation_batch_g_lyrics_mode_synced">Synchronizované</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_half">−0,5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_minus_point_one">−0,1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_half">+0,5</string>
-
-    <string name="presentation_batch_g_lyrics_offset_plus_point_one">+0,1</string>
-
-    <string name="presentation_batch_g_lyrics_offset_seconds_fmt">%1$+.1f s</string>
-
-    <string name="presentation_batch_g_lyrics_offset_zero">0 s</string>
-
     <string name="presentation_batch_g_no">Nie</string>
-
-    <string name="presentation_batch_g_presets_cd_delete">Odstrániť</string>
-
-    <string name="presentation_batch_g_presets_cd_pin">Pripnúť</string>
-
-    <string name="presentation_batch_g_presets_cd_rename">Premenovať</string>
-
-    <string name="presentation_batch_g_presets_cd_unpin">Odopnúť</string>
-
-    <string name="presentation_batch_g_presets_empty">Zatiaľ nie sú uložené žiadne vlastné predvoľby.</string>
-
-    <string name="presentation_batch_g_presets_saved_title">Uložené predvoľby</string>
 
     <string name="presentation_batch_g_stats_avg_plays_per_track">Priemer prehratí na skladbu</string>
 
@@ -765,12 +735,6 @@
     <string name="presentation_batch_g_stats_track_concentration_subtitle">Ako sa váš čas počúvania rozdeľuje medzi najpočúvanejšie skladby.</string>
 
     <string name="presentation_batch_g_stats_week_label">Týždeň %1$d</string>
-
-    <string name="presentation_batch_g_streaming_subtitle">Prehrávajte hudbu zo svojich cloudových účtov</string>
-
-    <string name="presentation_batch_g_streaming_title">Streamovanie z cloudu</string>
-
-    <string name="presentation_batch_g_sync_percent">%1$d %%</string>
 
     <string name="presentation_batch_g_topbar_build_debug">Ladiaca</string>
 

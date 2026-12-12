@@ -6,6 +6,18 @@
 
     <string name="cd_lyrics_align_right">Allinea testo a destra</string>
 
+    <string name="cd_refresh_lyrics">Aggiorna testi</string>
+
+    <string name="exp_blur_strength">Intensità sfocatura</string>
+
+    <string name="exp_blur_strength_subtitle">Regola l\'intensità dell\'effetto sfocatura.</string>
+
+    <string name="exp_blur_strength_value">%1$.1fx</string>
+
+    <string name="exp_lyric_blur_subtitle">Applica una sfocatura profondità di campo ai testi inattivi.</string>
+
+    <string name="exp_lyric_blur_title">Effetto sfocatura testi</string>
+
     <string name="failed_to_fetch_lyrics_from_remote">Recupero testi da remoto fallito</string>
 
     <string name="failed_to_search_for_lyrics">Ricerca testi fallita</string>
@@ -27,6 +39,8 @@
     <string name="lyrics_background_vocals_subtitle">Mostra i cori in un testo più piccolo sotto la riga principale</string>
 
     <string name="lyrics_background_vocals_title">Cori</string>
+
+    <string name="lyrics_cd_options">Opzioni testi</string>
 
     <string name="lyrics_copied">Testo copiato negli appunti</string>
 
@@ -60,6 +74,10 @@
 
     <string name="lyrics_line_copied">Riga copiata negli appunti</string>
 
+    <string name="lyrics_mode_static">Statico</string>
+
+    <string name="lyrics_mode_synced">Sincronizzato</string>
+
     <string name="lyrics_more_adjust_sync">Regola sincronizzazione</string>
 
     <string name="lyrics_more_alignment">Allineamento</string>
@@ -88,6 +106,18 @@
 
     <string name="lyrics_not_found">Testi non trovati</string>
 
+    <string name="lyrics_offset_minus_half">−.5</string>
+
+    <string name="lyrics_offset_minus_point_one">−.1</string>
+
+    <string name="lyrics_offset_plus_half">+.5</string>
+
+    <string name="lyrics_offset_plus_point_one">+.1</string>
+
+    <string name="lyrics_offset_seconds_fmt">%1$+.1fs</string>
+
+    <string name="lyrics_offset_zero">0s</string>
+
     <string name="lyrics_provided_by">Testi forniti da</string>
 
     <string name="lyrics_remote_disabled">I testi online sono disattivati nelle impostazioni.</string>
@@ -99,6 +129,12 @@
     <string name="lyrics_server_error">Errore server (codice %d). Riprova più tardi.</string>
 
     <string name="no_lyrics_to_save">Nessun testo disponibile da salvare</string>
+
+    <string name="refresh_lyrics_processing">Elaborazione %1$d di %2$d brani</string>
+
+    <string name="refresh_lyrics_subtitle">Recupera automaticamente i testi per tutti i brani tramite lrclib.</string>
+
+    <string name="refresh_lyrics_title">Aggiorna testi</string>
 
     <string name="reset_imported_lyrics">Reimposta testi importati</string>
 

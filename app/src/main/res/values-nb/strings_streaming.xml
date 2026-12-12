@@ -88,6 +88,10 @@
 
     <string name="screen_subsonic_dashboard_title">Subsonic</string>
 
+    <string name="streaming_subtitle">Strøm musikk fra dine skykontoer</string>
+
+    <string name="streaming_title">Skystrømming</string>
+
     <string name="toast_added_to_queue">Lagt til i kø</string>
 
     <string name="toast_playing_next">Spilles neste</string>
